@@ -11,9 +11,9 @@ def select_music(post, rng):
         ident=hashlib.sha256(p.read_bytes()).hexdigest()
         if ident not in recent:
             return p,ident,""
-    queries=["Sinhala music","Sri Lankan music instrumental","Sri Lanka traditional music","South Asian flute music","acoustic guitar romantic instrumental","soft piano instrumental"]
+    queries=["Sinhala pop instrumental","Sri Lankan contemporary pop music","lofi hip hop instrumental","chillhop beat","modern electronic pop instrumental","ambient electronic music","modern acoustic pop instrumental"]
     if any(s in post for s in ("විරහ","තනි","සමුගැනී","කඳුළු")):
-        queries=["South Asian flute music","soft piano instrumental"]+queries
+        queries=["lofi hip hop instrumental","ambient electronic music","chillhop beat"]+queries
     headers={"User-Agent":"HithalagaEditorial/1.0 (https://github.com/gamingpoddagames/Hithalaga-Auto)"}
     def clean(s):
         return html.unescape(re.sub("<[^>]+>","",s)).strip()
@@ -35,7 +35,11 @@ def select_music(post, rng):
                     title=page["title"]
                     # Avoid spoken recordings and ambiguous nonmusic sound files.
                     combined=(title+" "+desc).lower()
-                    if not any(x in combined for x in ("music","instrumental","song","flute","piano","guitar","melody")): continue
+                    if not any(x in combined for x in ("lofi","lo-fi","chillhop","hip hop","hip-hop","electronic","pop music","pop instrumental","synthwave","ambient","modern pop")): continue
+                    if any(x in combined for x in ("traditional","classical","folk","antique","historical","wax cylinder","gramophone","78 rpm","orchestra","national anthem")): continue
+                    dates=meta.get("DateTimeOriginal",{}).get("value","")
+                    years=re.findall(r"\\b(?:19\\d{2}|20\\d{2})\\b",dates)
+                    if years and int(years[0])<2015: continue
                     if any(x in combined for x in ("pronunciation","speech","interview","national anthem","copyrighted","fair use")): continue
                     a=requests.get(info["url"],headers=headers,timeout=30)
                     a.raise_for_status()
@@ -46,6 +50,7 @@ def select_music(post, rng):
                     probe=subprocess.run(["ffprobe","-v","error","-select_streams","a:0","-show_entries","format=duration","-of","default=nw=1:nk=1",str(path)],capture_output=True,text=True)
                     if probe.returncode or float(probe.stdout.strip())<12: continue
                     credit=f'Music: {title.removeprefix("File:")} | {clean(meta.get("Artist",{}).get("value","Unknown"))} | {lic} | {info.get("descriptionurl","")} {meta.get("LicenseUrl",{}).get("value","")} | Excerpt.'
+                    print("Modern music selected:",title,lic)
                     return path,ident,credit
                 except Exception: continue
         except Exception: continue
