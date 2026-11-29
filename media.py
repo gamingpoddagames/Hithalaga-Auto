@@ -33,14 +33,17 @@ def render(post, video=False, story=False):
     if story:
         credit=Path("image-credit.txt")
         if credit.exists():
-            cf=ImageFont.truetype(fontpath,22)
             attribution=credit.read_text(encoding="utf-8")
-            import textwrap
-            lines_credit=textwrap.wrap(attribution,width=78,break_long_words=True)
-            y=h-210-30*len(lines_credit)
-            d.rectangle((45,y-12,w-45,h-205),fill=(40,25,45))
-            for n,l in enumerate(lines_credit):
-                d.text((w//2,y+n*30),l,font=cf,anchor="mt",fill="white")
+            if " | CC0 | " not in attribution and " | Public domain | " not in attribution:
+                cf=ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",20)
+                import textwrap
+                # Latin font supports URLs; replace unsupported author glyphs with readable escapes.
+                attribution=attribution.encode("ascii","backslashreplace").decode("ascii")
+                lines_credit=textwrap.wrap(attribution,width=85,break_long_words=True)
+                y=h-170-25*len(lines_credit)
+                d.rectangle((40,y-8,w-40,h-165),fill=(40,25,45))
+                for n,l in enumerate(lines_credit):
+                    d.text((w//2,y+n*25),l,font=cf,anchor="mt",fill="white")
         im.save("story.jpg",quality=94)
         return Path("story.jpg")
     im.save("post.jpg",quality=94)
