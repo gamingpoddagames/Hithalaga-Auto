@@ -11,7 +11,7 @@ def select_music(post, rng):
         ident=hashlib.sha256(p.read_bytes()).hexdigest()
         if ident not in recent:
             return p,ident,""
-    queries=["Sri Lankan music instrumental","Sri Lanka traditional music","Sinhala music","South Asian flute music","acoustic guitar romantic instrumental","soft piano instrumental"]
+    queries=["Sinhala music","Sri Lankan music instrumental","Sri Lanka traditional music","South Asian flute music","acoustic guitar romantic instrumental","soft piano instrumental"]
     if any(s in post for s in ("විරහ","තනි","සමුගැනී","කඳුළු")):
         queries=["South Asian flute music","soft piano instrumental"]+queries
     headers={"User-Agent":"HithalagaEditorial/1.0 (https://github.com/gamingpoddagames/Hithalaga-Auto)"}
@@ -49,6 +49,4 @@ def select_music(post, rng):
                     return path,ident,credit
                 except Exception: continue
         except Exception: continue
-    # Explicit fallback, never represented as a viral Sinhala song.
-    from original_music import make_music
-    return make_music(Path("original_backing.wav"),post),"original:"+hashlib.sha256(post.encode()).hexdigest(),"Original instrumental backing"
+    raise RuntimeError("No new licensed external music found; skipping reel rather than reusing synthetic backing")
