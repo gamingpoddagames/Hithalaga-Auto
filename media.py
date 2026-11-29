@@ -48,9 +48,12 @@ def render(post, video=False):
         for i,line in enumerate(lines):
             od.text((w//2,top+i*96),line,font=font,anchor="mt",fill=(255,248,235,255),stroke_width=1,stroke_fill=(30,20,40,255))
         overlay.save("words.png")
-        cmd=["ffmpeg","-y","-loop","1","-framerate","25","-i","scene.jpg","-loop","1","-framerate","25","-i","words.png"]
+        cmd=["ffmpeg","-y","-filter_complex_threads","1","-loop","1","-framerate","25","-i","scene.jpg","-loop","1","-framerate","25","-i","words.png"]
         tracks=sorted(p for p in Path("music").glob("*") if p.suffix.lower() in {".mp3",".wav",".m4a"})
-        # Only use tracks supplied by the owner with permission for Facebook video use.
+        # Prefer cleared tracks; otherwise synthesize an original instrumental.
+        if not tracks:
+            from original_music import make_music
+            tracks=[make_music(Path("original_backing.wav"),post)]
         if tracks:
             cmd += ["-stream_loop","-1","-i",str(rng.choice(tracks))]
         graph="[0:v]scale=1080:1920,setsar=1[bg];[1:v]format=rgba,fade=t=in:st=0.5:d=1:alpha=1,fade=t=out:st=10.5:d=1:alpha=1[txt];[bg][txt]overlay=x=0:y='if(lt(t,1.5),80*(1-min(t/1.5,1)),if(gt(t,10.5),-50*(t-10.5),0))':format=auto[v]"
