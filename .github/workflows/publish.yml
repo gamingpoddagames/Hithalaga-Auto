@@ -1,5 +1,8 @@
 name: Hithalaga daily publishing
 on:
+  push:
+    branches: [main]
+    paths: ['publish-now.txt']
   schedule:
     - cron: '30 1,4,7,11,14 * * *'
   workflow_dispatch:
@@ -29,8 +32,8 @@ jobs:
       - name: Publish or preview
         env:
           FACEBOOK_PAGE_ACCESS_TOKEN: ${{ secrets.FACEBOOK_PAGE_ACCESS_TOKEN }}
-          GRAPH_API_VERSION: ${{ vars.GRAPH_API_VERSION }}
-          PUBLISH: ${{ github.event_name == 'schedule' || inputs.publish == true }}
+          GRAPH_API_VERSION: ${{ vars.GRAPH_API_VERSION || 'v25.0' }}
+          PUBLISH: ${{ github.event_name == 'schedule' || github.event_name == 'push' || inputs.publish == true }}
         run: |
           python -m py_compile publish.py
           if [ "$PUBLISH" = "true" ]; then
