@@ -13,6 +13,9 @@ def key(s):
     return hashlib.sha256(s.strip().encode()).hexdigest()
 now = datetime.now(ZoneInfo("Asia/Colombo"))
 slot = now.strftime("%Y-%m-%d") + ":" + str(sum(now.hour >= h for h in (7,10,13,17,20)))
+force_reel = os.environ.get("GITHUB_EVENT_NAME") == "push" and Path("publish-now.txt").read_text().startswith("REEL:")
+if force_reel:
+    slot = "manual:" + key(Path("publish-now.txt").read_text())
 if any(isinstance(x,dict) and x["slot"] == slot for x in used):
     sys.exit("Slot already published")
 seen = {x["hash"] for x in used if isinstance(x,dict)}
@@ -20,7 +23,7 @@ post = next((p for p in posts if key(p) not in seen), None)
 if not post:
     sys.exit("Queue exhausted; add original content before next run")
 from media import render
-video = slot.endswith((":2",":5"))
+video = force_reel or slot.endswith((":2",":5"))
 asset = render(post, video)
 if "--preview" in sys.argv:
     print(post, asset)
