@@ -19,8 +19,11 @@ seen = {x["hash"] for x in used if isinstance(x,dict)}
 post = next((p for p in posts if key(p) not in seen), None)
 if not post:
     sys.exit("Queue exhausted; add original content before next run")
+from media import render
+video = slot.endswith((":2",":5"))
+asset = render(post, video)
 if "--preview" in sys.argv:
-    print(post)
+    print(post, asset)
     sys.exit(0)
 token = os.environ.get("FACEBOOK_PAGE_ACCESS_TOKEN","")
 version = os.environ.get("GRAPH_API_VERSION","")
@@ -35,7 +38,19 @@ def check(response):
 me = check(requests.get(base+"/me",params={"fields":"id"},headers=headers,timeout=30))
 if me.get("id") != PAGE:
     sys.exit("Wrong page token; no post sent")
-result = check(requests.post(base+"/"+PAGE+"/feed",headers=headers,data={"message":post+"\n\n— හිත ළඟ"},timeout=45))
+caption = post+"\n\n— හිත ළඟ"
+if video:
+    start = check(requests.post(base+"/"+PAGE+"/video_reels",headers=headers,data={"upload_phase":"start"},timeout=45))
+    video_id = start["video_id"]
+    with asset.open("rb") as stream:
+        check(requests.post(start["upload_url"],headers={"Authorization":"OAuth "+token,"offset":"0","file_size":str(asset.stat().st_size)},data=stream,timeout=120))
+    finish = check(requests.post(base+"/"+PAGE+"/video_reels",headers=headers,data={"upload_phase":"finish","video_id":video_id,"video_state":"PUBLISHED","description":caption},timeout=60))
+    if not finish.get("success"):
+        sys.exit("Reel submission not confirmed")
+    result={"id":video_id}
+else:
+    with asset.open("rb") as stream:
+        result=check(requests.post(base+"/"+PAGE+"/photos",headers=headers,data={"caption":caption},files={"source":stream},timeout=90))
 if not result.get("id"):
     sys.exit("No publication ID returned")
 used.append({"hash":key(post),"slot":slot,"id":result["id"]})
