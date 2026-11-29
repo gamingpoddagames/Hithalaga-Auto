@@ -1,10 +1,9 @@
 # Hithalaga-Auto — හිත ළඟ
 
-Facebook Page ID: 1371704352702823
+Graph API Page ID: 1371704352702823. Twelve scheduled daily slots (six photo posts and six reels), subject to runner availability, valid token, and available suitable reusable photos.
 
-Original Sinhala romance, memories, relationship stories and emotional quotes. Target: five varied daily items, including photo posts and vertical reels. No copied content or repeated posts.
+Editorial: curated posts.json first; offline editorial.py generates up to 3024 template combinations, with exact published-text hashes excluded. The fallback pool is finite and may contain similar phrases; it is not an unlimited AI writer. Replenish curated text periodically. No external paid text API is required.
 
-## Setup
-Store FACEBOOK_PAGE_ACCESS_TOKEN in GitHub Actions secrets, never in source. Set GRAPH_API_VERSION to a currently supported Meta Graph API version. Publishing must verify that the token belongs to Page 1371704352702823 before posting.
+Images: Wikimedia Commons public-domain/compatible attributed photos matched by theme. Music: owner-cleared tracks or original instrumental; no narration. No automatic access to Meta's licensed song library.
 
-Status: editorial starter only; publishing and media generation not yet configured or tested.
+Setup: keep FACEBOOK_PAGE_ACCESS_TOKEN in Actions secrets; use supported GRAPH_API_VERSION. Page ID verification remains enabled. See Actions logs and published.json for publication records. New renderer and expanded schedule require live verification.
