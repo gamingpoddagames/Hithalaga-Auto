@@ -1,0 +1,49 @@
+name: Hithalaga daily publishing
+on:
+  schedule:
+    - cron: '30 1,4,7,11,14 * * *'
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: 'Publish instead of preview'
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency:
+  group: hithalaga-publish
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests
+      - name: Publish or preview
+        env:
+          FACEBOOK_PAGE_ACCESS_TOKEN: ${{ secrets.FACEBOOK_PAGE_ACCESS_TOKEN }}
+          GRAPH_API_VERSION: ${{ vars.GRAPH_API_VERSION }}
+          PUBLISH: ${{ github.event_name == 'schedule' || inputs.publish == true }}
+        run: |
+          python -m py_compile publish.py
+          if [ "$PUBLISH" = "true" ]; then
+            python publish.py
+          else
+            python publish.py --preview
+          fi
+      - name: Save publication history
+        if: success()
+        run: |
+          if [ -f published.json ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add published.json
+            if ! git diff --cached --quiet; then
+              git commit -m "Record Hithalaga publication"
+              git push
+            fi
+          fi
