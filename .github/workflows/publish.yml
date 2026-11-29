@@ -52,6 +52,7 @@ jobs:
         env:
           FACEBOOK_PAGE_ACCESS_TOKEN: ${{ secrets.FACEBOOK_PAGE_ACCESS_TOKEN }}
           GRAPH_API_VERSION: ${{ vars.GRAPH_API_VERSION || 'v25.0' }}
+          ENABLE_HIGHLIGHT_TEXT: "true"
           SCHEDULE_CRON: ${{ github.event.schedule }}
           PUBLISH: ${{ github.event_name == 'schedule' || github.event_name == 'push' || inputs.publish == true }}
         run: |
