@@ -4,7 +4,7 @@ from datetime import datetime
 from zoneinfo import ZoneInfo
 import requests
 
-PAGE = "61596712245573"
+PAGE = "1371704352702823"
 posts = json.loads(Path("posts.json").read_text(encoding="utf-8"))
 state = Path("published.json")
 used = json.loads(state.read_text()) if state.exists() else []
