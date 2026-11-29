@@ -24,6 +24,9 @@ slot=now.strftime("%Y-%m-%d")+":v2:"+str(index)
 
 manual = os.environ.get("GITHUB_EVENT_NAME") == "push"
 force_reel = manual and Path("publish-now.txt").read_text().startswith("REEL:")
+story = (manual and Path("publish-now.txt").read_text().startswith("STORY:")) or (not manual and schedule in ("0 4 * * *","0 9 * * *","0 15 * * *"))
+if story and not manual:
+    slot=now.strftime("%Y-%m-%d")+":story:"+schedule.split()[1]
 if manual:
     slot = "manual:" + key(Path("publish-now.txt").read_text())
 if any(isinstance(x,dict) and x["slot"] == slot for x in used):
@@ -44,8 +47,8 @@ if manual and Path("publish-now.txt").read_text().startswith("CHECK:"):
         print("Visibility audit",row["id"],resp.status_code,resp.json())
     sys.exit(0)
 from media import render
-video = force_reel if manual else index%2==1
-asset = render(post, video)
+video = not story and (force_reel if manual else index%2==1)
+asset = render(post, video, story=story)
 if "--preview" in sys.argv:
     print(post, asset)
     sys.exit(0)
@@ -68,7 +71,14 @@ if credit.exists():
     caption+="\n\n"+credit.read_text(encoding="utf-8")
 if video and Path("music-credit.txt").exists():
     caption+="\n\n"+Path("music-credit.txt").read_text(encoding="utf-8")
-if video:
+if story:
+    with asset.open("rb") as stream:
+        uploaded=check(requests.post(base+"/"+PAGE+"/photos",headers=headers,data={"published":"false"},files={"source":stream},timeout=90))
+    result=check(requests.post(base+"/"+PAGE+"/photo_stories",headers=headers,data={"photo_id":uploaded["id"]},timeout=60))
+    if not result.get("success") and not result.get("post_id") and not result.get("id"):
+        sys.exit("Story submission not confirmed")
+    result={"id":result.get("post_id") or result.get("id") or uploaded["id"]}
+elif video:
     start = check(requests.post(base+"/"+PAGE+"/video_reels",headers=headers,data={"upload_phase":"start"},timeout=45))
     video_id = start["video_id"]
     with asset.open("rb") as stream:
@@ -82,7 +92,7 @@ else:
         result=check(requests.post(base+"/"+PAGE+"/photos",headers=headers,data={"caption":caption},files={"source":stream},timeout=90))
 if not result.get("id"):
     sys.exit("No publication ID returned")
-record={"hash":key(post),"slot":slot,"id":result["id"]}
+record={"hash":key(post),"slot":slot,"id":result["id"],"type":"story" if story else ("reel" if video else "photo")}
 if video and Path("music-id.txt").exists():
     record["music_id"]=Path("music-id.txt").read_text().strip()
 used.append(record)
