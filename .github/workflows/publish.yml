@@ -16,6 +16,9 @@ on:
     - cron: '30 12 * * *'
     - cron: '30 13 * * *'
     - cron: '30 14 * * *'
+    - cron: '0 4 * * *'
+    - cron: '0 9 * * *'
+    - cron: '0 15 * * *'
   workflow_dispatch:
     inputs:
       publish:
@@ -63,6 +66,7 @@ jobs:
         with:
           name: hithalaga-media
           path: |
+            story.jpg
             post.jpg
             reel.mp4
             image-credit.txt
