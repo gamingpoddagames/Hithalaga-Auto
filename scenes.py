@@ -3,7 +3,7 @@ import requests
 from PIL import Image, ImageOps, ImageEnhance
 from pathlib import Path
 
-def scene(post, size, rng):
+def scene(post, size, rng, *, credit_free=False):
     groups=[
       (("වැස්","කුඩ"),["rain umbrella couple","rain Sri Lanka"]),
       (("මුහුද","හිරු"),["Sri Lanka beach sunset","Mirissa sunset"]),
@@ -31,6 +31,7 @@ def scene(post, size, rng):
                     info=p["imageinfo"][0]; meta=info["extmetadata"]
                     license=meta.get("LicenseShortName",{}).get("value","")
                     if license not in ("CC0","Public domain","CC BY 4.0","CC BY 3.0","CC BY 2.0"): continue
+                    if credit_free and license not in ("CC0","Public domain"): continue
                     if info.get("mime") not in ("image/jpeg","image/png"): continue
                     url=info.get("thumburl") or info["url"]
                     response=requests.get(url,headers=headers,timeout=25)
