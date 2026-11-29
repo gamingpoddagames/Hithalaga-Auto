@@ -2,9 +2,9 @@ import hashlib, random, math, subprocess, os
 from PIL import Image, ImageDraw, ImageFont
 from pathlib import Path
 
-def render(post, video=False):
+def render(post, video=False, story=False):
     rng = random.Random(int(hashlib.sha256(post.encode()).hexdigest(),16))
-    w,h = (1080,1920) if video else (1080,1350)
+    w,h = (1080,1920) if video or story else (1080,1350)
     palettes = [((31,24,67),(232,136,153)),((18,47,68),(239,174,135)),((58,22,49),(180,103,164)),((22,62,61),(211,166,130))]
     a,b = rng.choice(palettes)
     from scenes import scene
@@ -29,7 +29,20 @@ def render(post, video=False):
     d=ImageDraw.Draw(im)
     for i,line in enumerate(lines):
         d.text((w//2,top+i*96),line,font=font,anchor="mt",fill=(255,245,205),stroke_width=2,stroke_fill=(30,20,40))
-    d.text((w//2,h-250 if video else h-155),"හිත ළඟ",font=small,anchor="mm",fill="white",stroke_width=2,stroke_fill=(30,20,40))
+    d.text((w//2,h-290 if story else (h-250 if video else h-155)),"හිත ළඟ",font=small,anchor="mm",fill="white",stroke_width=2,stroke_fill=(30,20,40))
+    if story:
+        credit=Path("image-credit.txt")
+        if credit.exists():
+            cf=ImageFont.truetype(fontpath,22)
+            attribution=credit.read_text(encoding="utf-8")
+            import textwrap
+            lines_credit=textwrap.wrap(attribution,width=78,break_long_words=True)
+            y=h-210-30*len(lines_credit)
+            d.rectangle((45,y-12,w-45,h-205),fill=(40,25,45))
+            for n,l in enumerate(lines_credit):
+                d.text((w//2,y+n*30),l,font=cf,anchor="mt",fill="white")
+        im.save("story.jpg",quality=94)
+        return Path("story.jpg")
     im.save("post.jpg",quality=94)
     if video:
         # Keep the words in the centre, independently animated over the scene.
