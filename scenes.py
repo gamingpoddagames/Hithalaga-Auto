@@ -1,0 +1,52 @@
+import io, re, html, hashlib
+import requests
+from PIL import Image, ImageOps, ImageEnhance
+from pathlib import Path
+
+def scene(post, size, rng):
+    groups=[
+      (("වැස්","කුඩ"),["rain umbrella couple","rain Sri Lanka"]),
+      (("මුහුද","හිරු"),["Sri Lanka beach sunset","Mirissa sunset"]),
+      (("දුම්රිය","කඳු"),["Nine Arch Bridge Ella","Sri Lanka hill country train"]),
+      (("තේ වත්ත",),["Sri Lanka tea plantation Nuwara Eliya"]),
+      (("වැව",),["Gregory Lake Nuwara Eliya","Sri Lanka lake sunset"]),
+      (("මල්",),["Sri Lanka flowers garden"]),
+      (("තනි","සමුගැනී","විරහ"),["Sri Lanka misty road","Horton Plains mist"]),
+      (("ලිපි",),["handwritten letter flower"]),
+      (("තරු",),["Sri Lanka night sky"])
+    ]
+    queries=next((q for words,q in groups if any(k in post for k in words)),["couple silhouette sunset","Sri Lanka beach sunset","Ella Sri Lanka landscape"])
+    rng.shuffle(queries)
+    headers={"User-Agent":"HithalagaEditorial/1.0 (https://github.com/gamingpoddagames/Hithalaga-Auto)"}
+    def clean(s):
+        return html.unescape(re.sub("<[^>]+>","",s)).strip()
+    for q in queries:
+        try:
+            data=requests.get("https://commons.wikimedia.org/w/api.php",params={"action":"query","generator":"search","gsrsearch":q+" filetype:bitmap","gsrnamespace":6,"gsrlimit":20,"prop":"imageinfo","iiprop":"url|mime|extmetadata","iiurlwidth":1400,"format":"json"},headers=headers,timeout=20)
+            data.raise_for_status()
+            pages=list(data.json().get("query",{}).get("pages",{}).values())
+            rng.shuffle(pages)
+            for p in pages[:15]:
+                try:
+                    info=p["imageinfo"][0]; meta=info["extmetadata"]
+                    license=meta.get("LicenseShortName",{}).get("value","")
+                    if license not in ("CC0","Public domain","CC BY 4.0","CC BY 3.0","CC BY 2.0"): continue
+                    if info.get("mime") not in ("image/jpeg","image/png"): continue
+                    url=info.get("thumburl") or info["url"]
+                    response=requests.get(url,headers=headers,timeout=25)
+                    response.raise_for_status()
+                    if len(response.content)>20000000: continue
+                    img=Image.open(io.BytesIO(response.content)).convert("RGB")
+                    if min(img.size)<600: continue
+                    img=ImageOps.fit(img,size,method=Image.Resampling.LANCZOS)
+                    img=ImageEnhance.Color(img).enhance(1.35)
+                    img=ImageEnhance.Contrast(img).enhance(1.10)
+                    author=clean(meta.get("Artist",{}).get("value","Unknown"))
+                    source=info.get("descriptionurl","")
+                    license_url=meta.get("LicenseUrl",{}).get("value","")
+                    Path("image-credit.txt").write_text(f"Photo: {author} | {license} | {source} {license_url} | Cropped, colour graded, text overlay.",encoding="utf-8")
+                    print("Selected photo:",p["title"])
+                    return img
+                except Exception: continue
+        except Exception: continue
+    raise RuntimeError("No suitable reusable photo available; skip rather than publish mismatched placeholder")
