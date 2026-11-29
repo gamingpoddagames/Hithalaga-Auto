@@ -43,7 +43,8 @@ jobs:
       - name: Refresh publishing history from main
         run: |
           git fetch origin main
-          git checkout origin/main -- published.json || true
+          git show origin/main:published.json > published.json.tmp
+          mv published.json.tmp published.json
       - name: Publish or preview
         env:
           FACEBOOK_PAGE_ACCESS_TOKEN: ${{ secrets.FACEBOOK_PAGE_ACCESS_TOKEN }}
@@ -65,16 +66,25 @@ jobs:
             post.jpg
             reel.mp4
             image-credit.txt
+            music-credit.txt
+            music-id.txt
+            published.json
       - name: Save publication history
         if: success()
         run: |
           if [ -f published.json ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add published.json
-            if ! git diff --cached --quiet; then
+            cp published.json /tmp/hithalaga-published.json
+            git reset --hard
+            for attempt in 1 2 3 4 5; do
+              git fetch origin main
+              git reset --hard origin/main
+              python -c 'import json; from pathlib import Path; p=Path("published.json"); a=json.loads(p.read_text()) if p.exists() else []; b=json.loads(Path("/tmp/hithalaga-published.json").read_text()); rows={str(x["id"]):x for x in a}; rows.update({str(x["id"]):x for x in b}); p.write_text(json.dumps(list(rows.values()),indent=2)+"\\n")'
+              git add published.json
+              if git diff --cached --quiet; then exit 0; fi
               git commit -m "Record Hithalaga publication"
-              git pull --rebase origin main
-              git push origin HEAD:main
-            fi
+              if git push origin HEAD:main; then exit 0; fi
+            done
+            exit 1
           fi
