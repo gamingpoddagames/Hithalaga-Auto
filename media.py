@@ -1,4 +1,4 @@
-import hashlib, random, math, subprocess
+import hashlib, random, math, subprocess, os
 from PIL import Image, ImageDraw, ImageFont
 from pathlib import Path
 
@@ -30,13 +30,36 @@ def render(post, video=False):
             lines.append(line);line=word
         else: line=candidate
     if line: lines.append(line)
+    background=im.copy()
     top=h//2-len(lines)*48
     d.rounded_rectangle((75,top-65,1005,top+len(lines)*96+45),radius=48,fill=a)
     for i,line in enumerate(lines):
         d.text((w//2,top+i*96),line,font=font,anchor="mt",fill="white")
-    d.text((w//2,h-155),"හිත ළඟ",font=small,anchor="mm",fill="white")
+    d.text((w//2,h-250 if video else h-155),"හිත ළඟ",font=small,anchor="mm",fill="white")
     im.save("post.jpg",quality=94)
     if video:
-        subprocess.run(["ffmpeg","-y","-loop","1","-i","post.jpg","-vf","zoompan=z='min(zoom+0.0005,1.08)':x='iw/2-iw/zoom/2':y='ih/2-ih/zoom/2':d=300:s=1080x1920:fps=25,fade=t=in:d=0.6,fade=t=out:st=11.4:d=0.6","-t","12","-c:v","libx264","-pix_fmt","yuv420p","-movflags","+faststart","reel.mp4"],check=True,stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
+        # Keep the words in the centre, independently animated over the scene.
+        bd=ImageDraw.Draw(background)
+        bd.text((w//2,h-250),"හිත ළඟ",font=small,anchor="mm",fill="white")
+        background.save("scene.jpg",quality=94)
+        overlay=Image.new("RGBA",(w,h),(0,0,0,0))
+        od=ImageDraw.Draw(overlay)
+        od.rounded_rectangle((75,top-65,1005,top+len(lines)*96+45),radius=48,fill=(*a,185))
+        for i,line in enumerate(lines):
+            od.text((w//2,top+i*96),line,font=font,anchor="mt",fill=(255,248,235,255),stroke_width=1,stroke_fill=(30,20,40,255))
+        overlay.save("words.png")
+        cmd=["ffmpeg","-y","-loop","1","-framerate","25","-i","scene.jpg","-loop","1","-framerate","25","-i","words.png"]
+        tracks=sorted(p for p in Path("music").glob("*") if p.suffix.lower() in {".mp3",".wav",".m4a"})
+        # Only use tracks supplied by the owner with permission for Facebook video use.
+        if tracks:
+            cmd += ["-stream_loop","-1","-i",str(rng.choice(tracks))]
+        graph="[0:v]scale=1080:1920,setsar=1[bg];[1:v]format=rgba,fade=t=in:st=0.5:d=1:alpha=1,fade=t=out:st=10.5:d=1:alpha=1[txt];[bg][txt]overlay=x=0:y='if(lt(t,1.5),80*(1-min(t/1.5,1)),if(gt(t,10.5),-50*(t-10.5),0))':format=auto[v]"
+        cmd += ["-filter_complex",graph,"-map","[v]"]
+        if tracks:
+            cmd += ["-map","2:a:0","-af","volume=0.8,afade=t=in:d=0.5,afade=t=out:st=11:d=1","-c:a","aac","-b:a","160k"]
+        else:
+            cmd += ["-an"]
+        cmd += ["-t","12","-c:v","libx264","-threads","2","-pix_fmt","yuv420p","-movflags","+faststart","reel.mp4"]
+        subprocess.run(cmd,check=True)
         return Path("reel.mp4")
     return Path("post.jpg")
