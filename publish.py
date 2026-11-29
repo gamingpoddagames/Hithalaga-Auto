@@ -35,6 +35,14 @@ if not post:
     post=next((p for p in candidates() if key(p) not in seen),None)
 if not post:
     sys.exit("Original content queue exhausted; no repeats published")
+if manual and Path("publish-now.txt").read_text().startswith("CHECK:"):
+    token=os.environ["FACEBOOK_PAGE_ACCESS_TOKEN"]
+    base="https://graph.facebook.com/"+os.environ["GRAPH_API_VERSION"]
+    headers={"Authorization":"Bearer "+token}
+    for row in used[-6:]:
+        resp=requests.get(base+"/"+str(row["id"]),params={"fields":"id,status,published,permalink_url"},headers=headers,timeout=30)
+        print("Visibility audit",row["id"],resp.status_code,resp.json())
+    sys.exit(0)
 from media import render
 video = force_reel if manual else index%2==1
 asset = render(post, video)
