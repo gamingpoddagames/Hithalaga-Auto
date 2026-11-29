@@ -4,7 +4,18 @@ on:
     branches: [main]
     paths: ['publish-now.txt']
   schedule:
-    - cron: '30 1,4,7,11,14 * * *'
+    - cron: '30 1 * * *'
+    - cron: '30 2 * * *'
+    - cron: '30 3 * * *'
+    - cron: '30 4 * * *'
+    - cron: '30 5 * * *'
+    - cron: '30 6 * * *'
+    - cron: '30 8 * * *'
+    - cron: '30 9 * * *'
+    - cron: '30 10 * * *'
+    - cron: '30 12 * * *'
+    - cron: '30 13 * * *'
+    - cron: '30 14 * * *'
   workflow_dispatch:
     inputs:
       publish:
@@ -33,6 +44,7 @@ jobs:
         env:
           FACEBOOK_PAGE_ACCESS_TOKEN: ${{ secrets.FACEBOOK_PAGE_ACCESS_TOKEN }}
           GRAPH_API_VERSION: ${{ vars.GRAPH_API_VERSION || 'v25.0' }}
+          SCHEDULE_CRON: ${{ github.event.schedule }}
           PUBLISH: ${{ github.event_name == 'schedule' || github.event_name == 'push' || inputs.publish == true }}
         run: |
           python -m py_compile publish.py
@@ -42,12 +54,13 @@ jobs:
             python publish.py --preview
           fi
       - uses: actions/upload-artifact@v4
-        if: success()
+        if: always()
         with:
           name: hithalaga-media
           path: |
             post.jpg
             reel.mp4
+            image-credit.txt
       - name: Save publication history
         if: success()
         run: |
