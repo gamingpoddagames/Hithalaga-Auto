@@ -8,7 +8,7 @@ def render(post, video=False, story=False):
     palettes = [((31,24,67),(232,136,153)),((18,47,68),(239,174,135)),((58,22,49),(180,103,164)),((22,62,61),(211,166,130))]
     a,b = rng.choice(palettes)
     from scenes import scene
-    im=scene(post,(w,h),rng)
+    im=scene(post,(w,h),rng,credit_free=story)
     d=ImageDraw.Draw(im)
     fontpath="/usr/share/fonts/truetype/noto/NotoSansSinhala-Regular.ttf"
     font=ImageFont.truetype(fontpath,58)
@@ -31,19 +31,6 @@ def render(post, video=False, story=False):
         d.text((w//2,top+i*96),line,font=font,anchor="mt",fill=(255,245,205),stroke_width=2,stroke_fill=(30,20,40))
     d.text((w//2,h-290 if story else (h-250 if video else h-155)),"හිත ළඟ",font=small,anchor="mm",fill="white",stroke_width=2,stroke_fill=(30,20,40))
     if story:
-        credit=Path("image-credit.txt")
-        if credit.exists():
-            attribution=credit.read_text(encoding="utf-8")
-            if " | CC0 | " not in attribution and " | Public domain | " not in attribution:
-                cf=ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",20)
-                import textwrap
-                # Latin font supports URLs; replace unsupported author glyphs with readable escapes.
-                attribution=attribution.encode("ascii","backslashreplace").decode("ascii")
-                lines_credit=textwrap.wrap(attribution,width=85,break_long_words=True)
-                y=h-170-25*len(lines_credit)
-                d.rectangle((40,y-8,w-40,h-165),fill=(40,25,45))
-                for n,l in enumerate(lines_credit):
-                    d.text((w//2,y+n*25),l,font=cf,anchor="mt",fill="white")
         im.save("story.jpg",quality=94)
         return Path("story.jpg")
     im.save("post.jpg",quality=94)
