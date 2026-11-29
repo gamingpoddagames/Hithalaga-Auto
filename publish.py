@@ -58,6 +58,8 @@ caption = post+"\n\n— හිත ළඟ"
 credit=Path("image-credit.txt")
 if credit.exists():
     caption+="\n\n"+credit.read_text(encoding="utf-8")
+if video and Path("music-credit.txt").exists():
+    caption+="\n\n"+Path("music-credit.txt").read_text(encoding="utf-8")
 if video:
     start = check(requests.post(base+"/"+PAGE+"/video_reels",headers=headers,data={"upload_phase":"start"},timeout=45))
     video_id = start["video_id"]
@@ -72,6 +74,9 @@ else:
         result=check(requests.post(base+"/"+PAGE+"/photos",headers=headers,data={"caption":caption},files={"source":stream},timeout=90))
 if not result.get("id"):
     sys.exit("No publication ID returned")
-used.append({"hash":key(post),"slot":slot,"id":result["id"]})
+record={"hash":key(post),"slot":slot,"id":result["id"]}
+if video and Path("music-id.txt").exists():
+    record["music_id"]=Path("music-id.txt").read_text().strip()
+used.append(record)
 state.write_text(json.dumps(used,indent=2),encoding="utf-8")
 print("Published",result["id"])
