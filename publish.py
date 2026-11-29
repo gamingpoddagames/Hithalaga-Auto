@@ -66,6 +66,21 @@ me = check(requests.get(base+"/me",params={"fields":"id"},headers=headers,timeou
 if me.get("id") != PAGE:
     sys.exit("Wrong page token; no post sent")
 caption = post+"\n\n— හිත ළඟ"
+if not story:
+    # Batch mentions are not documented as supported by the publishing API.
+    # Use a natural follow invitation instead of attempting to bypass mention limits.
+    invitations=("තවත් ආදරණීය වදන් සඳහා හිත ළඟ සමඟ එකතු වෙන්න. ❤️","හිතට දැනෙන තවත් මතක වෙනුවෙන් හිත ළඟ Follow කරන්න.","ආදරය ගැන තවත් ලස්සන වදන් හිත ළඟින්. ❤️","හිත ළඟ සමඟ රැඳෙන්න.")
+    caption+="\n\n"+invitations[int(key(post),16)%len(invitations)]
+    # Optional literal mention trial, at most one per day; no notification guarantee.
+    enabled=os.environ.get("ENABLE_HIGHLIGHT_TEXT","false").lower()=="true"
+    day=now.strftime("%Y-%m-%d")
+    if enabled and not any(x.get("highlight_day")==day for x in used):
+        caption+="\n@highlight"
+        highlight_day=day
+    else:
+        highlight_day=None
+else:
+    highlight_day=None
 credit=Path("image-credit.txt")
 if credit.exists():
     caption+="\n\n"+credit.read_text(encoding="utf-8")
@@ -95,6 +110,8 @@ if not result.get("id"):
 record={"hash":key(post),"slot":slot,"id":result["id"],"type":"story" if story else ("reel" if video else "photo")}
 if video and Path("music-id.txt").exists():
     record["music_id"]=Path("music-id.txt").read_text().strip()
+if highlight_day:
+    record["highlight_day"]=highlight_day
 used.append(record)
 state.write_text(json.dumps(used,indent=2),encoding="utf-8")
 print("Published",result["id"])
