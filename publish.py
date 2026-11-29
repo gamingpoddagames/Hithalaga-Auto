@@ -1,0 +1,43 @@
+import json, os, re, sys
+from pathlib import Path
+from datetime import datetime
+from zoneinfo import ZoneInfo
+import requests
+
+PAGE = "61596712245573"
+posts = json.loads(Path("posts.json").read_text(encoding="utf-8"))
+state = Path("published.json")
+used = json.loads(state.read_text()) if state.exists() else []
+import hashlib
+def key(s):
+    return hashlib.sha256(s.strip().encode()).hexdigest()
+now = datetime.now(ZoneInfo("Asia/Colombo"))
+slot = now.strftime("%Y-%m-%d") + ":" + str(sum(now.hour >= h for h in (7,10,13,17,20)))
+if any(isinstance(x,dict) and x["slot"] == slot for x in used):
+    sys.exit("Slot already published")
+seen = {x["hash"] for x in used if isinstance(x,dict)}
+post = next((p for p in posts if key(p) not in seen), None)
+if not post:
+    sys.exit("Queue exhausted; add original content before next run")
+if "--preview" in sys.argv:
+    print(post)
+    sys.exit(0)
+token = os.environ.get("FACEBOOK_PAGE_ACCESS_TOKEN","")
+version = os.environ.get("GRAPH_API_VERSION","")
+if not token or not re.fullmatch(r"v\d+\.\d+",version):
+    sys.exit("Missing token or GRAPH_API_VERSION")
+base = "https://graph.facebook.com/" + version
+headers = {"Authorization":"Bearer " + token}
+def check(response):
+    if not response.ok:
+        sys.exit("Facebook API request failed: HTTP " + str(response.status_code))
+    return response.json()
+me = check(requests.get(base+"/me",params={"fields":"id"},headers=headers,timeout=30))
+if me.get("id") != PAGE:
+    sys.exit("Wrong page token; no post sent")
+result = check(requests.post(base+"/"+PAGE+"/feed",headers=headers,data={"message":post+"\n\n— හිත ළඟ"},timeout=45))
+if not result.get("id"):
+    sys.exit("No publication ID returned")
+used.append({"hash":key(post),"slot":slot,"id":result["id"]})
+state.write_text(json.dumps(used,indent=2),encoding="utf-8")
+print("Published",result["id"])
