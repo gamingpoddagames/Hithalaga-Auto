@@ -12,18 +12,31 @@ import hashlib
 def key(s):
     return hashlib.sha256(s.strip().encode()).hexdigest()
 now = datetime.now(ZoneInfo("Asia/Colombo"))
-slot = now.strftime("%Y-%m-%d") + ":" + str(sum(now.hour >= h for h in (7,10,13,17,20)))
-force_reel = os.environ.get("GITHUB_EVENT_NAME") == "push" and Path("publish-now.txt").read_text().startswith("REEL:")
-if force_reel:
+hours=(7,8,9,10,11,12,14,15,16,18,19,20)
+schedule=os.environ.get("SCHEDULE_CRON","")
+if schedule:
+    utc_hour=int(schedule.split()[1])
+    hour=(utc_hour+6)%24
+else:
+    hour=now.hour
+index=max((i for i,h in enumerate(hours) if h<=hour),default=0)
+slot=now.strftime("%Y-%m-%d")+":v2:"+str(index)
+
+manual = os.environ.get("GITHUB_EVENT_NAME") == "push"
+force_reel = manual and Path("publish-now.txt").read_text().startswith("REEL:")
+if manual:
     slot = "manual:" + key(Path("publish-now.txt").read_text())
 if any(isinstance(x,dict) and x["slot"] == slot for x in used):
     sys.exit("Slot already published")
 seen = {x["hash"] for x in used if isinstance(x,dict)}
 post = next((p for p in posts if key(p) not in seen), None)
 if not post:
-    sys.exit("Queue exhausted; add original content before next run")
+    from editorial import candidates
+    post=next((p for p in candidates() if key(p) not in seen),None)
+if not post:
+    sys.exit("Original content queue exhausted; no repeats published")
 from media import render
-video = force_reel or slot.endswith((":2",":5"))
+video = force_reel if manual else index%2==1
 asset = render(post, video)
 if "--preview" in sys.argv:
     print(post, asset)
@@ -42,6 +55,9 @@ me = check(requests.get(base+"/me",params={"fields":"id"},headers=headers,timeou
 if me.get("id") != PAGE:
     sys.exit("Wrong page token; no post sent")
 caption = post+"\n\n— හිත ළඟ"
+credit=Path("image-credit.txt")
+if credit.exists():
+    caption+="\n\n"+credit.read_text(encoding="utf-8")
 if video:
     start = check(requests.post(base+"/"+PAGE+"/video_reels",headers=headers,data={"upload_phase":"start"},timeout=45))
     video_id = start["video_id"]
