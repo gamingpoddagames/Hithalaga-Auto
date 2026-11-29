@@ -1,1 +1,1 @@
-PHOTO: 2026-11-29 owner requested a fresh photo post alongside the currently running new music reel.
+PHOTO: retry failed photo after repairing JSON history 2026-11-29.
