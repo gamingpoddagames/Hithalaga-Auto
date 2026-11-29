@@ -43,17 +43,16 @@ def render(post, video=False):
             od.text((w//2,top+i*96),line,font=font,anchor="mt",fill=(255,248,235,255),stroke_width=1,stroke_fill=(30,20,40,255))
         overlay.save("words.png")
         cmd=["ffmpeg","-y","-filter_complex_threads","1","-loop","1","-framerate","25","-i","scene.jpg","-loop","1","-framerate","25","-i","words.png"]
-        tracks=sorted(p for p in Path("music").glob("*") if p.suffix.lower() in {".mp3",".wav",".m4a"})
-        # Prefer cleared tracks; otherwise synthesize an original instrumental.
-        if not tracks:
-            from original_music import make_music
-            tracks=[make_music(Path("original_backing.wav"),post)]
-        if tracks:
-            cmd += ["-stream_loop","-1","-i",str(rng.choice(tracks))]
+        from music_source import select_music
+        track, music_id, music_credit = select_music(post,rng)
+        Path("music-id.txt").write_text(music_id,encoding="utf-8")
+        Path("music-credit.txt").write_text(music_credit,encoding="utf-8")
+        tracks=[track]
+        cmd += ["-stream_loop","-1","-i",str(track)]
         graph="[0:v]scale=2160:3840,zoompan=z=\'1+0.00018*on\':x=\'iw/2-iw/zoom/2\':y=\'ih/2-ih/zoom/2\':d=1:s=1080x1920:fps=25,setsar=1[bg];[1:v]format=rgba,fade=t=in:st=0.5:d=1:alpha=1,fade=t=out:st=10.5:d=1:alpha=1[txt];[bg][txt]overlay=x=0:y='if(lt(t,1.5),80*(1-min(t/1.5,1)),if(gt(t,10.5),-50*(t-10.5),0))':format=auto[v]"
         cmd += ["-filter_complex",graph,"-map","[v]"]
         if tracks:
-            cmd += ["-map","2:a:0","-af","volume=0.8,afade=t=in:d=0.5,afade=t=out:st=11:d=1","-c:a","aac","-b:a","160k"]
+            cmd += ["-map","2:a:0","-af","volume=0.8,afade=t=in:d=0.5,afade=t=out:st=11:d=1","-c:a","aac","-ar","44100","-b:a","160k"]
         else:
             cmd += ["-an"]
         cmd += ["-t","12","-c:v","libx264","-threads","2","-pix_fmt","yuv420p","-movflags","+faststart","reel.mp4"]
