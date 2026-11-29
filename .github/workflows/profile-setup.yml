@@ -1,0 +1,35 @@
+name: Hithalaga Page profile setup
+on:
+  push:
+    branches: [main]
+    paths: ['profile-setup-now.txt']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: hithalaga-profile
+  cancel-in-progress: false
+jobs:
+  profile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          sudo apt-get update
+          sudo apt-get install -y fonts-noto-core
+          pip install requests pillow
+      - run: python profile_setup.py
+        env:
+          FACEBOOK_PAGE_ACCESS_TOKEN: ${{ secrets.FACEBOOK_PAGE_ACCESS_TOKEN }}
+          GRAPH_API_VERSION: ${{ vars.GRAPH_API_VERSION || 'v25.0' }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: hithalaga-branding
+          path: |
+            profile.jpg
+            cover.jpg
