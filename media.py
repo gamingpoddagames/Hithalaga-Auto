@@ -2,6 +2,24 @@ import hashlib, random, math, subprocess, os
 from PIL import Image, ImageDraw, ImageFont
 from pathlib import Path
 
+def brand_background(im, fontpath, rng, top, bottom):
+    w,h=im.size
+    layer=Image.new("RGBA",(w,h),(0,0,0,0))
+    # Low-opacity diagonal marks are baked into the photograph, not an opaque box.
+    font=ImageFont.truetype(fontpath,44)
+    mark=Image.new("RGBA",(240,90),(0,0,0,0))
+    md=ImageDraw.Draw(mark)
+    md.text((120,45),"හිත ළඟ",font=font,anchor="mm",fill=(255,255,255,60),stroke_width=1,stroke_fill=(15,10,25,48))
+    mark=mark.rotate(24,resample=Image.Resampling.BICUBIC,expand=True)
+    for row,y in enumerate(range(150,h-180,300)):
+        for x in range(95+(row%2)*155,w-100,330):
+            if top-85 < y < bottom+85:
+                continue
+            xx=x+rng.randint(-22,22)
+            yy=y+rng.randint(-20,20)
+            layer.alpha_composite(mark,(xx-mark.width//2,yy-mark.height//2))
+    return Image.alpha_composite(im.convert("RGBA"),layer).convert("RGB")
+
 def render(post, video=False, story=False):
     rng = random.Random(int(hashlib.sha256(post.encode()).hexdigest(),16))
     w,h = (1080,1920) if video or story else (1080,1350)
@@ -20,8 +38,9 @@ def render(post, video=False, story=False):
             lines.append(line);line=word
         else: line=candidate
     if line: lines.append(line)
-    background=im.copy()
     top=h//2-len(lines)*48
+    im=brand_background(im,fontpath,rng,top-65,top+len(lines)*96+45)
+    background=im.copy()
     glass=Image.new("RGBA",(w,h))
     gd=ImageDraw.Draw(glass)
     gd.rounded_rectangle((75,top-65,1005,top+len(lines)*96+45),radius=48,fill=(*a,175),outline=(255,211,159,220),width=3)
