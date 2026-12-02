@@ -1,9 +1,14 @@
-import io, re, html, hashlib
+import io, re, html, hashlib, json
 import requests
 from PIL import Image, ImageOps, ImageEnhance
 from pathlib import Path
 
 def scene(post, size, rng, *, credit_free=False):
+    history=Path("published.json")
+    records=json.loads(history.read_text(encoding="utf-8")) if history.exists() else []
+    used_ids={r.get("background_id") for r in records if isinstance(r,dict)}
+    used_hashes={r.get("background_sha256") for r in records if isinstance(r,dict)}
+    used_sources={r.get("background_source") for r in records if isinstance(r,dict)}
     groups=[
       (("වැස්","කුඩ"),["rain umbrella couple","rain Sri Lanka"]),
       (("මුහුද","හිරු"),["Sri Lanka beach sunset","Mirissa sunset"]),
@@ -16,6 +21,7 @@ def scene(post, size, rng, *, credit_free=False):
       (("තරු",),["Sri Lanka night sky"])
     ]
     queries=next((q for words,q in groups if any(k in post for k in words)),["couple silhouette sunset","Sri Lanka beach sunset","Ella Sri Lanka landscape"])
+    queries=list(dict.fromkeys(queries + ['Sri Lanka romantic landscape', 'Sri Lanka botanical garden', 'Sri Lanka coastal scenery', 'Sri Lanka mountains landscape', 'Sri Lanka waterfall', 'Sri Lanka sunset']))
     rng.shuffle(queries)
     headers={"User-Agent":"HithalagaEditorial/1.0 (https://github.com/gamingpoddagames/Hithalaga-Auto)"}
     def clean(s):
@@ -33,10 +39,15 @@ def scene(post, size, rng, *, credit_free=False):
                     if license not in ("CC0","Public domain","CC BY 4.0","CC BY 3.0","CC BY 2.0"): continue
                     if credit_free and license not in ("CC0","Public domain"): continue
                     if info.get("mime") not in ("image/jpeg","image/png"): continue
+                    source=info.get("descriptionurl","")
+                    background_id="commons:"+str(p["pageid"])
+                    if background_id in used_ids or source in used_sources: continue
                     url=info.get("thumburl") or info["url"]
                     response=requests.get(url,headers=headers,timeout=25)
                     response.raise_for_status()
                     if len(response.content)>20000000: continue
+                    digest=hashlib.sha256(response.content).hexdigest()
+                    if digest in used_hashes: continue
                     img=Image.open(io.BytesIO(response.content)).convert("RGB")
                     if min(img.size)<600: continue
                     img=ImageOps.fit(img,size,method=Image.Resampling.LANCZOS)
@@ -46,8 +57,9 @@ def scene(post, size, rng, *, credit_free=False):
                     source=info.get("descriptionurl","")
                     license_url=meta.get("LicenseUrl",{}).get("value","")
                     Path("image-credit.txt").write_text(f"Photo: {author} | {license} | {source} {license_url} | Cropped, colour graded, text overlay.",encoding="utf-8")
-                    print("Selected photo:",p["title"])
+                    Path("background-receipt.json").write_text(json.dumps({"background_id":background_id,"background_sha256":digest,"background_source":source}),encoding="utf-8")
+                    print("Selected unique photo:",p["title"],background_id)
                     return img
                 except Exception: continue
         except Exception: continue
-    raise RuntimeError("No suitable reusable photo available; skip rather than publish mismatched placeholder")
+    raise RuntimeError("No suitable unused photo available; skip rather than publish mismatched placeholder")
