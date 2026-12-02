@@ -30,7 +30,8 @@ if story and not manual:
 if manual:
     slot = "manual:" + key(Path("publish-now.txt").read_text())
 if any(isinstance(x,dict) and x["slot"] == slot for x in used):
-    sys.exit("Slot already published")
+    print("Slot already published")
+    sys.exit(0)
 seen = {x["hash"] for x in used if isinstance(x,dict)}
 post = next((p for p in posts if key(p) not in seen), None)
 if not post:
@@ -114,4 +115,4 @@ if highlight_day:
     record["highlight_day"]=highlight_day
 used.append(record)
 state.write_text(json.dumps(used,indent=2),encoding="utf-8")
-print("Published",result["id"])
+print("Submitted to Facebook",result["id"])
