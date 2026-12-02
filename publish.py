@@ -49,7 +49,9 @@ if manual and Path("publish-now.txt").read_text().startswith("CHECK:"):
     sys.exit(0)
 from media import render
 video = not story and (force_reel if manual else index%2==1)
+Path("background-receipt.json").unlink(missing_ok=True)
 asset = render(post, video, story=story)
+background_receipt=json.loads(Path("background-receipt.json").read_text(encoding="utf-8"))
 if "--preview" in sys.argv:
     print(post, asset)
     sys.exit(0)
@@ -113,6 +115,7 @@ if video and Path("music-id.txt").exists():
     record["music_id"]=Path("music-id.txt").read_text().strip()
 if highlight_day:
     record["highlight_day"]=highlight_day
+record.update(background_receipt)
 used.append(record)
 state.write_text(json.dumps(used,indent=2),encoding="utf-8")
 print("Submitted to Facebook",result["id"])
