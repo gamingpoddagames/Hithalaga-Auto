@@ -140,5 +140,14 @@
     "type": "reel",
     "music_id": "commons:202399004",
     "highlight_day": "2026-12-02"
+  },
+  {
+    "hash": "5a455256f40e002146beb56eae7deb7287be15c97dfa39af41dd3fa20ed76cab",
+    "slot": "manual:ac7892d08dbeb10a8798887b00b40060df77488cea49a67adbf6b0f1c74ce4e1",
+    "id": "122109778731557074",
+    "type": "photo",
+    "background_id": "commons:23468278",
+    "background_sha256": "ee2cc7eebd693ed53d14b4f76956fa1221bd316af3776e375f581b78ec7d0b43",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Sri_Lanka_-_Kandy_Botanical_Garden_-_Orchids_-_04_(1757497946).jpg"
   }
 ]
