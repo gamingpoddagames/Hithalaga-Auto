@@ -169,5 +169,14 @@
     "background_id": "commons:55206089",
     "background_sha256": "617fe779f45450292963b8346c487cb2ed255fb4c5e6467a73b39e9003e03a05",
     "background_source": "https://commons.wikimedia.org/wiki/File:Nuwara_Eliya_lake_-_panoramio.jpg"
+  },
+  {
+    "hash": "a2481e9e2260e571dd9b0f0b2332645e39798cca4cab784f2911a27cf0e1d370",
+    "slot": "2026-12-03:v2:2",
+    "id": "122110088469557074",
+    "type": "photo",
+    "background_id": "commons:184662446",
+    "background_sha256": "e653dbad5bf124e737717e9af7f1245be67de695a949e6ba98cd415163fde2a0",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Thiranagama_Sri_Lanka_Riff_Hotel_5-star_resort_Rooftop_sunset_dining.jpg"
   }
 ]
