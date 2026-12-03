@@ -234,5 +234,15 @@
     "background_id": "commons:44472535",
     "background_sha256": "10b4d8e59886322a3bbb023fc8e2eeda43c8382156704677c5dd9ec2872ca598",
     "background_source": "https://commons.wikimedia.org/wiki/File:Annals_of_the_Royal_Botanic_Gardens,_Peradeniya_BHL2915482.jpg"
+  },
+  {
+    "hash": "f8a8c553b753a329d9f0b282f83d1dbf11b56a3803061dc65be88f9412ec60b7",
+    "slot": "2026-12-03:v2:7",
+    "id": "1820365452553475",
+    "type": "reel",
+    "music_id": "commons:202822314",
+    "background_id": "commons:24487875",
+    "background_sha256": "596fde3e07a731573753c34392c73b005ec8630b9d5d256c255f9f416f5076b9",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Mirissa,_sunset_(6517708167).jpg"
   }
 ]
