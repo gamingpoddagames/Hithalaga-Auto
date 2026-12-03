@@ -216,5 +216,14 @@
     "background_id": "commons:61857309",
     "background_sha256": "05836aaa856b4afb26b49b5c867fa80a3d7aee6bc9891af2f821457222f3113b",
     "background_source": "https://commons.wikimedia.org/wiki/File:Negombo_Beach_resort_pool_(Unsplash).jpg"
+  },
+  {
+    "hash": "ad17bec87065921b1ffc829ad0e6c9860052eab8ce5aae8b34169798cda1ed4d",
+    "slot": "2026-12-03:v2:6",
+    "id": "122110297683557074",
+    "type": "photo",
+    "background_id": "commons:63899894",
+    "background_sha256": "ab70dc26e302bb1541e276e3b1ddc175cd550b60758ff346964870232c86b689",
+    "background_source": "https://commons.wikimedia.org/wiki/File:The_Library_of_Birmingham_-_Artists_Impression_-_viewed_by_a_couple_(4368393141).jpg"
   }
 ]
