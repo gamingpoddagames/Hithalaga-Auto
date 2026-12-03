@@ -272,5 +272,15 @@
     "background_id": "commons:83623296",
     "background_sha256": "e46bd5ace748625b3ce72219b4216eed0f0eb98c64c73e615ee178c32a52df4a",
     "background_source": "https://commons.wikimedia.org/wiki/File:Sri_Lanka,_Peradeniya_Botanical_Gardens,_Landscaped_Forest.jpg"
+  },
+  {
+    "hash": "896b6e7c3070fed24583cdfb5c3eea9b9a4d3f6a2fcb90362468ed0fde10e34d",
+    "slot": "2026-12-03:v2:11",
+    "id": "1693467618856028",
+    "type": "reel",
+    "music_id": "commons:202822316",
+    "background_id": "commons:52016447",
+    "background_sha256": "773e3f67bdf7c5a81cb498ead8fa6dd8bace71c3b1e1beb61feee1d99ceb7708",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Eisenbahnbr%C3%BCcke_Ella_Sri_Lanka_(29445820324).jpg"
   }
 ]
