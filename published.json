@@ -263,5 +263,14 @@
     "background_id": "commons:42084464",
     "background_sha256": "5e28c46deffda4c13d62d321a7f46fdb9853c6c7e336c52da302063853f16faa",
     "background_source": "https://commons.wikimedia.org/wiki/File:My_Autumn_World_Has_Been_No_Picnic_(8143540739).jpg"
+  },
+  {
+    "hash": "790464cc0cb454854fa3fc84a2128a863a40a6cd0960f8f14ce5e8ec32736bd6",
+    "slot": "2026-12-03:v2:10",
+    "id": "122110448097557074",
+    "type": "photo",
+    "background_id": "commons:83623296",
+    "background_sha256": "e46bd5ace748625b3ce72219b4216eed0f0eb98c64c73e615ee178c32a52df4a",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Sri_Lanka,_Peradeniya_Botanical_Gardens,_Landscaped_Forest.jpg"
   }
 ]
