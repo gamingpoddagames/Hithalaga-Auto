@@ -253,5 +253,15 @@
     "background_id": "commons:97364281",
     "background_sha256": "f0d010b24fd172f5695174ac3096a1fb7df7f86a85ab68b019f38968c82d4f2d",
     "background_source": "https://commons.wikimedia.org/wiki/File:Ella_Valley,_Sri_Lanka,_Cloud_forest_in_the_mountains.jpg"
+  },
+  {
+    "hash": "d558a575c2f5c427790a5ac1365082629ce0714cb42c9332100e1feb5b6acd69",
+    "slot": "2026-12-03:v2:9",
+    "id": "1204332865595456",
+    "type": "reel",
+    "music_id": "commons:202822315",
+    "background_id": "commons:42084464",
+    "background_sha256": "5e28c46deffda4c13d62d321a7f46fdb9853c6c7e336c52da302063853f16faa",
+    "background_source": "https://commons.wikimedia.org/wiki/File:My_Autumn_World_Has_Been_No_Picnic_(8143540739).jpg"
   }
 ]
