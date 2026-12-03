@@ -178,5 +178,14 @@
     "background_id": "commons:184662446",
     "background_sha256": "e653dbad5bf124e737717e9af7f1245be67de695a949e6ba98cd415163fde2a0",
     "background_source": "https://commons.wikimedia.org/wiki/File:Thiranagama_Sri_Lanka_Riff_Hotel_5-star_resort_Rooftop_sunset_dining.jpg"
+  },
+  {
+    "hash": "dcb498a6c8251f124a0e123334a86c6dd79ca9d9252ab92142f307800bc90f3a",
+    "slot": "2026-12-03:story:4",
+    "id": "1174661912178644",
+    "type": "story",
+    "background_id": "commons:54668652",
+    "background_sha256": "3190a2f74ddc8908ec4a627763f12d69e6f48d85c99b140c6d26c0257deb2cfe",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Group_of_animals_group_of_animals.jpg"
   }
 ]
