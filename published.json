@@ -244,5 +244,14 @@
     "background_id": "commons:24487875",
     "background_sha256": "596fde3e07a731573753c34392c73b005ec8630b9d5d256c255f9f416f5076b9",
     "background_source": "https://commons.wikimedia.org/wiki/File:Mirissa,_sunset_(6517708167).jpg"
+  },
+  {
+    "hash": "bfb6287249335102148305f86cc0199dce7b7af00fe9d69081b69ab0112e2211",
+    "slot": "2026-12-03:v2:8",
+    "id": "122110357251557074",
+    "type": "photo",
+    "background_id": "commons:97364281",
+    "background_sha256": "f0d010b24fd172f5695174ac3096a1fb7df7f86a85ab68b019f38968c82d4f2d",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Ella_Valley,_Sri_Lanka,_Cloud_forest_in_the_mountains.jpg"
   }
 ]
