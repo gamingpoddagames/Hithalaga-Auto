@@ -348,5 +348,15 @@
     "background_id": "commons:92944034",
     "background_sha256": "36413d5000eb45660da687fa2070f0b8e13e0c0f3f54981b4c50406c8d94fea5",
     "background_source": "https://commons.wikimedia.org/wiki/File:Ella_-_Sri_lanka_-_Flickr_-_Damith_Danthanarayana_Photography.jpg"
+  },
+  {
+    "hash": "75975112f0a81e1b767c3a645562c74ad830b80a333b056e63a78efd2be898c0",
+    "slot": "2026-12-04:v2:5",
+    "id": "1105095895899044",
+    "type": "reel",
+    "music_id": "commons:202822312",
+    "background_id": "commons:97363026",
+    "background_sha256": "6261abd814c26d53eb453e983150f2ed1ac38b9f78d5640dd1096939e9cb7bc5",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Ella_Valley,_Sri_Lanka,_Mountains_in_clouds.jpg"
   }
 ]
