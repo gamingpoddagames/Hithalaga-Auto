@@ -339,5 +339,14 @@
     "background_id": "commons:92254639",
     "background_sha256": "a9c64a9f4dbab5ce88724e16c857bf7736abef2d374a370670a7534b89c3ada4",
     "background_source": "https://commons.wikimedia.org/wiki/File:Royal_Island_at_Dusk_-_Flickr_-_%C2%A9_Ahmed_Amir.jpg"
+  },
+  {
+    "hash": "ea3f362167abe1ca43c5b2fdd38108a67ea31bebc2790399082a54eb7d09f30b",
+    "slot": "2026-12-04:v2:4",
+    "id": "122110755321557074",
+    "type": "photo",
+    "background_id": "commons:92944034",
+    "background_sha256": "36413d5000eb45660da687fa2070f0b8e13e0c0f3f54981b4c50406c8d94fea5",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Ella_-_Sri_lanka_-_Flickr_-_Damith_Danthanarayana_Photography.jpg"
   }
 ]
