@@ -367,5 +367,14 @@
     "background_id": "commons:97364279",
     "background_sha256": "0e03ac786e7cb10a7ada3759cdeb0051cdc85f9702a91ee9fc252dc48c7628e0",
     "background_source": "https://commons.wikimedia.org/wiki/File:Ella_Valley,_Sri_Lanka,_Cloud_forest_in_fog.jpg"
+  },
+  {
+    "hash": "cfbfd7d9c0100f0af55557583a0334acf144f338328d3b5f2d79d1bedb2dfc3b",
+    "slot": "2026-12-04:story:9",
+    "id": "2366887330727361",
+    "type": "story",
+    "background_id": "commons:173566450",
+    "background_sha256": "2cd9bc24d30274058ef912d6a78a44bc056a6b64842182467549129a2701bf9f",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Moscow,_Paveletskaya_Square,_sunshower,_Aug_2025_08.jpg"
   }
 ]
