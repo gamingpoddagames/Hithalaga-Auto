@@ -291,5 +291,15 @@
     "background_id": "commons:108923425",
     "background_sha256": "9c5d512f6ec2b4086e8daa332324a382231ec664ff7d013222ada69327e588d3",
     "background_source": "https://commons.wikimedia.org/wiki/File:Sri_Lanka_Grand_Hotel_flowers_E.jpg"
+  },
+  {
+    "hash": "120e23484d7bcea2a003bd7b2bc95701ba5e1bd714229808d2eeef21857abac1",
+    "slot": "2026-12-04:v2:0",
+    "id": "122110638849557074",
+    "type": "photo",
+    "highlight_day": "2026-12-04",
+    "background_id": "commons:83665736",
+    "background_sha256": "e579893c5ab5054eb1c5af691b688e6a77817237813a0e63f89cd5eba7c07e7d",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Sri_Lanka,_Tea_plantations_near_Nuwara_Eliya,_Picking_tea_leaves.jpg"
   }
 ]
