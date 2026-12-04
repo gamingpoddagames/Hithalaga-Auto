@@ -358,5 +358,14 @@
     "background_id": "commons:97363026",
     "background_sha256": "6261abd814c26d53eb453e983150f2ed1ac38b9f78d5640dd1096939e9cb7bc5",
     "background_source": "https://commons.wikimedia.org/wiki/File:Ella_Valley,_Sri_Lanka,_Mountains_in_clouds.jpg"
+  },
+  {
+    "hash": "ca7bc231034cb9109de29f84bc8bb2850717eca896468606edfd60945aa34561",
+    "slot": "2026-12-04:v2:6",
+    "id": "122111039889557074",
+    "type": "photo",
+    "background_id": "commons:97364279",
+    "background_sha256": "0e03ac786e7cb10a7ada3759cdeb0051cdc85f9702a91ee9fc252dc48c7628e0",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Ella_Valley,_Sri_Lanka,_Cloud_forest_in_fog.jpg"
   }
 ]
