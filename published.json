@@ -376,5 +376,15 @@
     "background_id": "commons:173566450",
     "background_sha256": "2cd9bc24d30274058ef912d6a78a44bc056a6b64842182467549129a2701bf9f",
     "background_source": "https://commons.wikimedia.org/wiki/File:Moscow,_Paveletskaya_Square,_sunshower,_Aug_2025_08.jpg"
+  },
+  {
+    "hash": "81bbb15d080951382a7078c41141a2f8be2cea5c4940718562447c4b0f8f55e1",
+    "slot": "2026-12-04:v2:7",
+    "id": "929337470169564",
+    "type": "reel",
+    "music_id": "commons:202237577",
+    "background_id": "commons:23468275",
+    "background_sha256": "e40c06fd2f29aed36b3b69e603d4952ef0a7602695f3de2f104e426e9b39b5c5",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Sri_Lanka_-_Kandy_Botanical_Garden_-_Orchids_-_05_(1756632367).jpg"
   }
 ]
