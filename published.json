@@ -425,5 +425,14 @@
     "background_id": "commons:75309042",
     "background_sha256": "01335f9613fc4f8d797714eb0c3c473de902dd4202ecaa8615193c6dac52b811",
     "background_source": "https://commons.wikimedia.org/wiki/File:Moon_Plains.jpg"
+  },
+  {
+    "hash": "d0ed7a942918c0d6eb76c78cd2941bcf857f1747c974fe4b932c94ab4f254228",
+    "slot": "2026-12-05:story:15",
+    "id": "2627279844445383",
+    "type": "story",
+    "background_id": "commons:44472542",
+    "background_sha256": "86447d251c8b988272ad104e8117c23cb0c9cf3bbd5a6e7aac1e041a2ff42e00",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Annals_of_the_Royal_Botanic_Gardens,_Peradeniya_BHL2915545.jpg"
   }
 ]
