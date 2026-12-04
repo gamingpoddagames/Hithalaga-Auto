@@ -406,5 +406,14 @@
     "background_id": "commons:190087025",
     "background_sha256": "b9223dcbb7a53a75056a4e088807deeefe37018a96844430665769692aad5ade",
     "background_source": "https://commons.wikimedia.org/wiki/File:Red_Roses_in_Sri_Lanka_by_Prasanna_Kumara_Dissanayake.jpg"
+  },
+  {
+    "hash": "9e0cd92fc0c3b816d902eb96ef27c4ea65c4d7975a6246d0633a3d8494e82496",
+    "slot": "2026-12-05:v2:10",
+    "id": "122111123703557074",
+    "type": "photo",
+    "background_id": "commons:82425986",
+    "background_sha256": "d0bab2db9d288c85a5d7d27efe94afdebbf4424b7677b4e33e0b3f3d3b66ce8d",
+    "background_source": "https://commons.wikimedia.org/wiki/File:In_Mactuff_village_there_are_74_families_and_approximately_300_people,_most_adults_in_Mactuff_work_as_plantation_workers_for_Lindula_Estate_in_the_tea_region_Nuwara_Eliya_in_Sri_Lanka._(10704426154).jpg"
   }
 ]
