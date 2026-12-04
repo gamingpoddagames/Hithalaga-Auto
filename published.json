@@ -415,5 +415,15 @@
     "background_id": "commons:82425986",
     "background_sha256": "d0bab2db9d288c85a5d7d27efe94afdebbf4424b7677b4e33e0b3f3d3b66ce8d",
     "background_source": "https://commons.wikimedia.org/wiki/File:In_Mactuff_village_there_are_74_families_and_approximately_300_people,_most_adults_in_Mactuff_work_as_plantation_workers_for_Lindula_Estate_in_the_tea_region_Nuwara_Eliya_in_Sri_Lanka._(10704426154).jpg"
+  },
+  {
+    "hash": "0f8cbc60cd8178166106c90e3e519c12b9547d63d13d1f268496f6283fbd67a4",
+    "slot": "2026-12-05:v2:11",
+    "id": "1835301611021849",
+    "type": "reel",
+    "music_id": "commons:202822307",
+    "background_id": "commons:75309042",
+    "background_sha256": "01335f9613fc4f8d797714eb0c3c473de902dd4202ecaa8615193c6dac52b811",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Moon_Plains.jpg"
   }
 ]
