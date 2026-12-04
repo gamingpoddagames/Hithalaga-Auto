@@ -301,5 +301,15 @@
     "background_id": "commons:83665736",
     "background_sha256": "e579893c5ab5054eb1c5af691b688e6a77817237813a0e63f89cd5eba7c07e7d",
     "background_source": "https://commons.wikimedia.org/wiki/File:Sri_Lanka,_Tea_plantations_near_Nuwara_Eliya,_Picking_tea_leaves.jpg"
+  },
+  {
+    "hash": "1677409a68cae365e1d366adbcd33fe20bf1fa02a9cdaaf0ff5200bdb3162701",
+    "slot": "2026-12-04:v2:1",
+    "id": "1150911237914725",
+    "type": "reel",
+    "music_id": "commons:204138832",
+    "background_id": "commons:28979075",
+    "background_sha256": "1f1eadee91f846449d6ccaf9f7ff04f5443ca6ab8a199b0820f2dbc4363413ab",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Gregory_Lake_2.jpg"
   }
 ]
