@@ -396,5 +396,15 @@
     "background_id": "commons:54668640",
     "background_sha256": "06abd543c68a77384b3eceef45d7f8c3ddd86ce07c52263c1ef80a7bf7395e43",
     "background_source": "https://commons.wikimedia.org/wiki/File:An_elephant_plowing_from_a_later_German_edition_of_1628.jpg"
+  },
+  {
+    "hash": "de06969bda0f25a2225af7e040595bb1f2f6645a44dce90037ab0e5155bbbb52",
+    "slot": "2026-12-05:v2:9",
+    "id": "1709423054026954",
+    "type": "reel",
+    "music_id": "commons:202237578",
+    "background_id": "commons:190087025",
+    "background_sha256": "b9223dcbb7a53a75056a4e088807deeefe37018a96844430665769692aad5ade",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Red_Roses_in_Sri_Lanka_by_Prasanna_Kumara_Dissanayake.jpg"
   }
 ]
