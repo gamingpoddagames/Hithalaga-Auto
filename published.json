@@ -329,5 +329,15 @@
     "background_id": "commons:177500234",
     "background_sha256": "f3caf5f86a718d1293545d7917fac355939b505a93a5c5e2dbf0f0a7b2bb206d",
     "background_source": "https://commons.wikimedia.org/wiki/File:Helen_Eaton_Jacoby_card_with_letter_to_Fidelia_Anderson,_1916-09-11_-_DPLA_-_260f17588a7669ed226f288b345cd933_(page_13).jpg"
+  },
+  {
+    "hash": "f87c682d6ee902d1467ef41c12be6a25503eab0e874ae5ade0f93f11c5530bd8",
+    "slot": "2026-12-04:v2:3",
+    "id": "3345080192344968",
+    "type": "reel",
+    "music_id": "commons:202648346",
+    "background_id": "commons:92254639",
+    "background_sha256": "a9c64a9f4dbab5ce88724e16c857bf7736abef2d374a370670a7534b89c3ada4",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Royal_Island_at_Dusk_-_Flickr_-_%C2%A9_Ahmed_Amir.jpg"
   }
 ]
