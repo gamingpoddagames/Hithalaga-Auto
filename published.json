@@ -453,5 +453,14 @@
     "background_id": "commons:18831105",
     "background_sha256": "b2007b6e231dae44cf491212b5563b3a1c3fd41dcbc507b034a489f275c2bc8b",
     "background_source": "https://commons.wikimedia.org/wiki/File:Lt._Commander_Lauren_Nilsen_-_Flickr_-_familymwr.jpg"
+  },
+  {
+    "hash": "4252e351028bfe5b88654f848c8ce489b7e6518479fcd571d174131556e6f0df",
+    "slot": "2026-12-05:v2:2",
+    "id": "122111454993557074",
+    "type": "photo",
+    "background_id": "commons:97363037",
+    "background_sha256": "45a19d6f2fb24b1b070caaacdb688b0d1399913e98ee9b126a7779fc537f976b",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Ella_Valley,_Sri_Lanka,_Cloud_forest.jpg"
   }
 ]
