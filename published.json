@@ -481,5 +481,14 @@
     "background_id": "commons:97363025",
     "background_sha256": "e598ac4a7c8c7e7a903787edd2df3adb0cc39bb7da3cfe199e6655d77ec03146",
     "background_source": "https://commons.wikimedia.org/wiki/File:Ella_Valley,_Sri_Lanka,_Mountain_slopes_under_clouds.jpg"
+  },
+  {
+    "hash": "629944f5bb79a477f279cb286f51663a095dde8bb594c54dd7d6d5eabb06542a",
+    "slot": "2026-12-05:v2:4",
+    "id": "122111530689557074",
+    "type": "photo",
+    "background_id": "commons:30149103",
+    "background_sha256": "08f6c3ae6c929f4646d11b4aa026197eb59ba9c7358b5b307c4be2c71f48abbe",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Rain_gage,_part_1_(9654502560).jpg"
   }
 ]
