@@ -528,5 +528,15 @@
     "background_id": "commons:82426018",
     "background_sha256": "781746c4e816f100e89f663c1fff9be21a2e0801006aa2fa5082835b28a0fa05",
     "background_source": "https://commons.wikimedia.org/wiki/File:Mactuff_Village_a_community_of_plantation_workers_for_Lindula_Estate_in_the_tea_region_Nuwara_Eliya_in_Sri_Lanka._AusAID_funds_toilets_and_sanitation_programs_in_partnership_with_World_Vision_in_Mactuff_Village._(10700076773).jpg"
+  },
+  {
+    "hash": "b07986172a151d876a89bd0e5e582790ff10631a53cfa9c02368e368ee24055f",
+    "slot": "2026-12-06:v2:8",
+    "id": "122111643063557074",
+    "type": "photo",
+    "highlight_day": "2026-12-06",
+    "background_id": "commons:59561626",
+    "background_sha256": "2de4424c89536c47f29d89a566f4c01a7df4b4326defc1b7c9397dc099e31b02",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Lake_Gregory,_Nuwara_Eliya_-_panoramio.jpg"
   }
 ]
