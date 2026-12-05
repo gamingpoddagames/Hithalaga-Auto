@@ -509,5 +509,14 @@
     "background_id": "commons:39104853",
     "background_sha256": "7a657352f769cb7514d9b0f15ae55b8cd82b33b0e05b42237ad1d1611fb9c48e",
     "background_source": "https://commons.wikimedia.org/wiki/File:Sunrise_in_Hill_Country.jpg"
+  },
+  {
+    "hash": "66beffbe9cfbeadd33a80c0e3d3eeace098708ba58d66daaa48a55095976a845",
+    "slot": "2026-12-05:story:9",
+    "id": "4134023280066198",
+    "type": "story",
+    "background_id": "commons:108923420",
+    "background_sha256": "44de042c61d5283101da5355f2cc119dfed53ab419efeb7b0c7879b66db112aa",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Sri_Lanka_Grand_Hotel_flowers_D.jpg"
   }
 ]
