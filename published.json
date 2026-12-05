@@ -518,5 +518,15 @@
     "background_id": "commons:108923420",
     "background_sha256": "44de042c61d5283101da5355f2cc119dfed53ab419efeb7b0c7879b66db112aa",
     "background_source": "https://commons.wikimedia.org/wiki/File:Sri_Lanka_Grand_Hotel_flowers_D.jpg"
+  },
+  {
+    "hash": "85a21a72f0d24f7d2b611357d83a5e55aec864bc398dafc89e2a1e8380a70ac1",
+    "slot": "2026-12-05:v2:7",
+    "id": "2151845645469850",
+    "type": "reel",
+    "music_id": "commons:204293209",
+    "background_id": "commons:82426018",
+    "background_sha256": "781746c4e816f100e89f663c1fff9be21a2e0801006aa2fa5082835b28a0fa05",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Mactuff_Village_a_community_of_plantation_workers_for_Lindula_Estate_in_the_tea_region_Nuwara_Eliya_in_Sri_Lanka._AusAID_funds_toilets_and_sanitation_programs_in_partnership_with_World_Vision_in_Mactuff_Village._(10700076773).jpg"
   }
 ]
