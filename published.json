@@ -434,5 +434,14 @@
     "background_id": "commons:44472542",
     "background_sha256": "86447d251c8b988272ad104e8117c23cb0c9cf3bbd5a6e7aac1e041a2ff42e00",
     "background_source": "https://commons.wikimedia.org/wiki/File:Annals_of_the_Royal_Botanic_Gardens,_Peradeniya_BHL2915545.jpg"
+  },
+  {
+    "hash": "89f7819c5b5b11d6627d7bc5c2f6da7d9a3f50aaf99129632bbf3ece185fbc4a",
+    "slot": "2026-12-05:v2:0",
+    "id": "122111351487557074",
+    "type": "photo",
+    "background_id": "commons:155000162",
+    "background_sha256": "ec711297c4cd9cf5ae2ee9b6652be6d59b9e468d4c0a250b0fa28db4e1659ea5",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Helen_%22Nellie%22_McCluer_letter,_Stillwater,_Minnesota_-_DPLA_-_8e162350adad277998cc77e47a7cea15_(page_7).jpg"
   }
 ]
