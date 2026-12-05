@@ -471,5 +471,15 @@
     "background_id": "commons:113381642",
     "background_sha256": "480d5eef6dbc44e68252b45ee5c49c37bbb41647ed5d0b232806095f2ea201de",
     "background_source": "https://commons.wikimedia.org/wiki/File:Francesco_Fidanza_-_A_moonlit_river_landscape_with_fishermen_working_by_torchlight,_the_Temple_of_Vesta_in_the_right_background.jpg"
+  },
+  {
+    "hash": "eb437766ba3fd718a21ffb1499cbe66bf2eb7b10173e1e3562a883d1dda210ce",
+    "slot": "2026-12-05:v2:3",
+    "id": "1151986374143554",
+    "type": "reel",
+    "music_id": "commons:204138840",
+    "background_id": "commons:97363025",
+    "background_sha256": "e598ac4a7c8c7e7a903787edd2df3adb0cc39bb7da3cfe199e6655d77ec03146",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Ella_Valley,_Sri_Lanka,_Mountain_slopes_under_clouds.jpg"
   }
 ]
