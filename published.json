@@ -557,5 +557,15 @@
     "background_id": "commons:177500201",
     "background_sha256": "4c9aa20bc7073c38161189734e5a14f661e5042863e157324abddf4d60657a3e",
     "background_source": "https://commons.wikimedia.org/wiki/File:Helen_Eaton_Jacoby_card_with_letter_to_Fidelia_Anderson,_1916-09-11_-_DPLA_-_260f17588a7669ed226f288b345cd933_(page_7).jpg"
+  },
+  {
+    "hash": "846766a6eb10d8ef09be7003f6fb3431a766a2ba9088328875494d9f0d1d609e",
+    "slot": "2026-12-06:v2:11",
+    "id": "3067933896880242",
+    "type": "reel",
+    "music_id": "commons:203809750",
+    "background_id": "commons:18831097",
+    "background_sha256": "fcf78b54dc3fde830697248810b8d4e27c6e2b0b277f79127f6f820b5e6432c5",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Nilsen-Cultra_vs_China_-_Flickr_-_familymwr.jpg"
   }
 ]
