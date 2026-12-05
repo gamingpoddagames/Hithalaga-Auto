@@ -567,5 +567,14 @@
     "background_id": "commons:18831097",
     "background_sha256": "fcf78b54dc3fde830697248810b8d4e27c6e2b0b277f79127f6f820b5e6432c5",
     "background_source": "https://commons.wikimedia.org/wiki/File:Nilsen-Cultra_vs_China_-_Flickr_-_familymwr.jpg"
+  },
+  {
+    "hash": "b9da6f5a3e46240129493cef6994f5639902047d42075b26dde5d102a2dadb0f",
+    "slot": "2026-12-06:story:15",
+    "id": "1625003779653761",
+    "type": "story",
+    "background_id": "commons:55032406",
+    "background_sha256": "96638c421259034f61beeb1b1bfa50c5330f4cf91c7f476fdf6aed6d685130b2",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Misty_Snow_(30523743970_cropped).jpg"
   }
 ]
