@@ -576,5 +576,14 @@
     "background_id": "commons:55032406",
     "background_sha256": "96638c421259034f61beeb1b1bfa50c5330f4cf91c7f476fdf6aed6d685130b2",
     "background_source": "https://commons.wikimedia.org/wiki/File:Misty_Snow_(30523743970_cropped).jpg"
+  },
+  {
+    "hash": "36e230ecd86904eb506d45247a0c34f6e11c74baa5a3a00f810b15e3d56b19dc",
+    "slot": "2026-12-06:v2:0",
+    "id": "122111947041557074",
+    "type": "photo",
+    "background_id": "commons:97363033",
+    "background_sha256": "f6a39fc6847b614c849d0d197a88fedd27b66d715097dd09934ec83d6ee0a88a",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Ella,_Sri_Lanka,_Mountains_in_clouds_12.jpg"
   }
 ]
