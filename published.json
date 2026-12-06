@@ -680,5 +680,15 @@
     "background_id": "commons:18831089",
     "background_sha256": "58d055ab5b2afa65bdac6578fbfb2c1ffbc1a289dcba43c5981ce50f7f6e62e9",
     "background_source": "https://commons.wikimedia.org/wiki/File:Lauren_Nilson_6563_-_Flickr_-_familymwr.jpg"
+  },
+  {
+    "hash": "c09999c09b37acfb5e6842c80198edd216e6c4153d3ee837f2b4c4e2cd5991f7",
+    "slot": "2026-12-07:v2:9",
+    "id": "2646314102548526",
+    "type": "reel",
+    "music_id": "commons:89582466",
+    "background_id": "commons:59536158",
+    "background_sha256": "9a962b79014278f43a1abe32b5935bf43f28888c7b1b025feff98186f0beb6f8",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Royal_Botanical_Gardens,_Peradeniya_-_panoramio_(3).jpg"
   }
 ]
