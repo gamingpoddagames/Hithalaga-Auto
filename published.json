@@ -623,5 +623,14 @@
     "background_id": "commons:54668880",
     "background_sha256": "946d0af70ec2dfba1700fc64b993e940fd2387f8f640b2c934b6544170ab0493",
     "background_source": "https://commons.wikimedia.org/wiki/File:Map_of_the_Deccan_and_the_south_(c.1588).jpg"
+  },
+  {
+    "hash": "bd3af8e93324c1f99b32d201e0449c5482d257e13eeee3d69fff2690c814937c",
+    "slot": "2026-12-06:v2:4",
+    "id": "122112090111557074",
+    "type": "photo",
+    "background_id": "commons:108923414",
+    "background_sha256": "daa47753bc6aa030e07d69fb2d834d2db6b004d0c37d7306a8ec25ea7afc35fb",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Sri_Lanka_Grand_Hotel_flowers_C.jpg"
   }
 ]
