@@ -613,5 +613,15 @@
     "background_id": "commons:164187146",
     "background_sha256": "2b68e20211bc25f63921838c8596a2a62e14de85815189817e67150e1001b4bc",
     "background_source": "https://commons.wikimedia.org/wiki/File:Henry_Pether_(1800-1880)_(style_of)_-_Moonlit_Landscape_-_FA000567_-_Brighton_Museum_%5E_Art_Gallery.jpg"
+  },
+  {
+    "hash": "731c11b5c2d478ef9e6eec3e94d6af5a83f2cf898776a9d214c44e3b73f0cce5",
+    "slot": "2026-12-06:v2:3",
+    "id": "1155494577127480",
+    "type": "reel",
+    "music_id": "commons:202822319",
+    "background_id": "commons:54668880",
+    "background_sha256": "946d0af70ec2dfba1700fc64b993e940fd2387f8f640b2c934b6544170ab0493",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Map_of_the_Deccan_and_the_south_(c.1588).jpg"
   }
 ]
