@@ -670,5 +670,15 @@
     "background_id": "commons:118909859",
     "background_sha256": "728441cee86501130d0010c024eeb2beda4072748d16168e7de69c144ea42e67",
     "background_source": "https://commons.wikimedia.org/wiki/File:99._LGMC_Chairman_Mrs._Clarence_Letteer_to_Acting_Supt._GNMP_Richard_Igo,_June_28,_1971_(424552d0-334a-4528-9b50-009a62ef2f94).jpg"
+  },
+  {
+    "hash": "7f9e7dc82365e9e31bcb1b38d8c26e0850480293f3bf2e513f28f9e25b72e8ce",
+    "slot": "2026-12-07:v2:8",
+    "id": "122112180831557074",
+    "type": "photo",
+    "highlight_day": "2026-12-07",
+    "background_id": "commons:18831089",
+    "background_sha256": "58d055ab5b2afa65bdac6578fbfb2c1ffbc1a289dcba43c5981ce50f7f6e62e9",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Lauren_Nilson_6563_-_Flickr_-_familymwr.jpg"
   }
 ]
