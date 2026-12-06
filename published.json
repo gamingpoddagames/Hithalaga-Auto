@@ -604,5 +604,14 @@
     "background_id": "commons:71355756",
     "background_sha256": "71f347322912acdf99751c2f331ed528fed3f5bf8078fc3d649396378486dbed",
     "background_source": "https://commons.wikimedia.org/wiki/File:Rainy_Day_(47058720).jpeg"
+  },
+  {
+    "hash": "048ef3ff1e342a7b469c0c20b2fa66887b49164cf307d03ee15ab7552581b0f0",
+    "slot": "2026-12-06:story:4",
+    "id": "1676734961131438",
+    "type": "story",
+    "background_id": "commons:164187146",
+    "background_sha256": "2b68e20211bc25f63921838c8596a2a62e14de85815189817e67150e1001b4bc",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Henry_Pether_(1800-1880)_(style_of)_-_Moonlit_Landscape_-_FA000567_-_Brighton_Museum_%5E_Art_Gallery.jpg"
   }
 ]
