@@ -651,5 +651,14 @@
     "background_id": "commons:28979027",
     "background_sha256": "55be4e296d110004a5daa864a98c85a16ac612de0aab1b2b4bc782ee27f4051d",
     "background_source": "https://commons.wikimedia.org/wiki/File:Gregory_Lake_1.jpg"
+  },
+  {
+    "hash": "1b3ae66c912fa7217d6a823bbc111a8ee0dc4dba280d2c8fd261e440efc90946",
+    "slot": "2026-12-06:story:9",
+    "id": "1523857882964770",
+    "type": "story",
+    "background_id": "commons:62197887",
+    "background_sha256": "ba09c4eb1b7fcca3fbcf593038efa6acde6bb74afcaa938e7130661525a93c96",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Deer_on_quiet_forest_trail_(Unsplash).jpg"
   }
 ]
