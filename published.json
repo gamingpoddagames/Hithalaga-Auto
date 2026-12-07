@@ -775,5 +775,14 @@
     "background_id": "commons:83623291",
     "background_sha256": "7d708a1537efdc5c1aad7144db4565fb0485949648e40b4cb0790e164a8c7e3b",
     "background_source": "https://commons.wikimedia.org/wiki/File:Sri_Lanka,_Yellow_plant_in_Peradeniya_Botanical_Gardens.jpg"
+  },
+  {
+    "hash": "7e4bae26bc4f6fcb3c30f99482006046f5071be8c1f1cb98ad773b572c70292a",
+    "slot": "2026-12-08:v2:6",
+    "id": "122112789867557074",
+    "type": "photo",
+    "background_id": "commons:65660404",
+    "background_sha256": "a65f750f8fe726db1e903347a9b7600c35ce7a9581f0ee5ea30828f5d154a82d",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Postcard,_silk_(AM_661081-5).jpg"
   }
 ]
