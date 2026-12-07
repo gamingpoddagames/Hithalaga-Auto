@@ -727,5 +727,14 @@
     "background_id": "commons:59536170",
     "background_sha256": "55e39d4ca147f7369ad373bcb4b16cf9885c508ef53da148783b9c2d477114fa",
     "background_source": "https://commons.wikimedia.org/wiki/File:Royal_Botanical_Gardens,_Peradeniya_-_panoramio_(4).jpg"
+  },
+  {
+    "hash": "a35513ebdb3f83d2ecef852e5e8e35ff22833125c41a560a313b51ed06fd3f7c",
+    "slot": "2026-12-07:v2:2",
+    "id": "122112617865557074",
+    "type": "photo",
+    "background_id": "commons:83681187",
+    "background_sha256": "016a81734eb975217543fba7d3a8dffff683dda8973d644656051ba5e458e32e",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Sri_Lanka,_Haputale,_Train_in_the_mountains_of_Sri_Lanka%27s_%27Hill_Country%27.jpg"
   }
 ]
