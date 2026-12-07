@@ -784,5 +784,14 @@
     "background_id": "commons:65660404",
     "background_sha256": "a65f750f8fe726db1e903347a9b7600c35ce7a9581f0ee5ea30828f5d154a82d",
     "background_source": "https://commons.wikimedia.org/wiki/File:Postcard,_silk_(AM_661081-5).jpg"
+  },
+  {
+    "hash": "d8f0a2c753b9789d3e8c6e9ffe439ba174b5bed7293835578b8a6d3a1c02d643",
+    "slot": "2026-12-08:story:9",
+    "id": "2678318665973681",
+    "type": "story",
+    "background_id": "commons:62078622",
+    "background_sha256": "086a86452c9c0a017b3943f21db8a69161eea1c964e65171ba178176ce3dd614",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Sri_Lanka_(Unsplash).jpg"
   }
 ]
