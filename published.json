@@ -745,5 +745,15 @@
     "background_id": "commons:108923389",
     "background_sha256": "5d4edc9e4d8cde7d29f6d109bc2531c540e47a7287b6b9976ee877d04abd562c",
     "background_source": "https://commons.wikimedia.org/wiki/File:Sri_Lanka_Grand_Hotel_flowers_A.jpg"
+  },
+  {
+    "hash": "50969fce88f7ff683b891d648ef88bcbd888c823cf4b9ce8428e022a2f89be63",
+    "slot": "2026-12-07:v2:3",
+    "id": "1553945430122084",
+    "type": "reel",
+    "music_id": "commons:97381345",
+    "background_id": "commons:16129865",
+    "background_sha256": "0acef47ed657317adccedc932e4e45794eda8a94ec1337918c62152df3b39c92",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Cueilleuses_de_th%C3%A9_Nuwara_Eliya.JPG"
   }
 ]
