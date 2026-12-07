@@ -718,5 +718,14 @@
     "background_id": "commons:90324256",
     "background_sha256": "c5c0af46bd6b4b9dce59c83b6bc42d3f9cb62c24c16ddde6a1940877302c04fb",
     "background_source": "https://commons.wikimedia.org/wiki/File:Nous_ne_partirons_donc_pas!..._(Won%27t_we_ever_leave!...)_(BM_1939,0602.100).jpg"
+  },
+  {
+    "hash": "5667ebd516d7cd7393687a97cc7534831c1f47b1d8a39885c8c76fc0f11a7456",
+    "slot": "2026-12-07:v2:0",
+    "id": "122112494103557074",
+    "type": "photo",
+    "background_id": "commons:59536170",
+    "background_sha256": "55e39d4ca147f7369ad373bcb4b16cf9885c508ef53da148783b9c2d477114fa",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Royal_Botanical_Gardens,_Peradeniya_-_panoramio_(4).jpg"
   }
 ]
