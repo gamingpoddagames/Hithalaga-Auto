@@ -793,5 +793,15 @@
     "background_id": "commons:62078622",
     "background_sha256": "086a86452c9c0a017b3943f21db8a69161eea1c964e65171ba178176ce3dd614",
     "background_source": "https://commons.wikimedia.org/wiki/File:Sri_Lanka_(Unsplash).jpg"
+  },
+  {
+    "hash": "a2f23cdb8772ede31a7ecd692916125cf576df3f86bfd8579e743168e5281449",
+    "slot": "2026-12-08:v2:7",
+    "id": "1213894624536892",
+    "type": "reel",
+    "music_id": "commons:132016615",
+    "background_id": "commons:59536154",
+    "background_sha256": "e8288e4d66ce26386224b08a1dbfcfdcd93a9ed0b07ad32394ad95a4dbb37e82",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Royal_Botanical_Gardens,_Peradeniya_-_panoramio_(2).jpg"
   }
 ]
