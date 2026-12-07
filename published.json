@@ -764,5 +764,16 @@
     "background_id": "commons:55206255",
     "background_sha256": "1c4f08618c50adf33650840af54cc6ce881780d7296bd26e24aed74913bc8aea",
     "background_source": "https://commons.wikimedia.org/wiki/File:Nuwara_eliya_lake_-_panoramio.jpg"
+  },
+  {
+    "hash": "2ed4831ff96e88ea4450516326af880614ead3b5afd08e4237085aa881d00e56",
+    "slot": "2026-12-08:v2:5",
+    "id": "1186950350532138",
+    "type": "reel",
+    "music_id": "commons:202237576",
+    "highlight_day": "2026-12-08",
+    "background_id": "commons:83623291",
+    "background_sha256": "7d708a1537efdc5c1aad7144db4565fb0485949648e40b4cb0790e164a8c7e3b",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Sri_Lanka,_Yellow_plant_in_Peradeniya_Botanical_Gardens.jpg"
   }
 ]
