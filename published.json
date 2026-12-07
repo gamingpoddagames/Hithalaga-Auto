@@ -755,5 +755,14 @@
     "background_id": "commons:16129865",
     "background_sha256": "0acef47ed657317adccedc932e4e45794eda8a94ec1337918c62152df3b39c92",
     "background_source": "https://commons.wikimedia.org/wiki/File:Cueilleuses_de_th%C3%A9_Nuwara_Eliya.JPG"
+  },
+  {
+    "hash": "deed00170182d749e37219f89e5dcc977663e3087df6d47a46253ee8e4a9ac63",
+    "slot": "2026-12-07:v2:4",
+    "id": "122112696429557074",
+    "type": "photo",
+    "background_id": "commons:55206255",
+    "background_sha256": "1c4f08618c50adf33650840af54cc6ce881780d7296bd26e24aed74913bc8aea",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Nuwara_eliya_lake_-_panoramio.jpg"
   }
 ]
