@@ -859,5 +859,14 @@
     "background_id": "commons:108923406",
     "background_sha256": "f3ab41d12291de17680acbe55bb3dcaa8f6b44075bdef3e7b8ece82929605a56",
     "background_source": "https://commons.wikimedia.org/wiki/File:Sri_Lanka_Grand_Hotel_flowers_B.jpg"
+  },
+  {
+    "hash": "c5ce50e59c5c61ad04498ce6a249bdece3448378bc697a7244c77526978ab20c",
+    "slot": "2026-12-08:v2:2",
+    "id": "122113209603557074",
+    "type": "photo",
+    "background_id": "commons:82425978",
+    "background_sha256": "206bde21f54ca99a73655907a34281e32684f8f3488b6ed5a47a2fdb23240c16",
+    "background_source": "https://commons.wikimedia.org/wiki/File:In_Mactuff_village_there_are_74_families_and_approximately_300_people,_most_adults_in_Mactuff_work_as_plantation_workers_for_Lindula_Estate_in_the_tea_region_Nuwara_Eliya_in_Sri_Lanka._(10704594176).jpg"
   }
 ]
