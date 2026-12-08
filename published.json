@@ -849,5 +849,15 @@
     "background_id": "commons:54668659",
     "background_sha256": "8abddc3b863a7c99c89ce69b7dd318e5dfd3d8dc4793af3d40e62bf3baef89f9",
     "background_source": "https://commons.wikimedia.org/wiki/File:Map_of_Taprobana_(1574).jpg"
+  },
+  {
+    "hash": "f2a1da562c1ecbd9e458edee77c9c592afde7ddd56c540166e658f0dde71ba00",
+    "slot": "2026-12-08:v2:1",
+    "id": "1073541485771392",
+    "type": "reel",
+    "music_id": "commons:202399006",
+    "background_id": "commons:108923406",
+    "background_sha256": "f3ab41d12291de17680acbe55bb3dcaa8f6b44075bdef3e7b8ece82929605a56",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Sri_Lanka_Grand_Hotel_flowers_B.jpg"
   }
 ]
