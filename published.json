@@ -886,5 +886,16 @@
     "background_id": "commons:83623294",
     "background_sha256": "202f21796f599c41dc6a692a4931311bd9f9979c3074580f45ed37c7e607a22b",
     "background_source": "https://commons.wikimedia.org/wiki/File:Sri_Lanka,_Peradeniya_Botanical_Gardens.jpg"
+  },
+  {
+    "hash": "5d9bb0b957de5650d68e6d2e700dee0457c16dcb7113a2329e3726abc7b3971f",
+    "slot": "2026-12-09:v2:5",
+    "id": "4619938084945338",
+    "type": "reel",
+    "music_id": "commons:202237574",
+    "highlight_day": "2026-12-09",
+    "background_id": "commons:177500179",
+    "background_sha256": "599cfdc6b4b2139bd1f9d952f45976a0ed48ac567a847028e2d1f952188451d6",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Helen_Eaton_Jacoby_card_with_letter_to_Fidelia_Anderson,_1916-09-11_-_DPLA_-_260f17588a7669ed226f288b345cd933_(page_2).jpg"
   }
 ]
