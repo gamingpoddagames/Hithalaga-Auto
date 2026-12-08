@@ -840,5 +840,14 @@
     "background_id": "commons:60178282",
     "background_sha256": "dc10832445c21ca70877d1bdd706dc1b0b5f8d1ea9a8557d00f79b4e7f859c82",
     "background_source": "https://commons.wikimedia.org/wiki/File:Sleeping_shepherdess_in_a_moonlit_landscape_MET_DP150921.jpg"
+  },
+  {
+    "hash": "7169d4e5c673191a8e5924ca7999b0cc06883be8499c5da99cc4347cd8d29644",
+    "slot": "2026-12-08:v2:0",
+    "id": "122113096329557074",
+    "type": "photo",
+    "background_id": "commons:54668659",
+    "background_sha256": "8abddc3b863a7c99c89ce69b7dd318e5dfd3d8dc4793af3d40e62bf3baef89f9",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Map_of_Taprobana_(1574).jpg"
   }
 ]
