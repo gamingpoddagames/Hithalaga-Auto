@@ -906,5 +906,14 @@
     "background_id": "commons:58037672",
     "background_sha256": "be31f6dbccc6f6a09ca083a1c3a665bc703573ea504a98d74cffbc575ea25346",
     "background_source": "https://commons.wikimedia.org/wiki/File:BlackMarble20161km.jpg"
+  },
+  {
+    "hash": "d605553e58e4c861dde2fe0d3ec2c99fab8f9b025a8dc8a0da2392664a312c6d",
+    "slot": "2026-12-09:story:9",
+    "id": "1694703122040476",
+    "type": "story",
+    "background_id": "commons:95328287",
+    "background_sha256": "72647106260413b7d115da609e1183ef5aaf15e0518ab3b1f4f0c19cb3e90959",
+    "background_source": "https://commons.wikimedia.org/wiki/File:White_House_Flowers_(50516734662).jpg"
   }
 ]
