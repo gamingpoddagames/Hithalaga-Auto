@@ -812,5 +812,15 @@
     "background_id": "commons:23468267",
     "background_sha256": "d21a19bf3cc115b6c490c2dc263f9d8bdf1191e2d5e81d04af45b508534d62d2",
     "background_source": "https://commons.wikimedia.org/wiki/File:Sri_Lanka_-_Kandy_Botanical_Garden_-_Orchids_-_12_(1756684427).jpg"
+  },
+  {
+    "hash": "01aa1570a9e93667c77614f896333707ce45a194eaf2c4eb75e144cedb46ffe9",
+    "slot": "2026-12-08:v2:9",
+    "id": "1143882825112326",
+    "type": "reel",
+    "music_id": "commons:153323579",
+    "background_id": "commons:59536149",
+    "background_sha256": "7c071ae0448af07a80da59e7d47f0f6b8d0201d456e3179430aeaa793da69ee4",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Royal_Botanical_Gardens,_Peradeniya_-_panoramio_(1).jpg"
   }
 ]
