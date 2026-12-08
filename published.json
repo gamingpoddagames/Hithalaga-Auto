@@ -868,5 +868,14 @@
     "background_id": "commons:82425978",
     "background_sha256": "206bde21f54ca99a73655907a34281e32684f8f3488b6ed5a47a2fdb23240c16",
     "background_source": "https://commons.wikimedia.org/wiki/File:In_Mactuff_village_there_are_74_families_and_approximately_300_people,_most_adults_in_Mactuff_work_as_plantation_workers_for_Lindula_Estate_in_the_tea_region_Nuwara_Eliya_in_Sri_Lanka._(10704594176).jpg"
+  },
+  {
+    "hash": "32fa51ebe9218d39d75a3d23ed3b5725d08596ae361d8c230d9cd0bfc69c73c0",
+    "slot": "2026-12-08:story:4",
+    "id": "1196585586363245",
+    "type": "story",
+    "background_id": "commons:28979125",
+    "background_sha256": "63a04e4bce5186960493bd4ddfa8893c60275d4ff34f5e2956025e100f11a7b9",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Gregory_Lake_3.jpg"
   }
 ]
