@@ -960,5 +960,14 @@
     "background_id": "commons:83623292",
     "background_sha256": "6524861281b6230513729851d07303759750c3b95c19ccd49445dba9c002878e",
     "background_source": "https://commons.wikimedia.org/wiki/File:Sri_Lanka,_Plants_in_Peradeniya_Botanical_Gardens.jpg"
+  },
+  {
+    "hash": "25b7c48e076cfc713707d1663a4e2a9f048f11f997054c12027faf91d0ec4f45",
+    "slot": "2026-12-09:story:4",
+    "id": "1617031770444538",
+    "type": "story",
+    "background_id": "commons:30175029",
+    "background_sha256": "450d405d7f6c7b5eac8573e57113908cde4223b794f255029517073b724caec6",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Forest_Rock_Garden_Hotel,_Anuradhapura,_Sri_Lanka.jpg"
   }
 ]
