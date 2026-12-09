@@ -999,5 +999,14 @@
     "background_id": "commons:83623293",
     "background_sha256": "3202c89b76ff726880bdad0de645b7d7feaca34c293dd0ae109269d6fe756722",
     "background_source": "https://commons.wikimedia.org/wiki/File:Sri_Lanka,_Palms_in_Peradeniya_Botanical_Gardens.jpg"
+  },
+  {
+    "hash": "ce86ef499ed050982a0bb226ca3204960b3a448278270a73ce5fdae383734276",
+    "slot": "2026-12-10:v2:6",
+    "id": "122114019621557074",
+    "type": "photo",
+    "background_id": "commons:177500222",
+    "background_sha256": "92b3a103080bbb92d757285f43b44fc804c9cd321921e8fe8984c3e59043b5fa",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Helen_Eaton_Jacoby_card_with_letter_to_Fidelia_Anderson,_1916-09-11_-_DPLA_-_260f17588a7669ed226f288b345cd933_(page_11).jpg"
   }
 ]
