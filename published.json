@@ -969,5 +969,15 @@
     "background_id": "commons:30175029",
     "background_sha256": "450d405d7f6c7b5eac8573e57113908cde4223b794f255029517073b724caec6",
     "background_source": "https://commons.wikimedia.org/wiki/File:Forest_Rock_Garden_Hotel,_Anuradhapura,_Sri_Lanka.jpg"
+  },
+  {
+    "hash": "6576575b8d6b5a174fbd707a11e188ce99f6c30561416e904f5fb7e3ffebdc34",
+    "slot": "2026-12-09:v2:3",
+    "id": "1701445978044498",
+    "type": "reel",
+    "music_id": "commons:202822317",
+    "background_id": "commons:82426008",
+    "background_sha256": "f759e0d55f3732eab967b621e56d7c282476d6481fc69eb94da98aa179fcf71f",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Mactuff_Village_a_community_of_plantation_workers_for_Lindula_Estate_in_the_tea_region_Nuwara_Eliya_in_Sri_Lanka._AusAID_funds_toilets_and_sanitation_programs_in_partnership_with_World_Vision_in_Mactuff_Village._(10700832353).jpg"
   }
 ]
