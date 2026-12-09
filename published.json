@@ -942,5 +942,14 @@
     "background_id": "commons:90179445",
     "background_sha256": "1d09a9818f349aae6efbb7e919ae010cf46d2d1f589580c99506bb10f4da8c66",
     "background_source": "https://commons.wikimedia.org/wiki/File:3e_inconv%C3%A9nient-_la_c%C3%B4te_et_la_pluie,_que_c%27est_romantique!_(BM_2011,7102.2).jpg"
+  },
+  {
+    "hash": "96bc07b3532fd4d03e20adc4282c2912276074f544d357c7e01d47fb219d41d1",
+    "slot": "2026-12-09:v2:0",
+    "id": "122113796949557074",
+    "type": "photo",
+    "background_id": "commons:23468288",
+    "background_sha256": "6bb7169511cd9b0e2da402b8d9712a7e85060b6b7fd70339886482f302c9ce6d",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Sri_Lanka_-_037_-_Kandy_Botanical_Garden_(1756416375).jpg"
   }
 ]
