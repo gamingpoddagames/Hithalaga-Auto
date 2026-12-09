@@ -989,5 +989,15 @@
     "background_id": "commons:59561622",
     "background_sha256": "f62c2ad2d3fba486a03b99a9e1458553fadd2e22a1461288144b9bfcd9e7f834",
     "background_source": "https://commons.wikimedia.org/wiki/File:Nuwara_Eliya_-_panoramio.jpg"
+  },
+  {
+    "hash": "593ffa49b71ab0a68fa833ea28c572ef8f08222bf4f959a39c810e240ebb8f88",
+    "slot": "2026-12-10:v2:5",
+    "id": "1172917498514681",
+    "type": "reel",
+    "music_id": "commons:202399004",
+    "background_id": "commons:83623293",
+    "background_sha256": "3202c89b76ff726880bdad0de645b7d7feaca34c293dd0ae109269d6fe756722",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Sri_Lanka,_Palms_in_Peradeniya_Botanical_Gardens.jpg"
   }
 ]
