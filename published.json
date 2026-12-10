@@ -1074,5 +1074,14 @@
     "background_id": "commons:61852616",
     "background_sha256": "1bccdb64a081389fa8453450be57b9836351910b0845d3e08284cdd84bbb99ed",
     "background_source": "https://commons.wikimedia.org/wiki/File:Man_low_waves_sunset_(Unsplash).jpg"
+  },
+  {
+    "hash": "ae7754d6635b343e5165a111fc9b035ef654b37d90976fbde879c263f08b56f2",
+    "slot": "2026-12-10:v2:0",
+    "id": "122114420511557074",
+    "type": "photo",
+    "background_id": "commons:59536142",
+    "background_sha256": "e5e68c3147cca93ca68e5f2163672db387793012e8767b429e0d29967750d50c",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Royal_Botanical_Gardens,_Peradeniya_-_panoramio.jpg"
   }
 ]
