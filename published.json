@@ -1103,5 +1103,14 @@
     "background_id": "commons:59561632",
     "background_sha256": "dd215ae1d579d205868cf1479baf1d2b5d868d0bf1d989315ad43e81cd05503d",
     "background_source": "https://commons.wikimedia.org/wiki/File:Lake_Gregory,_Nuwara_Eliya_-_panoramio_(1).jpg"
+  },
+  {
+    "hash": "7c70dfe8c2b906a8228fc3eb24487b5d790820011deb110a2373c863dafad635",
+    "slot": "2026-12-11:story:4",
+    "id": "1691441362536566",
+    "type": "story",
+    "background_id": "commons:67623897",
+    "background_sha256": "2d3a7227fc28f39cc6613cdd5a5c3ee2ed35220ebe6156acd72d867f9c70806f",
+    "background_source": "https://commons.wikimedia.org/wiki/File:KB012C_-_Palm_beach_of_Ceylon.jpg"
   }
 ]
