@@ -1083,5 +1083,15 @@
     "background_id": "commons:59536142",
     "background_sha256": "e5e68c3147cca93ca68e5f2163672db387793012e8767b429e0d29967750d50c",
     "background_source": "https://commons.wikimedia.org/wiki/File:Royal_Botanical_Gardens,_Peradeniya_-_panoramio.jpg"
+  },
+  {
+    "hash": "2fc5db6eddfd1b77e359311358cb54f3952a696e5307722f09cabe6375ba5a73",
+    "slot": "2026-12-10:v2:1",
+    "id": "1884657516162649",
+    "type": "reel",
+    "music_id": "commons:202399011",
+    "background_id": "commons:59566546",
+    "background_sha256": "7ffb03a8e25968a8d97af345c11dfc275191ddf76e908f0c494f37d9a64e96d1",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Tea_plantations_near_Nuwara_Eliya,_Sri_Lanka_-_panoramio.jpg"
   }
 ]
