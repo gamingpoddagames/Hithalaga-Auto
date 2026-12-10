@@ -1027,5 +1027,14 @@
     "background_id": "commons:83623299",
     "background_sha256": "1e650e2282a973fbb7b3f576d32e6ea9d4237551e8d5bf68086a4321a2231e0d",
     "background_source": "https://commons.wikimedia.org/wiki/File:Sri_Lanka,_Peradeniya_Botanical_Gardens,_Bull.jpg"
+  },
+  {
+    "hash": "e39550bb8b65d8709312a0f7ac9cae61614311a31b422c06fb9f1dce0e9f2890",
+    "slot": "2026-12-10:v2:8",
+    "id": "122114038377557074",
+    "type": "photo",
+    "background_id": "commons:83623300",
+    "background_sha256": "32be26402321679b80b03f68d0381030e2a98ac750a876781ec719990db0f5fd",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Sri_Lanka,_Peradeniya_Botanical_Gardens,_White_Bull.jpg"
   }
 ]
