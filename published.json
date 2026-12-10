@@ -1017,5 +1017,15 @@
     "background_id": "commons:95328286",
     "background_sha256": "9b3e2c1cb57197078c07a1c524f2675657692cfd5cf87bb0783f67a2e5750573",
     "background_source": "https://commons.wikimedia.org/wiki/File:White_House_Flowers_(50515851773).jpg"
+  },
+  {
+    "hash": "8685553c467071f26dd3bf0d0411654c2834dd9199d7eda5a840bc27a82754fa",
+    "slot": "2026-12-10:v2:7",
+    "id": "2734749756981712",
+    "type": "reel",
+    "music_id": "commons:202822311",
+    "background_id": "commons:83623299",
+    "background_sha256": "1e650e2282a973fbb7b3f576d32e6ea9d4237551e8d5bf68086a4321a2231e0d",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Sri_Lanka,_Peradeniya_Botanical_Gardens,_Bull.jpg"
   }
 ]
