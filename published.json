@@ -1122,5 +1122,14 @@
     "background_id": "commons:155000163",
     "background_sha256": "de33fedcc6f9b2f9885d767691797f7a46d999377f222c97143d197e75ee09bd",
     "background_source": "https://commons.wikimedia.org/wiki/File:Helen_%22Nellie%22_McCluer_letter,_Stillwater,_Minnesota_-_DPLA_-_8e162350adad277998cc77e47a7cea15_(page_8).jpg"
+  },
+  {
+    "hash": "4ec63486dddd8b0ea3642651f042122f1657d77dce03418af55a90772160ed4e",
+    "slot": "2026-12-11:v2:4",
+    "id": "122114536143557074",
+    "type": "photo",
+    "background_id": "commons:18831081",
+    "background_sha256": "78cd19478e0738559dcf7618eb5dc2f58554642bf23f5908545da69af10314fb",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Nilsen_vs._China_-_Flickr_-_familymwr.jpg"
   }
 ]
