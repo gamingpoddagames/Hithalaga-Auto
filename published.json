@@ -1131,5 +1131,15 @@
     "background_id": "commons:18831081",
     "background_sha256": "78cd19478e0738559dcf7618eb5dc2f58554642bf23f5908545da69af10314fb",
     "background_source": "https://commons.wikimedia.org/wiki/File:Nilsen_vs._China_-_Flickr_-_familymwr.jpg"
+  },
+  {
+    "hash": "270b0b920df041ccc0edcdc42703b8b09819937d0c1e0b80f11369a8b6a8fd84",
+    "slot": "2026-12-11:v2:5",
+    "id": "2620077535148108",
+    "type": "reel",
+    "music_id": "commons:202822315",
+    "background_id": "commons:83623295",
+    "background_sha256": "2930582af2b3f2527ed74c76d90369cef8b1805e120955f508e811ba00d41053",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Sri_Lanka,_Peradeniya_Botanical_Gardens,_Bridge.jpg"
   }
 ]
