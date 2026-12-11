@@ -1215,5 +1215,15 @@
     "background_id": "commons:147149422",
     "background_sha256": "fda03648856b03ff6746db7fbe63738c098385839cb7ce7a7616e3298962b8d7",
     "background_source": "https://commons.wikimedia.org/wiki/File:Sunset_Anuradhapura.jpg"
+  },
+  {
+    "hash": "1b67ced06a2d6726fda74c91e657b9285825b31ac3ef5f3d9cc932a52f2200ab",
+    "slot": "2026-12-11:v2:1",
+    "id": "1036243515474728",
+    "type": "reel",
+    "music_id": "commons:202822312",
+    "background_id": "commons:97361669",
+    "background_sha256": "4635ec0afbc0f495f9496b1308a26b963ead8da8d0a0d88e1a687cf9053c2993",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Haputale,_Sri_Lanka,_Tea_plantations_in_heavy_fog.jpg"
   }
 ]
