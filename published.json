@@ -1197,5 +1197,14 @@
     "background_id": "commons:104201361",
     "background_sha256": "ee13d806681bc1438884f2d4152a2e5067ec5e1691984e84eb1198146d2437ea",
     "background_source": "https://commons.wikimedia.org/wiki/File:Sri_Lanka_Trip_-122_(47056544241).jpg"
+  },
+  {
+    "hash": "f70fb122a9b5263b96f8a96199e1427276c4ab71a7b70f5ef13175dfc1bbdfc1",
+    "slot": "2026-12-11:story:15",
+    "id": "2366831817492363",
+    "type": "story",
+    "background_id": "commons:161487770",
+    "background_sha256": "6f21f7228994550311a0d54749e15d1e7ff2b8c6f0700bbe0137d0df59eae673",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Tea-plantation_Nuwara_Eliya-2567.jpg"
   }
 ]
