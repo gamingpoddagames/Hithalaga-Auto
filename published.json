@@ -1244,5 +1244,15 @@
     "background_id": "commons:50091141",
     "background_sha256": "e94f875483e3169cb3e9479a5e61b41ecb46019216837ab936a60f84d0e6ff2e",
     "background_source": "https://commons.wikimedia.org/wiki/File:Elephants_bathing_in_the_Katugastotte_River,_Ceylon_(NYPL_Hades-2359912-4044677).jpg"
+  },
+  {
+    "hash": "76113e22ba1fe7e1282241aef4a8d134fcd8c7876133289fca52c9e1185058ba",
+    "slot": "2026-12-12:v2:3",
+    "id": "1142666718402700",
+    "type": "reel",
+    "music_id": "commons:202237577",
+    "background_id": "commons:97361670",
+    "background_sha256": "ec3576712cf64d424e116a2a5a4957171525cf860eb2c8ab0999643e4c6aa7aa",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Haputale,_Sri_Lanka,_Trees_in_clouds,_Tea_estate.jpg"
   }
 ]
