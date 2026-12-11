@@ -1235,5 +1235,14 @@
     "background_id": "commons:177500218",
     "background_sha256": "24d208cde2dec365b7198d3e4d634f5900ccf627108b7855943aa5bbde14c6f1",
     "background_source": "https://commons.wikimedia.org/wiki/File:Helen_Eaton_Jacoby_card_with_letter_to_Fidelia_Anderson,_1916-09-11_-_DPLA_-_260f17588a7669ed226f288b345cd933_(page_10).jpg"
+  },
+  {
+    "hash": "258fb31f0eb42bbdbc5b2ad1b113cdee066e9f1d1d447ea014629dfd2ce41d5b",
+    "slot": "2026-12-12:story:4",
+    "id": "1501959353000093",
+    "type": "story",
+    "background_id": "commons:50091141",
+    "background_sha256": "e94f875483e3169cb3e9479a5e61b41ecb46019216837ab936a60f84d0e6ff2e",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Elephants_bathing_in_the_Katugastotte_River,_Ceylon_(NYPL_Hades-2359912-4044677).jpg"
   }
 ]
