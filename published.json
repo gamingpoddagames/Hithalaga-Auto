@@ -1169,5 +1169,14 @@
     "background_id": "commons:49535893",
     "background_sha256": "96c011f05572f7c3014d27b03cfebeb570946fccc94a079aeac1a1a31a886cfd",
     "background_source": "https://commons.wikimedia.org/wiki/File:La_promenade_(NYPL_b12390850-490669).jpg"
+  },
+  {
+    "hash": "e8479c799aea398d942f761e57e0ac5a2efb4d20fc085e37987a7ae9ef7cc6fd",
+    "slot": "2026-12-11:v2:8",
+    "id": "122114626575557074",
+    "type": "photo",
+    "background_id": "commons:71319975",
+    "background_sha256": "752fa1a05852ebad8ffa8927915d4cfbaee2b1598b37042689621c19664f219e",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Sri_Lanka_(252662297).jpeg"
   }
 ]
