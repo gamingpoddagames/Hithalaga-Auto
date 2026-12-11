@@ -1159,5 +1159,15 @@
     "background_id": "commons:58021766",
     "background_sha256": "807a9b39711b4a6b778eb1c58e55981aef11b8fb0f0bc5bd82c47d95733b50b1",
     "background_source": "https://commons.wikimedia.org/wiki/File:Spider_web_jewels_(29967018540).jpg"
+  },
+  {
+    "hash": "f7fc5dfbd5289c195b59c286cfa18e9b67d347fee48bf375f37cf04009939916",
+    "slot": "2026-12-11:v2:7",
+    "id": "1160173959943546",
+    "type": "reel",
+    "music_id": "commons:202822316",
+    "background_id": "commons:49535893",
+    "background_sha256": "96c011f05572f7c3014d27b03cfebeb570946fccc94a079aeac1a1a31a886cfd",
+    "background_source": "https://commons.wikimedia.org/wiki/File:La_promenade_(NYPL_b12390850-490669).jpg"
   }
 ]
