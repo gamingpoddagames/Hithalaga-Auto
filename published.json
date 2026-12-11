@@ -1150,5 +1150,14 @@
     "background_id": "commons:97361668",
     "background_sha256": "45237959435ce5038d8c281c5ce6f741aa9f8644d95c1ad8e44f5963f0da7027",
     "background_source": "https://commons.wikimedia.org/wiki/File:Haputale,_Sri_Lanka,_Tea_plantations_in_fog_3.jpg"
+  },
+  {
+    "hash": "0d276ac95ca9e11d86e542bff28783fed1c461e19cda42d660e1edf66c99e10b",
+    "slot": "2026-12-11:story:9",
+    "id": "1466243448400386",
+    "type": "story",
+    "background_id": "commons:58021766",
+    "background_sha256": "807a9b39711b4a6b778eb1c58e55981aef11b8fb0f0bc5bd82c47d95733b50b1",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Spider_web_jewels_(29967018540).jpg"
   }
 ]
