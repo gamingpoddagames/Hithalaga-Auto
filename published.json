@@ -1263,5 +1263,15 @@
     "background_id": "commons:97361664",
     "background_sha256": "1f846655b2816ad6ab036eb34b46b9a8d49373c3f712fb9c5ffbfb5a5593fa3e",
     "background_source": "https://commons.wikimedia.org/wiki/File:Haputale,_Sri_Lanka,_Trees_on_tea_plantations_in_fog.jpg"
+  },
+  {
+    "hash": "e6cda8d9a6f4c0467d43e85fd4cb1edcaa1c0f3689bef8c5622f2c5085fe20ff",
+    "slot": "2026-12-12:v2:5",
+    "id": "1172463448602277",
+    "type": "reel",
+    "music_id": "commons:202237578",
+    "background_id": "commons:97361662",
+    "background_sha256": "5b272eb70c693da86c1312ebd3a86a2323b370f05a00c6a9d7dd5e456f4e5823",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Haputale,_Sri_Lanka,_Tea_plantations,_trees.jpg"
   }
 ]
