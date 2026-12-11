@@ -1178,5 +1178,14 @@
     "background_id": "commons:71319975",
     "background_sha256": "752fa1a05852ebad8ffa8927915d4cfbaee2b1598b37042689621c19664f219e",
     "background_source": "https://commons.wikimedia.org/wiki/File:Sri_Lanka_(252662297).jpeg"
+  },
+  {
+    "hash": "f0499eee2339e5f6e1e22f0af7c952c9aba20ee646b49bbc385196d96964b073",
+    "slot": "2026-12-11:v2:10",
+    "id": "122114681829557074",
+    "type": "photo",
+    "background_id": "commons:97361667",
+    "background_sha256": "cdbe0e00279a34ae2756708eb0f92309b1618860f85b944cfe0b1fa16a6b136c",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Haputale,_Sri_Lanka,_Tea_plantations_in_clouds_3.jpg"
   }
 ]
