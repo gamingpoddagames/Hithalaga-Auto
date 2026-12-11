@@ -1206,5 +1206,14 @@
     "background_id": "commons:161487770",
     "background_sha256": "6f21f7228994550311a0d54749e15d1e7ff2b8c6f0700bbe0137d0df59eae673",
     "background_source": "https://commons.wikimedia.org/wiki/File:Tea-plantation_Nuwara_Eliya-2567.jpg"
+  },
+  {
+    "hash": "92194ca85719b5254a148cf00fb7c56595a4d6b6b64309596c1cda4cf06b6fe7",
+    "slot": "2026-12-11:v2:0",
+    "id": "122114962101557074",
+    "type": "photo",
+    "background_id": "commons:147149422",
+    "background_sha256": "fda03648856b03ff6746db7fbe63738c098385839cb7ce7a7616e3298962b8d7",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Sunset_Anuradhapura.jpg"
   }
 ]
