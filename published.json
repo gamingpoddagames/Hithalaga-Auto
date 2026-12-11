@@ -1141,5 +1141,14 @@
     "background_id": "commons:83623295",
     "background_sha256": "2930582af2b3f2527ed74c76d90369cef8b1805e120955f508e811ba00d41053",
     "background_source": "https://commons.wikimedia.org/wiki/File:Sri_Lanka,_Peradeniya_Botanical_Gardens,_Bridge.jpg"
+  },
+  {
+    "hash": "5e27826b2ed33cf76afe14687dee9f3825a44efee52e40268e433746afd2e20a",
+    "slot": "2026-12-11:v2:6",
+    "id": "122114598885557074",
+    "type": "photo",
+    "background_id": "commons:97361668",
+    "background_sha256": "45237959435ce5038d8c281c5ce6f741aa9f8644d95c1ad8e44f5963f0da7027",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Haputale,_Sri_Lanka,_Tea_plantations_in_fog_3.jpg"
   }
 ]
