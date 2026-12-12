@@ -1329,5 +1329,14 @@
     "background_id": "commons:8733230",
     "background_sha256": "2695cda5ab6f5743b53b49b11937bf97edf88d8068494f730a377fd4aa3471cf",
     "background_source": "https://commons.wikimedia.org/wiki/File:Sun_setting_over_Kandalama_Lake,_Sri_Lanka.jpg"
+  },
+  {
+    "hash": "c2cb7105abb36d69e3aafc4dbe6c0a2069e27b5836479324b9a2b433a373843f",
+    "slot": "2026-12-12:story:15",
+    "id": "1562213195964212",
+    "type": "story",
+    "background_id": "commons:24931996",
+    "background_sha256": "75e4b8930c1252aaeebad1f55eb9275c44eaa4fea6e29c6f64f334b2b07ee5fe",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Surf_beaches_ocean_waves_La_Jolla.jpg"
   }
 ]
