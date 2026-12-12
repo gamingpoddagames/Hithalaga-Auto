@@ -1310,5 +1310,14 @@
     "background_id": "commons:81393039",
     "background_sha256": "bc7e03240f1b715e1e13a1115ff18f855275f5b4f9db9fcac342cf3ab21c98eb",
     "background_source": "https://commons.wikimedia.org/wiki/File:Elgine.JPG"
+  },
+  {
+    "hash": "4fc2ed659b06cea94cb6b243fd30e2cb03790050a799b1b4d371aa5e9672a972",
+    "slot": "2026-12-12:v2:10",
+    "id": "122115186291557074",
+    "type": "photo",
+    "background_id": "commons:82425974",
+    "background_sha256": "57dedc6c113054bca80ce7ab17df130340cc4902974f48039d35489295d77c5a",
+    "background_source": "https://commons.wikimedia.org/wiki/File:In_Mactuff_village_there_are_74_families_and_approximately_300_people,_most_adults_in_Mactuff_work_as_plantation_workers_for_Lindula_Estate_in_the_tea_region_Nuwara_Eliya_in_Sri_Lanka._(10704664694).jpg"
   }
 ]
