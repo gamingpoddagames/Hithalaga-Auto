@@ -1376,5 +1376,14 @@
     "background_id": "commons:59236992",
     "background_sha256": "5ff2418e7bed9b3925246339c14f6b70a9e81417d8630b35288c0247a71ae148",
     "background_source": "https://commons.wikimedia.org/wiki/File:Wood_sorrel_after_rain.jpg"
+  },
+  {
+    "hash": "25b2d305430ac5838e7db8906cfbb6a234fca4f86c653baabe7c97b4da32fff4",
+    "slot": "2026-12-13:v2:4",
+    "id": "122115450525557074",
+    "type": "photo",
+    "background_id": "commons:12854580",
+    "background_sha256": "1bba1528679927115a2213a2cf521416a50ef8be7d60c76bd8b50e16c1718143",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Bomburu_ella_falls.jpg"
   }
 ]
