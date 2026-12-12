@@ -1291,5 +1291,14 @@
     "background_id": "commons:19317377",
     "background_sha256": "b16691305598a26e1b91e8528cba70a2e736735c0d220952c36c18bb14f49d4f",
     "background_source": "https://commons.wikimedia.org/wiki/File:Illustration_for_%22Roman_de_la_Rose%22.jpg"
+  },
+  {
+    "hash": "d26bf3a47d4a51f9af57a1785929549f17bd27cd780cfb5c301dc63a813f398b",
+    "slot": "2026-12-12:v2:8",
+    "id": "122115136857557074",
+    "type": "photo",
+    "background_id": "commons:97361665",
+    "background_sha256": "5a9e20c3c06685a51ecb7ecd157cdf5e7c594fe696751305f8416e6b353fa4e3",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Haputale,_Sri_Lanka,_Tea_plantations_and_trees.jpg"
   }
 ]
