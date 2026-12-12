@@ -1357,5 +1357,15 @@
     "background_id": "commons:83681185",
     "background_sha256": "7a2d80102defaa4c48a252c40dfc67c01782a33dd768f997f112ace9cb810cc5",
     "background_source": "https://commons.wikimedia.org/wiki/File:Sri_Lanka,_Haputale,_Mountain_railway_track_in_Sri_Lanka%27s_%27Hill_Country%27.jpg"
+  },
+  {
+    "hash": "8f63a73af556bf72caf1235bb437946f7be525265ac68da1004bda70f53176fb",
+    "slot": "2026-12-13:v2:2",
+    "id": "122115417459557074",
+    "type": "photo",
+    "highlight_day": "2026-12-13",
+    "background_id": "commons:184748922",
+    "background_sha256": "a1d374911bf01c649c1926f7a8ec0ffda45ab5f3829428b58f7ccfb0c6535015",
+    "background_source": "https://commons.wikimedia.org/wiki/File:St._Clair%27s_Falls,_Talawakelle,_Sri_Lanka,_20260206_0940_9035.jpg"
   }
 ]
