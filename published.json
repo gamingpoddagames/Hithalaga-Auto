@@ -1338,5 +1338,14 @@
     "background_id": "commons:24931996",
     "background_sha256": "75e4b8930c1252aaeebad1f55eb9275c44eaa4fea6e29c6f64f334b2b07ee5fe",
     "background_source": "https://commons.wikimedia.org/wiki/File:Surf_beaches_ocean_waves_La_Jolla.jpg"
+  },
+  {
+    "hash": "1d27930f5fd2381b846b98f427b942ae2526f1ebef92ff130953c17fe48ccf05",
+    "slot": "2026-12-12:v2:0",
+    "id": "122115358377557074",
+    "type": "photo",
+    "background_id": "commons:64303391",
+    "background_sha256": "a9ceb75508f813e75c9b2af82d1007cca2d280b05815a98b3c5c2401e612c804",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Chef_De_Piece_(France),_1770%E2%80%9390_(CH_18649445).jpg"
   }
 ]
