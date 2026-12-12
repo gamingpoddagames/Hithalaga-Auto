@@ -1367,5 +1367,14 @@
     "background_id": "commons:184748922",
     "background_sha256": "a1d374911bf01c649c1926f7a8ec0ffda45ab5f3829428b58f7ccfb0c6535015",
     "background_source": "https://commons.wikimedia.org/wiki/File:St._Clair%27s_Falls,_Talawakelle,_Sri_Lanka,_20260206_0940_9035.jpg"
+  },
+  {
+    "hash": "2255ce7a5a7b06eea6b43e62e994e4c542b105c34e8b8a178a41ec5277348a4e",
+    "slot": "2026-12-13:story:4",
+    "id": "1174654541876398",
+    "type": "story",
+    "background_id": "commons:59236992",
+    "background_sha256": "5ff2418e7bed9b3925246339c14f6b70a9e81417d8630b35288c0247a71ae148",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Wood_sorrel_after_rain.jpg"
   }
 ]
