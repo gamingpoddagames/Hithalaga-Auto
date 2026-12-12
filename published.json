@@ -1282,5 +1282,14 @@
     "background_id": "commons:61741248",
     "background_sha256": "c33bb948c7ce019ce7965d0a532a4a54938f071c4801487c400f50cc6fc08cca",
     "background_source": "https://commons.wikimedia.org/wiki/File:See-through_umbrella_(Unsplash).jpg"
+  },
+  {
+    "hash": "c2a27e15b532672f22e2e22ad1598ba851b8fc6e9e7260cc2cf46768936d4c91",
+    "slot": "2026-12-12:story:9",
+    "id": "1168465386148770",
+    "type": "story",
+    "background_id": "commons:19317377",
+    "background_sha256": "b16691305598a26e1b91e8528cba70a2e736735c0d220952c36c18bb14f49d4f",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Illustration_for_%22Roman_de_la_Rose%22.jpg"
   }
 ]
