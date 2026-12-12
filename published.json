@@ -1385,5 +1385,15 @@
     "background_id": "commons:12854580",
     "background_sha256": "1bba1528679927115a2213a2cf521416a50ef8be7d60c76bd8b50e16c1718143",
     "background_source": "https://commons.wikimedia.org/wiki/File:Bomburu_ella_falls.jpg"
+  },
+  {
+    "hash": "4c0274137f4d26e508e815d4d3bfe70e644a3b7b87a947d99b79932e89c1490f",
+    "slot": "2026-12-13:v2:5",
+    "id": "1085342427904757",
+    "type": "reel",
+    "music_id": "commons:204293218",
+    "background_id": "commons:35520193",
+    "background_sha256": "15a2717795a36d477d44086514a9cb056d056ce075e4bafc177d15b572090e8d",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Couple_sharing_an_umbrella_in_Nottingham,_England.jpg"
   }
 ]
