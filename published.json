@@ -1395,5 +1395,14 @@
     "background_id": "commons:35520193",
     "background_sha256": "15a2717795a36d477d44086514a9cb056d056ce075e4bafc177d15b572090e8d",
     "background_source": "https://commons.wikimedia.org/wiki/File:Couple_sharing_an_umbrella_in_Nottingham,_England.jpg"
+  },
+  {
+    "hash": "4430ada27664b0b9318e119275f2758da0c7d4ad9a6cf0edc7baaa8354355561",
+    "slot": "2026-12-13:v2:6",
+    "id": "122115505137557074",
+    "type": "photo",
+    "background_id": "commons:104201269",
+    "background_sha256": "59caad6106e73da98e685332b605bf0a4f8b448a9763f18aa155380012d45af6",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Sri_Lanka_Trip_-126_(46332752334).jpg"
   }
 ]
