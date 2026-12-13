@@ -1442,5 +1442,14 @@
     "background_id": "commons:15676670",
     "background_sha256": "1af8ba966d6e76ea29c1bbee939f4634d587022292714c8d85845a04a5efec4b",
     "background_source": "https://commons.wikimedia.org/wiki/File:Sunset-Kandalama(js).jpg"
+  },
+  {
+    "hash": "9ab43d260812877f5d42febe33038f80e53c3eef541f77d715bdae38943f20dd",
+    "slot": "2026-12-13:v2:10",
+    "id": "122115610413557074",
+    "type": "photo",
+    "background_id": "commons:83681186",
+    "background_sha256": "fe05103840e5ea4769b8466ebdd66640cc4a68f125d11dbfa3762ea4a93b63ed",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Sri_Lanka,_Haputale,_Mountain_railway_track.jpg"
   }
 ]
