@@ -1479,5 +1479,15 @@
     "background_id": "commons:166845855",
     "background_sha256": "8495fe6b8f23fca7d4edfd855e8f6715fc626bf1c059c51e025fe174b0a82833",
     "background_source": "https://commons.wikimedia.org/wiki/File:Sun_down_-_Sri_Lanka.jpg"
+  },
+  {
+    "hash": "7f0d6f3c71034ef17c9750de7688664c00aa986c969305f50ba9bd7bfb2496cd",
+    "slot": "2026-12-13:v2:1",
+    "id": "2252987961916750",
+    "type": "reel",
+    "music_id": "commons:203809750",
+    "background_id": "commons:104201963",
+    "background_sha256": "6a25398cb1671450686c1d92e506f3192b37bd57a115ac31e15fe752f9fdd507",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Sri_Lanka_Trip_-75_(46143165775).jpg"
   }
 ]
