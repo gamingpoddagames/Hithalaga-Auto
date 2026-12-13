@@ -1461,5 +1461,14 @@
     "background_id": "commons:177500206",
     "background_sha256": "43149bc5251363d95fffd0ce6a2f6f6aa51fef453f8dade2a1a2d9e6095f24ad",
     "background_source": "https://commons.wikimedia.org/wiki/File:Helen_Eaton_Jacoby_card_with_letter_to_Fidelia_Anderson,_1916-09-11_-_DPLA_-_260f17588a7669ed226f288b345cd933_(page_8).jpg"
+  },
+  {
+    "hash": "6571580e40a1560e1c292375393fd5e201406fa553feb0058d3f38369fec8ddd",
+    "slot": "2026-12-13:story:15",
+    "id": "1939709924144765",
+    "type": "story",
+    "background_id": "commons:68410597",
+    "background_sha256": "3e21b1243f15822c77478193a71be1cc038dfa31338f295781e3cc3c31b690e8",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Silhouette_of_a_couple_in_a_horse-drawn_carriage_LCCN2004661717.jpg"
   }
 ]
