@@ -1498,5 +1498,16 @@
     "background_id": "commons:84497422",
     "background_sha256": "85c73a9402b37e6dc96ee43823e844876140cf5a7f133d629d70573a28832fa6",
     "background_source": "https://commons.wikimedia.org/wiki/File:Fort_Hammenhiel_(Hummenil)_te_Ceylon,_gezien_van_zee_Fortres_Hammenhiel_uijt_Zee_(titel_op_object),_RP-T-1902-A-4665.jpg"
+  },
+  {
+    "hash": "5c8bce33a8d8eeb600d655abdc827387a71fbd48c01b52d31fe4406b0a4ee5af",
+    "slot": "2026-12-14:v2:3",
+    "id": "29827127483586686",
+    "type": "reel",
+    "music_id": "commons:202399000",
+    "highlight_day": "2026-12-14",
+    "background_id": "commons:195242186",
+    "background_sha256": "dbbeb1395f6d7342bfffd952b514f1898284a62e64c43e4a9b48123e02a1e3cd",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Couple_in_an_Evening_Shower,_From_the_series_Three_Evening_Pleasures_of_the_Floating_World_(IA_mma_couple_in_an_evening_shower_from_the_series_three_evening_pleasures_of_the_36622).jpg"
   }
 ]
