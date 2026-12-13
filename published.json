@@ -1470,5 +1470,14 @@
     "background_id": "commons:68410597",
     "background_sha256": "3e21b1243f15822c77478193a71be1cc038dfa31338f295781e3cc3c31b690e8",
     "background_source": "https://commons.wikimedia.org/wiki/File:Silhouette_of_a_couple_in_a_horse-drawn_carriage_LCCN2004661717.jpg"
+  },
+  {
+    "hash": "d5bf8decb9955d9b92b180383f93880358b6a9eb4e1eb32a547c0c9b29d382c9",
+    "slot": "2026-12-13:v2:0",
+    "id": "122115775587557074",
+    "type": "photo",
+    "background_id": "commons:166845855",
+    "background_sha256": "8495fe6b8f23fca7d4edfd855e8f6715fc626bf1c059c51e025fe174b0a82833",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Sun_down_-_Sri_Lanka.jpg"
   }
 ]
