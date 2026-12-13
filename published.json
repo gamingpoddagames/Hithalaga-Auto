@@ -1509,5 +1509,14 @@
     "background_id": "commons:195242186",
     "background_sha256": "dbbeb1395f6d7342bfffd952b514f1898284a62e64c43e4a9b48123e02a1e3cd",
     "background_source": "https://commons.wikimedia.org/wiki/File:Couple_in_an_Evening_Shower,_From_the_series_Three_Evening_Pleasures_of_the_Floating_World_(IA_mma_couple_in_an_evening_shower_from_the_series_three_evening_pleasures_of_the_36622).jpg"
+  },
+  {
+    "hash": "6a09fb311367348701b6feac380b6165aa63eb5e59f7224a5dbf6e35a8b54bc6",
+    "slot": "2026-12-14:v2:4",
+    "id": "122115876153557074",
+    "type": "photo",
+    "background_id": "commons:166845853",
+    "background_sha256": "ec558058f762446b13001b7d7bf4ba68bc6277729e072bb70f5af5e208919c2f",
+    "background_source": "https://commons.wikimedia.org/wiki/File:End_of_the_day_-_Sri_Lanka.jpg"
   }
 ]
