@@ -1451,5 +1451,15 @@
     "background_id": "commons:83681186",
     "background_sha256": "fe05103840e5ea4769b8466ebdd66640cc4a68f125d11dbfa3762ea4a93b63ed",
     "background_source": "https://commons.wikimedia.org/wiki/File:Sri_Lanka,_Haputale,_Mountain_railway_track.jpg"
+  },
+  {
+    "hash": "5abffd87cc0b9974140df020fab44bb1aec2f308a0b1a485b1871b4bd2eea532",
+    "slot": "2026-12-13:v2:11",
+    "id": "1215678810786269",
+    "type": "reel",
+    "music_id": "commons:202822320",
+    "background_id": "commons:177500206",
+    "background_sha256": "43149bc5251363d95fffd0ce6a2f6f6aa51fef453f8dade2a1a2d9e6095f24ad",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Helen_Eaton_Jacoby_card_with_letter_to_Fidelia_Anderson,_1916-09-11_-_DPLA_-_260f17588a7669ed226f288b345cd933_(page_8).jpg"
   }
 ]
