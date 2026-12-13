@@ -1489,5 +1489,14 @@
     "background_id": "commons:104201963",
     "background_sha256": "6a25398cb1671450686c1d92e506f3192b37bd57a115ac31e15fe752f9fdd507",
     "background_source": "https://commons.wikimedia.org/wiki/File:Sri_Lanka_Trip_-75_(46143165775).jpg"
+  },
+  {
+    "hash": "4d7a69b5715a4ea48b83f5f08c816eecf9516357b3d4d8e8e6b3085bdf3b971a",
+    "slot": "2026-12-14:story:4",
+    "id": "1174215685068760",
+    "type": "story",
+    "background_id": "commons:84497422",
+    "background_sha256": "85c73a9402b37e6dc96ee43823e844876140cf5a7f133d629d70573a28832fa6",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Fort_Hammenhiel_(Hummenil)_te_Ceylon,_gezien_van_zee_Fortres_Hammenhiel_uijt_Zee_(titel_op_object),_RP-T-1902-A-4665.jpg"
   }
 ]
