@@ -1404,5 +1404,14 @@
     "background_id": "commons:104201269",
     "background_sha256": "59caad6106e73da98e685332b605bf0a4f8b448a9763f18aa155380012d45af6",
     "background_source": "https://commons.wikimedia.org/wiki/File:Sri_Lanka_Trip_-126_(46332752334).jpg"
+  },
+  {
+    "hash": "4bd9730f79685a7e85c064b5cf584697698c20c4281fad99ae1cf60d6228d972",
+    "slot": "2026-12-13:story:9",
+    "id": "4417499018562590",
+    "type": "story",
+    "background_id": "commons:160907454",
+    "background_sha256": "906bfe0fc0be76941a24cb5c1c569bd57a251291f1b07bc718168fd6536e483a",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Pink_roses_seen_through_early_morning_dew_-_DPLA_-_bcab5da62f7b90c53d0f3195bc9e9494.jpg"
   }
 ]
