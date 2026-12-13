@@ -1432,5 +1432,15 @@
     "background_id": "commons:82425969",
     "background_sha256": "eb9c2b874b15c9caf2d7782ec69a35ee46ae04edfccb20895162731864d1c2e3",
     "background_source": "https://commons.wikimedia.org/wiki/File:In_Mactuff_village_there_are_74_families_and_approximately_300_people,_most_adults_in_Mactuff_work_as_plantation_workers_for_Lindula_Estate_in_the_tea_region_Nuwara_Eliya_in_Sri_Lanka._(10704628965).jpg"
+  },
+  {
+    "hash": "8ebf763598e3de6c82bbac6bb6a34fe4a571f591bf57e057e6ec057082df86a4",
+    "slot": "2026-12-13:v2:9",
+    "id": "1443668657751439",
+    "type": "reel",
+    "music_id": "commons:202822308",
+    "background_id": "commons:15676670",
+    "background_sha256": "1af8ba966d6e76ea29c1bbee939f4634d587022292714c8d85845a04a5efec4b",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Sunset-Kandalama(js).jpg"
   }
 ]
