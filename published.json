@@ -1527,5 +1527,14 @@
     "background_id": "commons:69474025",
     "background_sha256": "d80174cf1dfff2a852bb3233b312de51c81fcd980aea111a726b83ad101f694d",
     "background_source": "https://commons.wikimedia.org/wiki/File:Sunrise_(1228706894).jpg"
+  },
+  {
+    "hash": "13d5ddbb766bc4dad1d7db70a1a51cf1afc92d29bd21cfb31bcefa20df71a097",
+    "slot": "2026-12-14:story:9",
+    "id": "3034552260222332",
+    "type": "story",
+    "background_id": "commons:50091164",
+    "background_sha256": "f9577f06d75aaba3e0d9b0c083652652e5b8bfb1b332726fe5084c0fb561ab95",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Ceylon_elephants_(NYPL_Hades-2359916-4044681).jpg"
   }
 ]
