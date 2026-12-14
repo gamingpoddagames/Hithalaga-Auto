@@ -1536,5 +1536,15 @@
     "background_id": "commons:50091164",
     "background_sha256": "f9577f06d75aaba3e0d9b0c083652652e5b8bfb1b332726fe5084c0fb561ab95",
     "background_source": "https://commons.wikimedia.org/wiki/File:Ceylon_elephants_(NYPL_Hades-2359916-4044681).jpg"
+  },
+  {
+    "hash": "8b8175fa5e232eb920a8811ae161ea65f9639761693c79d666cce1b2c728c867",
+    "slot": "2026-12-14:v2:7",
+    "id": "1720697136323348",
+    "type": "reel",
+    "music_id": "commons:202822319",
+    "background_id": "commons:82426016",
+    "background_sha256": "c3eb060953a8e23067dc84aa4d6edf647fb8fa727edafe059e5986e9ffdf0d44",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Mactuff_Village_a_community_of_plantation_workers_for_Lindula_Estate_in_the_tea_region_Nuwara_Eliya_in_Sri_Lanka._AusAID_funds_toilets_and_sanitation_programs_in_partnership_with_World_Vision_in_Mactuff_Village._(10699927514).jpg"
   }
 ]
