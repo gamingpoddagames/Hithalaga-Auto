@@ -1518,5 +1518,14 @@
     "background_id": "commons:166845853",
     "background_sha256": "ec558058f762446b13001b7d7bf4ba68bc6277729e072bb70f5af5e208919c2f",
     "background_source": "https://commons.wikimedia.org/wiki/File:End_of_the_day_-_Sri_Lanka.jpg"
+  },
+  {
+    "hash": "d6fde55ec639d908da4d65b347f1b780c13fa8fe7d84b33ccb91d121cd7f9306",
+    "slot": "2026-12-14:v2:6",
+    "id": "122115914253557074",
+    "type": "photo",
+    "background_id": "commons:69474025",
+    "background_sha256": "d80174cf1dfff2a852bb3233b312de51c81fcd980aea111a726b83ad101f694d",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Sunrise_(1228706894).jpg"
   }
 ]
