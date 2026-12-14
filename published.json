@@ -1565,5 +1565,14 @@
     "background_id": "commons:69474026",
     "background_sha256": "56d9719e72a4cbc338832cbe49ee0631da2339d51f3ab9848167f2d7b27ba9f7",
     "background_source": "https://commons.wikimedia.org/wiki/File:Sunrise_(1227895099).jpg"
+  },
+  {
+    "hash": "50c8baf53ec8c679965d1013ee7ee2bea2b5a7ed891ef69d8487db8bc45860d1",
+    "slot": "2026-12-14:v2:0",
+    "id": "122116244319557074",
+    "type": "photo",
+    "background_id": "commons:112932367",
+    "background_sha256": "b4397bc00504c1101938fcc72c431445fea3e6914a75ef37d60c92a89928860b",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Silhouette_of_engaged_couple_at_sunset._Back_view_(51341429259).jpg"
   }
 ]
