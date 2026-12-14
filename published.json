@@ -1584,5 +1584,15 @@
     "background_id": "commons:50091113",
     "background_sha256": "2bca830d20e0c8a2f9283576cca49b8d7a4dc215b736c2e1c3f7ace5b3aa1b62",
     "background_source": "https://commons.wikimedia.org/wiki/File:Sacred_elephants_belonging_to_the_Kandy_Temple_(NYPL_Hades-2359910-4044675).jpg"
+  },
+  {
+    "hash": "78ff7cb2361d6c14b8ea8c0a0a3edd7957af62df4143c3c249e9953e8b0b4e4c",
+    "slot": "2026-12-15:v2:2",
+    "id": "122116315317557074",
+    "type": "photo",
+    "highlight_day": "2026-12-15",
+    "background_id": "commons:29325690",
+    "background_sha256": "80cf018744e895017bca9ba269dc5de1dfc75a6300fa8541b8903b30b15df66a",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Fall_Morning_(7177302911)_(2).jpg"
   }
 ]
