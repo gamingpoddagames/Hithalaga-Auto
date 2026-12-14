@@ -1546,5 +1546,14 @@
     "background_id": "commons:82426016",
     "background_sha256": "c3eb060953a8e23067dc84aa4d6edf647fb8fa727edafe059e5986e9ffdf0d44",
     "background_source": "https://commons.wikimedia.org/wiki/File:Mactuff_Village_a_community_of_plantation_workers_for_Lindula_Estate_in_the_tea_region_Nuwara_Eliya_in_Sri_Lanka._AusAID_funds_toilets_and_sanitation_programs_in_partnership_with_World_Vision_in_Mactuff_Village._(10699927514).jpg"
+  },
+  {
+    "hash": "f6ae58e0be63569af4d291294a14381863788f7aa651d5ec0311e21bc3e666f7",
+    "slot": "2026-12-14:v2:8",
+    "id": "122115938337557074",
+    "type": "photo",
+    "background_id": "commons:83665254",
+    "background_sha256": "e39b72c0b568db6a0f0ea0fffd6c646f6f8e55a02ad382dfd3facaefcd97e733",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Sri_Lanka,_Slopes_of_misty_Sri_Pada_mountain.jpg"
   }
 ]
