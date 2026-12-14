@@ -1594,5 +1594,14 @@
     "background_id": "commons:29325690",
     "background_sha256": "80cf018744e895017bca9ba269dc5de1dfc75a6300fa8541b8903b30b15df66a",
     "background_source": "https://commons.wikimedia.org/wiki/File:Fall_Morning_(7177302911)_(2).jpg"
+  },
+  {
+    "hash": "141e812ae6f1df13856ca8f88db3d64ed4577dfe603d40eab6f676432bc85ccd",
+    "slot": "2026-12-15:story:4",
+    "id": "2410054343087007",
+    "type": "story",
+    "background_id": "commons:67035644",
+    "background_sha256": "4951e826930269722d26971f3617ba09c4a27568167ea9a6e77fca1712ede664",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Ceylon,_Sacred_Temple_of_Buddha%27s_Tooth,_Kandy_(NBY_440985).jpg"
   }
 ]
