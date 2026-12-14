@@ -1574,5 +1574,15 @@
     "background_id": "commons:112932367",
     "background_sha256": "b4397bc00504c1101938fcc72c431445fea3e6914a75ef37d60c92a89928860b",
     "background_source": "https://commons.wikimedia.org/wiki/File:Silhouette_of_engaged_couple_at_sunset._Back_view_(51341429259).jpg"
+  },
+  {
+    "hash": "0508f5bec395ca182d0672eec97cae1197a45e4b48104f90bbb04fc8baac748f",
+    "slot": "2026-12-14:v2:1",
+    "id": "1182725064446991",
+    "type": "reel",
+    "music_id": "commons:155133711",
+    "background_id": "commons:50091113",
+    "background_sha256": "2bca830d20e0c8a2f9283576cca49b8d7a4dc215b736c2e1c3f7ace5b3aa1b62",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Sacred_elephants_belonging_to_the_Kandy_Temple_(NYPL_Hades-2359910-4044675).jpg"
   }
 ]
