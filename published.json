@@ -1697,5 +1697,15 @@
     "background_id": "commons:15325078",
     "background_sha256": "a65ac5834db15738511572c75e7d3ba2625f0abaecccbd9769b48cacc67c1122",
     "background_source": "https://commons.wikimedia.org/wiki/File:Palms_in_Negombo.JPG"
+  },
+  {
+    "hash": "967c69d62ac1440eef6510fdd455e6b4143fed6ca98b9f242183c8e2d5e07e65",
+    "slot": "2026-12-16:v2:1",
+    "id": "1073339542450676",
+    "type": "reel",
+    "music_id": "commons:89582466",
+    "background_id": "commons:138854336",
+    "background_sha256": "ceb17f33cb3ae681f18276e9d8d1b15b09af39b00e095eae59fe62bc403a046b",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Dark_silhouette_of_a_romantic_couple.jpg"
   }
 ]
