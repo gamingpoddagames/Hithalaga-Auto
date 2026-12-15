@@ -1678,5 +1678,14 @@
     "background_id": "commons:180019308",
     "background_sha256": "32a0b5d654a8bad89cb50b2cf75aa3a0028d45b3b566ca542b9028db237454af",
     "background_source": "https://commons.wikimedia.org/wiki/File:Ocean_sunset_with_a_flying_bird_and_waves.jpg"
+  },
+  {
+    "hash": "d916bf9ccdd841bd31607fa40527feb409cf53a276037d6dcd05d0b44143db73",
+    "slot": "2026-12-15:story:15",
+    "id": "1042112152283283",
+    "type": "story",
+    "background_id": "commons:50090778",
+    "background_sha256": "ed94de5cbaf7e040998caba671be7f853f336cfb0ce70d9a07bc281713d1aeef",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Native_dwelling_house._Ceylon_(NYPL_Hades-2359858-4044623).jpg"
   }
 ]
