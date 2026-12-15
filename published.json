@@ -1612,5 +1612,15 @@
     "background_id": "commons:92254693",
     "background_sha256": "56ad102835f2e48d2538c890da265f282f7c2d987372cdf317e08b368bee86f1",
     "background_source": "https://commons.wikimedia.org/wiki/File:Over_the_reefs_-_Flickr_-_%C2%A9_Ahmed_Amir.jpg"
+  },
+  {
+    "hash": "851061f7a2bace30c30645c2bf166d6b223368b9037802881dd0118d80423254",
+    "slot": "2026-12-15:v2:5",
+    "id": "1707343237843248",
+    "type": "reel",
+    "music_id": "commons:204138841",
+    "background_id": "commons:24232840",
+    "background_sha256": "10059014d4e477553876814e69c10ba5600d8e3775b23506648a5d0b8fb2938f",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Flowers_in_the_rain_(7790442130).jpg"
   }
 ]
