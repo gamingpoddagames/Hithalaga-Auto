@@ -1687,5 +1687,15 @@
     "background_id": "commons:50090778",
     "background_sha256": "ed94de5cbaf7e040998caba671be7f853f336cfb0ce70d9a07bc281713d1aeef",
     "background_source": "https://commons.wikimedia.org/wiki/File:Native_dwelling_house._Ceylon_(NYPL_Hades-2359858-4044623).jpg"
+  },
+  {
+    "hash": "cb1a71d8c4cdaa179e69d026a2fbe2680a725f95ef2b5735fd687aafde6390e2",
+    "slot": "2026-12-16:v2:0",
+    "id": "122116753155557074",
+    "type": "photo",
+    "highlight_day": "2026-12-16",
+    "background_id": "commons:15325078",
+    "background_sha256": "a65ac5834db15738511572c75e7d3ba2625f0abaecccbd9769b48cacc67c1122",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Palms_in_Negombo.JPG"
   }
 ]
