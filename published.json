@@ -1659,5 +1659,15 @@
     "background_id": "commons:59236893",
     "background_sha256": "49507b43da616f7e8184e33f9b6fcfa1c31b1b58a88c5dc18ef5f1c5142fd542",
     "background_source": "https://commons.wikimedia.org/wiki/File:Sri_Lanka,_Pituwala,_Sunrise_Restaurant_-_panoramio.jpg"
+  },
+  {
+    "hash": "2659b5945f18b05ce252f2314b7aed5468b01d58fb185caea4c0ec4f378b905c",
+    "slot": "2026-12-15:v2:9",
+    "id": "1171492465367704",
+    "type": "reel",
+    "music_id": "commons:132016615",
+    "background_id": "commons:45236349",
+    "background_sha256": "fba516ff03e10e2283a97797d1280a4f3fab3d72e77d6750e9e095b8272b96d7",
+    "background_source": "https://commons.wikimedia.org/wiki/File:%E7%9B%B8%E5%90%88%E6%8A%98%E3%82%8A%E7%95%B3%E3%81%BF%E5%82%98_(21002379656).jpg"
   }
 ]
