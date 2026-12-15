@@ -1640,5 +1640,15 @@
     "background_id": "commons:143605466",
     "background_sha256": "b3eba359af3a027f41ed983c7d3e3eb455e3fe4f3fda69e4e84adb21eabc19e9",
     "background_source": "https://commons.wikimedia.org/wiki/File:Flower_in_the_Rain.jpg"
+  },
+  {
+    "hash": "34080805fae31007bf3aa4aef9a580df0682629d5b45812d4320e1b3b714bb8a",
+    "slot": "2026-12-15:v2:7",
+    "id": "1414217560611772",
+    "type": "reel",
+    "music_id": "commons:202237576",
+    "background_id": "commons:121432358",
+    "background_sha256": "1431d98e7644fcceca82921f685a502318c8beead0969f139091a3c6fc35a756",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Beachlife_(49616748832).jpg"
   }
 ]
