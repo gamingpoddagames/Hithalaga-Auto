@@ -1781,5 +1781,15 @@
     "background_id": "commons:83665257",
     "background_sha256": "ee415e30a8d0d1a8f7030c9f715306c9995d7e85042f9a4c4d40c89c42c70106",
     "background_source": "https://commons.wikimedia.org/wiki/File:Sri_Lanka,_Maskeliya_Lake_from_slopes_of_Sri_Pada.jpg"
+  },
+  {
+    "hash": "c27882a13941014f633d2dbbb332f7ec9b141fb85971e91ef031ffa55c2fe4da",
+    "slot": "2026-12-16:v2:9",
+    "id": "1432942552021013",
+    "type": "reel",
+    "music_id": "commons:202237574",
+    "background_id": "commons:83665256",
+    "background_sha256": "de262b5444579ddfa4a7c3d0507fba60deff5148e738144f1698efa1ee2fae06",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Sri_Lanka,_Slopes_of_misty_Sri_Pada.jpg"
   }
 ]
