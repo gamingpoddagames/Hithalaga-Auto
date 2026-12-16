@@ -1800,5 +1800,15 @@
     "background_id": "commons:72504167",
     "background_sha256": "f9d749e3e46e7c9e8c6dbd9eb0a6908488fb02684c4bdf7db0647bcb9bc247a4",
     "background_source": "https://commons.wikimedia.org/wiki/File:Aert_van_der_Neer_-_A_Moonlit_Landscape_with_Ruins.jpg"
+  },
+  {
+    "hash": "596227535de84b84b198e7483aaa150e1a4cee8f9079c96410bfb2a0411c288f",
+    "slot": "2026-12-16:v2:11",
+    "id": "1147306758135154",
+    "type": "reel",
+    "music_id": "commons:202399006",
+    "background_id": "commons:35520335",
+    "background_sha256": "db00b0b4f4475abf0d2453fbf1571046ae322148907e57febaaf6da068f9fbe9",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Your_girlfriend%27s_getting_wet_(3085217054).jpg"
   }
 ]
