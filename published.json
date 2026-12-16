@@ -1857,5 +1857,15 @@
     "background_id": "commons:97363027",
     "background_sha256": "7272e050e2481a73806147233fbfcc1b371c39fa47a30c18ac7f59f51c00bd04",
     "background_source": "https://commons.wikimedia.org/wiki/File:Ella,_Sri_Lanka,_Mountains_in_clouds_2.jpg"
+  },
+  {
+    "hash": "e79c85a3988ed7e610e5cbbe881b10770d29539c9de3bd5c73f1b9ac11a4d9bf",
+    "slot": "2026-12-17:v2:9",
+    "id": "1205987401961314",
+    "type": "reel",
+    "music_id": "commons:202822317",
+    "background_id": "commons:164486189",
+    "background_sha256": "ce8c4ce3285ef37ba80fec8bc6c58652e13c9162c5f977b4a4ac926b831047f7",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Abraham_Pether_(1756-1812)_(style_of)_-_Moonlit_Landscape_with_Lake_and_Ruined_Abbey_-_YORAG_,_599_-_York_Art_Gallery.jpg"
   }
 ]
