@@ -1725,5 +1725,14 @@
     "background_id": "commons:16018850",
     "background_sha256": "f72f06d6457134fff8a2bab7f4ce6fb0d376fa4ca24f0b1c4787e406f6f3a4e6",
     "background_source": "https://commons.wikimedia.org/wiki/File:Pink_Roses_Seen_Through_Early_Morning_Dew_(Boston_Public_Library).jpg"
+  },
+  {
+    "hash": "9af66d1fe44d54081a4912994a35559fe571b9e0cb569f1bb68d5f2124477781",
+    "slot": "2026-12-16:v2:4",
+    "id": "122116815177557074",
+    "type": "photo",
+    "background_id": "commons:121432347",
+    "background_sha256": "92219bc6fb7e8b98447d3f514069cc8b2d718cb10982eecd194cbe5a7d1313ab",
+    "background_source": "https://commons.wikimedia.org/wiki/File:The_Palm_Tree_(49690298623).png"
   }
 ]
