@@ -1819,5 +1819,15 @@
     "background_id": "commons:138372443",
     "background_sha256": "c08a3ffb8ce614f2287bb100a1e6b5b80ff788f6541e8e9b40dd946dd910a300",
     "background_source": "https://commons.wikimedia.org/wiki/File:The_Rest_on_the_Flight_into_Egypt,_in_a_moonlit_landscape).jpg"
+  },
+  {
+    "hash": "2491ed4b66fd119e509fafdb0e5d1f93849cd45e42d54bba21300ee25a88776f",
+    "slot": "2026-12-16:v2:3",
+    "id": "2693903874381535",
+    "type": "reel",
+    "music_id": "commons:202398996",
+    "background_id": "commons:83666950",
+    "background_sha256": "6922feb7af7dd36e616f6be428669c9b036c7cbe1b7e384c3f8449ef7cd4c427",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Sri_Lanka,_Horton_Plains,_Tropical_flora_in_dense_fog.jpg"
   }
 ]
