@@ -1734,5 +1734,15 @@
     "background_id": "commons:121432347",
     "background_sha256": "92219bc6fb7e8b98447d3f514069cc8b2d718cb10982eecd194cbe5a7d1313ab",
     "background_source": "https://commons.wikimedia.org/wiki/File:The_Palm_Tree_(49690298623).png"
+  },
+  {
+    "hash": "01849cec7178a6d78cf9840a06fcaac7fe06a827e08cef0da683daedbbd5e790",
+    "slot": "2026-12-16:v2:5",
+    "id": "1512736300790797",
+    "type": "reel",
+    "music_id": "commons:153323579",
+    "background_id": "commons:4477550",
+    "background_sha256": "5abd1704c08e43072fcefe1b124ddfda677d4ce271df2b894c276d1c5249d670",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Casa_de_Estudillo_-_inner_courtyard.jpg"
   }
 ]
