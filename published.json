@@ -1772,5 +1772,14 @@
     "background_id": "commons:83665255",
     "background_sha256": "edab481561b3ceb072023f4ee0634e82e8d308551286ce831976bde0f10b6bf5",
     "background_source": "https://commons.wikimedia.org/wiki/File:Sri_Lanka,_Tropical_rainforest_on_the_slopes_of_misty_Sri_Pada_mountain.jpg"
+  },
+  {
+    "hash": "91acbdaac09dd0ad0b01e07385b437543646dca9c48f19fafa9e0dd1114c918e",
+    "slot": "2026-12-16:v2:8",
+    "id": "122116904793557074",
+    "type": "photo",
+    "background_id": "commons:83665257",
+    "background_sha256": "ee415e30a8d0d1a8f7030c9f715306c9995d7e85042f9a4c4d40c89c42c70106",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Sri_Lanka,_Maskeliya_Lake_from_slopes_of_Sri_Pada.jpg"
   }
 ]
