@@ -1867,5 +1867,14 @@
     "background_id": "commons:164486189",
     "background_sha256": "ce8c4ce3285ef37ba80fec8bc6c58652e13c9162c5f977b4a4ac926b831047f7",
     "background_source": "https://commons.wikimedia.org/wiki/File:Abraham_Pether_(1756-1812)_(style_of)_-_Moonlit_Landscape_with_Lake_and_Ruined_Abbey_-_YORAG_,_599_-_York_Art_Gallery.jpg"
+  },
+  {
+    "hash": "1c5e6abba65ba3a7dc120e1eff395bf93456c665a07bc605e33c1871f2088226",
+    "slot": "2026-12-17:v2:10",
+    "id": "122117182113557074",
+    "type": "photo",
+    "background_id": "commons:84497267",
+    "background_sha256": "11f4a85f943ec3c9c52388736caed0477abd109df4b429528fc632284a74a3a4",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Fort_Galle_op_Ceylon,_van_de_landzijde_gezien_Piento_Gale_van_de_Landweg_(titel_op_object),_RP-T-1902-A-4669.jpg"
   }
 ]
