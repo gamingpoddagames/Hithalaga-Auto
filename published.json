@@ -1762,5 +1762,15 @@
     "background_id": "commons:49028624",
     "background_sha256": "4abf1e1766e3f0f641abddc4bef386aee1c10110a632db37b3c633cadd15cd7b",
     "background_source": "https://commons.wikimedia.org/wiki/File:Rose_leaf_with_dew_in_early_morning.jpg"
+  },
+  {
+    "hash": "57508f048446cbf8083e089d7fbebd0994ef001e7dc273aa77e3785ee2c2bc16",
+    "slot": "2026-12-16:v2:7",
+    "id": "1439667281291759",
+    "type": "reel",
+    "music_id": "commons:97381345",
+    "background_id": "commons:83665255",
+    "background_sha256": "edab481561b3ceb072023f4ee0634e82e8d308551286ce831976bde0f10b6bf5",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Sri_Lanka,_Tropical_rainforest_on_the_slopes_of_misty_Sri_Pada_mountain.jpg"
   }
 ]
