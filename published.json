@@ -1839,5 +1839,14 @@
     "background_id": "commons:59236905",
     "background_sha256": "0f156c5de1cbfa00989c049a94c7b20dedf3869e68dd5ef8791298ec21953aa2",
     "background_source": "https://commons.wikimedia.org/wiki/File:Sri_Lanka,_Pituwala,_Sunrise_Restaurant_Kad%C3%A9_-_panoramio.jpg"
+  },
+  {
+    "hash": "58a599911da26d5d2e250e6e3ee2e9055b8dd97c79150605b7527c7c7c37dcaa",
+    "slot": "2026-12-17:story:9",
+    "id": "1689765705881801",
+    "type": "story",
+    "background_id": "commons:114321613",
+    "background_sha256": "61860d7aa802f55b7a9b3b5606ac1182ea9da05f5437e9d26c8d8c4a798eca54",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Historic_Grounds_Reports_(5)_(8ee63f56-8b08-49f4-b2c3-0f602e045901).png"
   }
 ]
