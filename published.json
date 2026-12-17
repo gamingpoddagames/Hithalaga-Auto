@@ -1903,5 +1903,14 @@
     "background_id": "commons:167265532",
     "background_sha256": "d9d74920853c85d822ea83c0d788ab4094bf49b1d722c13208a73cd33cf776db",
     "background_source": "https://commons.wikimedia.org/wiki/File:Sebastian_Pether_(1790-1844)_(circle_of)_-_Moonlit_Landscape_-_FA.3015_-_Victoria_Gallery_%5E_Museum.jpg"
+  },
+  {
+    "hash": "8bc50838a8e11792ec0742e9613e2a6cc80fde544332830ebaf87da6e03c5b4c",
+    "slot": "2026-12-17:story:4",
+    "id": "1019423827415074",
+    "type": "story",
+    "background_id": "commons:164932387",
+    "background_sha256": "fdad9a8bf50de65b6ee6241e1d896bf94d83b661f311edbe1d0672030f03183f",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Abraham_Pether_(1756-1812)_-_Moonlit_Landscape_with_River_-_FAH1957.42_-_Brighton_Museum_%5E_Art_Gallery.jpg"
   }
 ]
