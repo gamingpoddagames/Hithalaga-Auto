@@ -1885,5 +1885,14 @@
     "background_id": "commons:84457017",
     "background_sha256": "a98260f5e04ae7a5a6e6f5a2ec01629b2869811fc6fc6f3e53e0c1cb27ee2cbe",
     "background_source": "https://commons.wikimedia.org/wiki/File:Gezicht_op_Colombo,_Ceylon,_RP-T-00-830.jpg"
+  },
+  {
+    "hash": "0626955c5e473e660bcd0f9ac612e93a58f88d1f1cbe0fa75a1223dea0603d00",
+    "slot": "2026-12-17:v2:0",
+    "id": "122117297097557074",
+    "type": "photo",
+    "background_id": "commons:10514586",
+    "background_sha256": "868144397ee65516da94bb69a03104bc377749dc63468627ce5c2cda41294bbb",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Misty_morning_by_Bohinj_lake.jpg"
   }
 ]
