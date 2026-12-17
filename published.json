@@ -1894,5 +1894,14 @@
     "background_id": "commons:10514586",
     "background_sha256": "868144397ee65516da94bb69a03104bc377749dc63468627ce5c2cda41294bbb",
     "background_source": "https://commons.wikimedia.org/wiki/File:Misty_morning_by_Bohinj_lake.jpg"
+  },
+  {
+    "hash": "3761b85040d941c3751de4df4703d03f7f21a0fd079f10d8c0f59380b63ae177",
+    "slot": "2026-12-17:v2:2",
+    "id": "122117357817557074",
+    "type": "photo",
+    "background_id": "commons:167265532",
+    "background_sha256": "d9d74920853c85d822ea83c0d788ab4094bf49b1d722c13208a73cd33cf776db",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Sebastian_Pether_(1790-1844)_(circle_of)_-_Moonlit_Landscape_-_FA.3015_-_Victoria_Gallery_%5E_Museum.jpg"
   }
 ]
