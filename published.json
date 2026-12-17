@@ -1931,5 +1931,14 @@
     "background_id": "commons:41387854",
     "background_sha256": "30986712baf83acfa1caaf4d616eb56d27c3371901e0a3c1728a3940881e3525",
     "background_source": "https://commons.wikimedia.org/wiki/File:Moonlit_River_Landscape_with_Two_Men_Resting_on_the_Bankby_Aert_van_der_Neer.jpg"
+  },
+  {
+    "hash": "43dd09aadaeafd44522d19f3cdb127e4035a8b9408afa1886eea662c44301ee9",
+    "slot": "2026-12-18:story:15",
+    "id": "1000961619402905",
+    "type": "story",
+    "background_id": "commons:186926854",
+    "background_sha256": "95f5d79e0000e10300ee218ea633b517882b717431ea9cc7a5c22b3336cce600",
+    "background_source": "https://commons.wikimedia.org/wiki/File:A_quiet_path_through_winter_forest_in_Czechia_(55149344034).jpg"
   }
 ]
