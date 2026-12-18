@@ -2033,5 +2033,15 @@
     "background_id": "commons:164461798",
     "background_sha256": "41750bacb40c7dfcd0dd77920e079b4639444c0e03067f32bf71f75f75f17ef4",
     "background_source": "https://commons.wikimedia.org/wiki/File:Aert_van_der_Neer_(1603-1677)_-_Moonlit_Landscape_with_a_River_-_NWHCM_,_1967.23_,_F_-_Norfolk_Museums_Collections.jpg"
+  },
+  {
+    "hash": "be578399300704df93dbfece6c7e3795b3feb746df8cf5860e674d8ef719995d",
+    "slot": "2026-12-18:v2:9",
+    "id": "1630795851694814",
+    "type": "reel",
+    "music_id": "commons:202822314",
+    "background_id": "commons:201156688",
+    "background_sha256": "fd13c74949c9f77449ffb7b7e94ff4dc5b67301d720e9094d8c5306a26a1474e",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Path_to_the_Waterfall.jpg"
   }
 ]
