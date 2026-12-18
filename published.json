@@ -2024,5 +2024,14 @@
     "background_id": "commons:162809020",
     "background_sha256": "3b0e437bb8e9f40abd5cbff64cf4471a357639262dab1a8e8e9cef2c04b444a8",
     "background_source": "https://commons.wikimedia.org/wiki/File:Santa_Cruz_Island_at_sunset_-_California_-_2025.jpg"
+  },
+  {
+    "hash": "321996579a070daf9bb322b23881b05b73e670d7138d334b27bb5493d1c73c62",
+    "slot": "2026-12-18:v2:8",
+    "id": "122117892501557074",
+    "type": "photo",
+    "background_id": "commons:164461798",
+    "background_sha256": "41750bacb40c7dfcd0dd77920e079b4639444c0e03067f32bf71f75f75f17ef4",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Aert_van_der_Neer_(1603-1677)_-_Moonlit_Landscape_with_a_River_-_NWHCM_,_1967.23_,_F_-_Norfolk_Museums_Collections.jpg"
   }
 ]
