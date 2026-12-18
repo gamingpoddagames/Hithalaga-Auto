@@ -1968,5 +1968,14 @@
     "background_id": "commons:121432345",
     "background_sha256": "55e4f5583af1dd735249f3588a65fe7e8c4305fdf336540a832b365d1e1e74ca",
     "background_source": "https://commons.wikimedia.org/wiki/File:Sunset_(49697420461).jpg"
+  },
+  {
+    "hash": "271fe7401953f52dd85d9ae758ee539741877d7db93ab909c52010003b31e13a",
+    "slot": "2026-12-18:story:4",
+    "id": "1149883701370460",
+    "type": "story",
+    "background_id": "commons:84497387",
+    "background_sha256": "32cf3095cd9de911f7ef20d19c720d37c4375c1e784161d70ac8bff5004eca44",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Fort_Colombo_te_Ceylon,_gezien_vanaf_bolwerk_De_Beer_(..)_Casteel_Colombo_van_de_Beer_(titel_op_object),_RP-T-1902-A-4662.jpg"
   }
 ]
