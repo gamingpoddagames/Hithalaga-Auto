@@ -2014,5 +2014,15 @@
     "background_id": "commons:42629364",
     "background_sha256": "d7662bc7979dc8501e11fc321940e921df80e132f8cb195cd1a0433dc16ab196",
     "background_source": "https://commons.wikimedia.org/wiki/File:Lippincott_seeds_(16187567207).jpg"
+  },
+  {
+    "hash": "ef5e11725357e68fbb2de551560b4b1bdfecdde7159d8ad249d2097669bae500",
+    "slot": "2026-12-18:v2:7",
+    "id": "4575711492684659",
+    "type": "reel",
+    "music_id": "commons:202822315",
+    "background_id": "commons:162809020",
+    "background_sha256": "3b0e437bb8e9f40abd5cbff64cf4471a357639262dab1a8e8e9cef2c04b444a8",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Santa_Cruz_Island_at_sunset_-_California_-_2025.jpg"
   }
 ]
