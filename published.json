@@ -2043,5 +2043,16 @@
     "background_id": "commons:201156688",
     "background_sha256": "fd13c74949c9f77449ffb7b7e94ff4dc5b67301d720e9094d8c5306a26a1474e",
     "background_source": "https://commons.wikimedia.org/wiki/File:Path_to_the_Waterfall.jpg"
+  },
+  {
+    "hash": "dbf28750e743ddf1dbef06a78d7d76bbd6278b476d472b429494282dd0f049f2",
+    "slot": "2026-12-19:v2:11",
+    "id": "1477842717745343",
+    "type": "reel",
+    "music_id": "commons:202399004",
+    "highlight_day": "2026-12-19",
+    "background_id": "commons:69474024",
+    "background_sha256": "62ba9a5de65730709df6f95d5c586427b03bb134c66a8157c953698fb3944410",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Sunrise_(1227869445).jpg"
   }
 ]
