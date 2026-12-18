@@ -1959,5 +1959,14 @@
     "background_id": "commons:51440176",
     "background_sha256": "6e5ec0ccc0a216f4086409928dcc46845046cd2285cd8d2d9d8efea42eabaec9",
     "background_source": "https://commons.wikimedia.org/wiki/File:Couple-love-romantic-silhouette_(24243648131).jpg"
+  },
+  {
+    "hash": "4cea0d9b4b62051331ddfb22b5bce21a97cef5ee7b06accecc304e909ab61666",
+    "slot": "2026-12-18:v2:2",
+    "id": "122117765745557074",
+    "type": "photo",
+    "background_id": "commons:121432345",
+    "background_sha256": "55e4f5583af1dd735249f3588a65fe7e8c4305fdf336540a832b365d1e1e74ca",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Sunset_(49697420461).jpg"
   }
 ]
