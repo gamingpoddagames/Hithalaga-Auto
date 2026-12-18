@@ -1987,5 +1987,14 @@
     "background_id": "commons:121432332",
     "background_sha256": "4a93db4d718b5c40ed197c903eb8caf0abaaf54c4326378ded5045dd76289083",
     "background_source": "https://commons.wikimedia.org/wiki/File:The_Sunset_Bird_(49744783888).jpg"
+  },
+  {
+    "hash": "09d56a0ea5867ce09387ec42f7882207da8f09098bd7f317be82589bd4c24e23",
+    "slot": "2026-12-18:v2:4",
+    "id": "122117791149557074",
+    "type": "photo",
+    "background_id": "commons:73438220",
+    "background_sha256": "1b6eee23907d4cdc79497e21002352cbdb79e0e002f5031a149c0501e0eda320",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Misty_Lake_(127466873).jpeg"
   }
 ]
