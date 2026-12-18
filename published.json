@@ -1940,5 +1940,14 @@
     "background_id": "commons:186926854",
     "background_sha256": "95f5d79e0000e10300ee218ea633b517882b717431ea9cc7a5c22b3336cce600",
     "background_source": "https://commons.wikimedia.org/wiki/File:A_quiet_path_through_winter_forest_in_Czechia_(55149344034).jpg"
+  },
+  {
+    "hash": "27702effc59c3529d3be480f291b718aa30787b0eae2097c5276c6ab7cb8bc6b",
+    "slot": "2026-12-18:v2:0",
+    "id": "122117721129557074",
+    "type": "photo",
+    "background_id": "commons:6914250",
+    "background_sha256": "349ba4694aa7d4cd1c014a7aec5e737e1fc7d03bbd52bae716652773f01dfe70",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Kandy_Botanical_Garden,_Sri_Lanka.jpg"
   }
 ]
