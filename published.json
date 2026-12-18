@@ -1977,5 +1977,15 @@
     "background_id": "commons:84497387",
     "background_sha256": "32cf3095cd9de911f7ef20d19c720d37c4375c1e784161d70ac8bff5004eca44",
     "background_source": "https://commons.wikimedia.org/wiki/File:Fort_Colombo_te_Ceylon,_gezien_vanaf_bolwerk_De_Beer_(..)_Casteel_Colombo_van_de_Beer_(titel_op_object),_RP-T-1902-A-4662.jpg"
+  },
+  {
+    "hash": "cab8bd9a3ce7d1b2153bca749a4b3a2a309d708da9e424cf032250ca9e251079",
+    "slot": "2026-12-18:v2:3",
+    "id": "2338674873372489",
+    "type": "reel",
+    "music_id": "commons:202399010",
+    "background_id": "commons:121432332",
+    "background_sha256": "4a93db4d718b5c40ed197c903eb8caf0abaaf54c4326378ded5045dd76289083",
+    "background_source": "https://commons.wikimedia.org/wiki/File:The_Sunset_Bird_(49744783888).jpg"
   }
 ]
