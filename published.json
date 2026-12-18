@@ -1949,5 +1949,15 @@
     "background_id": "commons:6914250",
     "background_sha256": "349ba4694aa7d4cd1c014a7aec5e737e1fc7d03bbd52bae716652773f01dfe70",
     "background_source": "https://commons.wikimedia.org/wiki/File:Kandy_Botanical_Garden,_Sri_Lanka.jpg"
+  },
+  {
+    "hash": "018166e7655b40663723b3f03bea0ebf16327892c1481a5ee26002807bbee5e1",
+    "slot": "2026-12-18:v2:1",
+    "id": "42105591682373523",
+    "type": "reel",
+    "music_id": "commons:202399011",
+    "background_id": "commons:51440176",
+    "background_sha256": "6e5ec0ccc0a216f4086409928dcc46845046cd2285cd8d2d9d8efea42eabaec9",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Couple-love-romantic-silhouette_(24243648131).jpg"
   }
 ]
