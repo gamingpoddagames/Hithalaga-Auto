@@ -2005,5 +2005,14 @@
     "background_id": "commons:97909546",
     "background_sha256": "5667424a553dc6157771f9f2f2465b7d5df2cf3f18e0b06511136e1b045c0485",
     "background_source": "https://commons.wikimedia.org/wiki/File:Hello_the_world_(520004945).jpg"
+  },
+  {
+    "hash": "e71a55c35de66478ae3bb8833e5595d1034e169560abb026729bd21608c11d63",
+    "slot": "2026-12-18:story:9",
+    "id": "2281973382367276",
+    "type": "story",
+    "background_id": "commons:42629364",
+    "background_sha256": "d7662bc7979dc8501e11fc321940e921df80e132f8cb195cd1a0433dc16ab196",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Lippincott_seeds_(16187567207).jpg"
   }
 ]
