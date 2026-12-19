@@ -2100,5 +2100,14 @@
     "background_id": "commons:151229821",
     "background_sha256": "a5ff01f513b81c249be7070f0eca64d020fb300fbf0af270dfd69c34fa5a2874",
     "background_source": "https://commons.wikimedia.org/wiki/File:Allium_%27Purple_Rain%27_-_Chelsea_Flower_Show_2024_-_DSC02610.jpg"
+  },
+  {
+    "hash": "96dccc89d5aae97156cac9cca96788c2ffe0def88d149d3a594282de5f697341",
+    "slot": "2026-12-19:v2:4",
+    "id": "122118128079557074",
+    "type": "photo",
+    "background_id": "commons:71347272",
+    "background_sha256": "de3cd6c1f45d5c9b34911d59f8270ab69d8a9dfb0416a36f06ca8529bb70477d",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Rain_On_A_Flower_(234425057).jpeg"
   }
 ]
