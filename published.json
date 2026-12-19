@@ -2118,5 +2118,14 @@
     "background_id": "commons:150248",
     "background_sha256": "603deed975a28f80be140b8822f7a4f353861421a2986a15262d57d24c2a3c55",
     "background_source": "https://commons.wikimedia.org/wiki/File:Arthur_Devis_001.jpg"
+  },
+  {
+    "hash": "bb465482ba3a4748785fe0605649f7e290c42123a904d524a26ba6e3a8f5b06f",
+    "slot": "2026-12-19:story:9",
+    "id": "1175554898775211",
+    "type": "story",
+    "background_id": "commons:204490676",
+    "background_sha256": "b9c41cdc59636e3f79b0fc69055ee1d6580876714a9d57c11ebbf64a416e19af",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Kelaniya_Raja_Maha_Vihara%27_temple,_offerings_Sacred_Lotus_flowers.jpg"
   }
 ]
