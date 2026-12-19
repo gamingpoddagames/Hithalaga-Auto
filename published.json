@@ -2109,5 +2109,14 @@
     "background_id": "commons:71347272",
     "background_sha256": "de3cd6c1f45d5c9b34911d59f8270ab69d8a9dfb0416a36f06ca8529bb70477d",
     "background_source": "https://commons.wikimedia.org/wiki/File:Rain_On_A_Flower_(234425057).jpeg"
+  },
+  {
+    "hash": "08fe8db12191dd92658987d4b43ca143b39dd2a9e3756507589f2810d0f2c031",
+    "slot": "2026-12-19:v2:6",
+    "id": "122118187893557074",
+    "type": "photo",
+    "background_id": "commons:150248",
+    "background_sha256": "603deed975a28f80be140b8822f7a4f353861421a2986a15262d57d24c2a3c55",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Arthur_Devis_001.jpg"
   }
 ]
