@@ -2145,5 +2145,14 @@
     "background_id": "commons:23468283",
     "background_sha256": "44bd94b5a83eb8843e9c84f32eb3afb921b7faf24568ecb65c38bf8a6ad6598e",
     "background_source": "https://commons.wikimedia.org/wiki/File:Sri_Lanka_-_061_-_lotus_and_lily_pads_in_the_rain_(1756449787).jpg"
+  },
+  {
+    "hash": "57d6a2efc4be2691ba8d0a17aa1cc483185687d68e95da5ebe94e6ddf86e2064",
+    "slot": "2026-12-20:story:15",
+    "id": "1182243464261738",
+    "type": "story",
+    "background_id": "commons:159490028",
+    "background_sha256": "2b78cd9ae27d959489c8f2f5e956c6a3caf529cea7b885961ee364fa9df05c9b",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Nooya_Lake_im_Ketchikan_Misty_Fjords_Ranger_District.jpg"
   }
 ]
