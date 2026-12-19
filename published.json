@@ -2091,5 +2091,14 @@
     "background_id": "commons:83684794",
     "background_sha256": "f0fb0af9785b52e2131af98a38b9e9a55f5be1370685db6c6a39253d32f7203c",
     "background_source": "https://commons.wikimedia.org/wiki/File:Sri_Lanka_cloud_forest.jpg"
+  },
+  {
+    "hash": "4af3251a34e140318e440a973f41cc12a3cd943bbf361288906d7b124ed8e60f",
+    "slot": "2026-12-19:story:4",
+    "id": "1513239520920024",
+    "type": "story",
+    "background_id": "commons:151229821",
+    "background_sha256": "a5ff01f513b81c249be7070f0eca64d020fb300fbf0af270dfd69c34fa5a2874",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Allium_%27Purple_Rain%27_-_Chelsea_Flower_Show_2024_-_DSC02610.jpg"
   }
 ]
