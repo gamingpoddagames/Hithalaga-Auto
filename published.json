@@ -2063,5 +2063,14 @@
     "background_id": "commons:84456991",
     "background_sha256": "fa0fccab1fd20df53e02e6b1b8b1956b5835e85ea9fce1ab562fb20cb1dece97",
     "background_source": "https://commons.wikimedia.org/wiki/File:Gezicht_op_het_fort_te_Galle_op_Ceylon,_RP-T-00-829.jpg"
+  },
+  {
+    "hash": "d14b6278758cf0a17fa5ffd5718a9d7f28a5d920abbdc40aedd7ef42a96d1eba",
+    "slot": "2026-12-19:v2:0",
+    "id": "122118070239557074",
+    "type": "photo",
+    "background_id": "commons:155000158",
+    "background_sha256": "ccc5048ec0ef2338aa0481ecadb5920ca85e7dd61b8d7ed947e26905ca9a92e6",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Helen_%22Nellie%22_McCluer_letter,_Stillwater,_Minnesota_-_DPLA_-_8e162350adad277998cc77e47a7cea15_(page_4).jpg"
   }
 ]
