@@ -2136,5 +2136,14 @@
     "background_id": "commons:32660074",
     "background_sha256": "4e4f783ed7df7abbc4b6d6c481bf002e3b3a79419adfc196fb2877c50166ef5c",
     "background_source": "https://commons.wikimedia.org/wiki/File:Misty_morning_by_Bohinj_lake_(3849327601).jpg"
+  },
+  {
+    "hash": "7a4cc30aec5c7e450fc2bd2c745340b921f2be10c45e613ca174786e1297a610",
+    "slot": "2026-12-19:v2:10",
+    "id": "122118249963557074",
+    "type": "photo",
+    "background_id": "commons:23468283",
+    "background_sha256": "44bd94b5a83eb8843e9c84f32eb3afb921b7faf24568ecb65c38bf8a6ad6598e",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Sri_Lanka_-_061_-_lotus_and_lily_pads_in_the_rain_(1756449787).jpg"
   }
 ]
