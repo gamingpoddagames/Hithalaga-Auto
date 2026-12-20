@@ -2219,5 +2219,15 @@
     "background_id": "commons:62047649",
     "background_sha256": "7fe408c424b5eae2f99c25fa710b0913ce592b9f41bfa498d11448c27f37b328",
     "background_source": "https://commons.wikimedia.org/wiki/File:Gunnamatta_Sunset_(Unsplash).jpg"
+  },
+  {
+    "hash": "34037bc44a48ada55da197f36f91c3578b0ec2aaf6442e19b92147ebbc2b45d2",
+    "slot": "2026-12-20:v2:7",
+    "id": "2269307727342795",
+    "type": "reel",
+    "music_id": "commons:202822312",
+    "background_id": "commons:146235786",
+    "background_sha256": "91f08a8f15f1886ef53a0a4911f6b0634c819f708fb687c92be06960cd331780",
+    "background_source": "https://commons.wikimedia.org/wiki/File:West_Lake_Misty_Rain_(44373050584).jpg"
   }
 ]
