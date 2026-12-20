@@ -2201,5 +2201,14 @@
     "background_id": "commons:71411675",
     "background_sha256": "649a06115164154d3888063bea1de83e1b7e78c1e2ae9cb0b69409fc39e0c2f8",
     "background_source": "https://commons.wikimedia.org/wiki/File:The_Orchid_(217014841).jpeg"
+  },
+  {
+    "hash": "33ca4a2619e572225d4c220fc5ff441da51eee9f3629f8a38f2b3e022a1fdd11",
+    "slot": "2026-12-20:v2:6",
+    "id": "122118572823557074",
+    "type": "photo",
+    "background_id": "commons:91654909",
+    "background_sha256": "91e93940a36d0b633c1370850a19ad08e88aa8785992f1d5442eb44ea0511233",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Romantic_Forest_-_Flickr_-_Adam_Arthur.jpg"
   }
 ]
