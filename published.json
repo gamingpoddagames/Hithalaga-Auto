@@ -2183,5 +2183,14 @@
     "background_id": "commons:71407121",
     "background_sha256": "3019a111b0f60ed45044a5134cb0d0e203397210c248f0fa9ee0a3496286b53f",
     "background_source": "https://commons.wikimedia.org/wiki/File:Colors_Of_A_Flower_(221479971).jpeg"
+  },
+  {
+    "hash": "fe2bef744af062558639679ff067ad69f1fcfac1d863d7d6ce46ab12b7b86b6a",
+    "slot": "2026-12-20:story:4",
+    "id": "2704836483593664",
+    "type": "story",
+    "background_id": "commons:63836411",
+    "background_sha256": "63bf3a80529ec938473c3a34dcba7be43ab0f69245ee8b2754846e6c9264b278",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Flowers_bloom_in_one_of_Arlington_National_Cemetery%E2%80%99s_rain_gardens_(28456404852).jpg"
   }
 ]
