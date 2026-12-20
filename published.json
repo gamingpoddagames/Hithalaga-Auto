@@ -2258,5 +2258,14 @@
     "background_id": "commons:176477647",
     "background_sha256": "6b73dbe413cab50237c550a1fff3135d7eaf4234fe6ac80c15b6eb6663a24b49",
     "background_source": "https://commons.wikimedia.org/wiki/File:Bandon_Beach_Sunset_-_54666124334.jpg"
+  },
+  {
+    "hash": "dcb38008a88d436ebba86e64768db96c2d0005e087a046b7c12fcd8254de0fd6",
+    "slot": "2026-12-21:story:15",
+    "id": "1855421049242999",
+    "type": "story",
+    "background_id": "commons:41115011",
+    "background_sha256": "8ec4e0077c916ed193e96158c668963951967be02da16fddc416513ec195056d",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Yosemite_(Forest_Fire_in_Moonlit_Landscape)_by_Jules_Tavernier.jpg"
   }
 ]
