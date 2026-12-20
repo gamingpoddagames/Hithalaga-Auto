@@ -2164,5 +2164,15 @@
     "background_id": "commons:196681054",
     "background_sha256": "06699f53fd2e06b29bf136dc362877f9fd5c6b80fa8247db5b59e6b2342a23f9",
     "background_source": "https://commons.wikimedia.org/wiki/File:Wanderer_in_the_grove_-_Halnaker_-_West_Sussex.jpg"
+  },
+  {
+    "hash": "c2a3c6fdf033efe323fb4c796ac8b6f298c3f29c372a201b9ebcc9c8aa728f41",
+    "slot": "2026-12-20:v2:1",
+    "id": "1712246203769646",
+    "type": "reel",
+    "music_id": "commons:202237578",
+    "background_id": "commons:74564650",
+    "background_sha256": "4c855bd374fc3e5012c0d431c6f7431e427fd9d2ce9ccfde1366c46652acf3a0",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Dew_of_little_things_(21662202865).jpg"
   }
 ]
