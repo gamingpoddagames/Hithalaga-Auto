@@ -2238,5 +2238,14 @@
     "background_id": "commons:113450763",
     "background_sha256": "0e9ecf322130eb655a98115a41f8e5dcccab84bd8249d31ac7f3c933571dc2cb",
     "background_source": "https://commons.wikimedia.org/wiki/File:A_beautiful_colorful_rose_(15283956947).jpg"
+  },
+  {
+    "hash": "e7a8ee20b2b8dbe1c83ff6bf4ada75ecd001c0e65e6363ce5269965ef7263c74",
+    "slot": "2026-12-20:v2:10",
+    "id": "122118625209557074",
+    "type": "photo",
+    "background_id": "commons:69474032",
+    "background_sha256": "3a97d847f4813f5cc940ce4bd5f55848ec649434df59c685f946214bb188574c",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Sunrise_(1227786933).jpg"
   }
 ]
