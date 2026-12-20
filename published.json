@@ -2210,5 +2210,14 @@
     "background_id": "commons:91654909",
     "background_sha256": "91e93940a36d0b633c1370850a19ad08e88aa8785992f1d5442eb44ea0511233",
     "background_source": "https://commons.wikimedia.org/wiki/File:Romantic_Forest_-_Flickr_-_Adam_Arthur.jpg"
+  },
+  {
+    "hash": "2774d1149251826e4035ae2e89f0d681c7f28c2d257408e048f5660fe79350a7",
+    "slot": "2026-12-20:story:9",
+    "id": "1749510113465311",
+    "type": "story",
+    "background_id": "commons:62047649",
+    "background_sha256": "7fe408c424b5eae2f99c25fa710b0913ce592b9f41bfa498d11448c27f37b328",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Gunnamatta_Sunset_(Unsplash).jpg"
   }
 ]
