@@ -2154,5 +2154,15 @@
     "background_id": "commons:159490028",
     "background_sha256": "2b78cd9ae27d959489c8f2f5e956c6a3caf529cea7b885961ee364fa9df05c9b",
     "background_source": "https://commons.wikimedia.org/wiki/File:Nooya_Lake_im_Ketchikan_Misty_Fjords_Ranger_District.jpg"
+  },
+  {
+    "hash": "cfb6736b7d4809b7fe40ebf1b8a2c71d11fd0fa1ffd33ae8ff4681a6b520fe0e",
+    "slot": "2026-12-20:v2:0",
+    "id": "122118423771557074",
+    "type": "photo",
+    "highlight_day": "2026-12-20",
+    "background_id": "commons:196681054",
+    "background_sha256": "06699f53fd2e06b29bf136dc362877f9fd5c6b80fa8247db5b59e6b2342a23f9",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Wanderer_in_the_grove_-_Halnaker_-_West_Sussex.jpg"
   }
 ]
