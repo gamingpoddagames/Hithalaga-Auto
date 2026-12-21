@@ -2267,5 +2267,14 @@
     "background_id": "commons:41115011",
     "background_sha256": "8ec4e0077c916ed193e96158c668963951967be02da16fddc416513ec195056d",
     "background_source": "https://commons.wikimedia.org/wiki/File:Yosemite_(Forest_Fire_in_Moonlit_Landscape)_by_Jules_Tavernier.jpg"
+  },
+  {
+    "hash": "7388e4f343242c99177a0c4aef3a4400a74eb67894767b72c94a6240f295dc7b",
+    "slot": "2026-12-21:v2:0",
+    "id": "122118815925557074",
+    "type": "photo",
+    "background_id": "commons:33543559",
+    "background_sha256": "89972a5dc7551387ea538b59bc8d6d1dbc618c2d59d0097ad6d9e7228c1c2663",
+    "background_source": "https://commons.wikimedia.org/wiki/File:A_Moonlit_Landscape.jpg"
   }
 ]
