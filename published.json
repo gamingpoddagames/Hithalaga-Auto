@@ -2294,5 +2294,14 @@
     "background_id": "commons:177409011",
     "background_sha256": "09a88f0af65c03e542afa8dfeca5042fa198ed9de05650cc46670b91dbadc7a0",
     "background_source": "https://commons.wikimedia.org/wiki/File:Rassa_village_walking_road_in_Muhu,_Estonia_2025-10-26.jpg"
+  },
+  {
+    "hash": "0edc8f0ce6651274150ef5287cdffd025fd45eac7df76c692d7f840fe0e945e0",
+    "slot": "2026-12-21:v2:4",
+    "id": "122118915495557074",
+    "type": "photo",
+    "background_id": "commons:9711293",
+    "background_sha256": "34c414c2b7fcc04ba0e5d23e7f06815581f33a1a362177f16b36d50512a9f865",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Kuta_couple.jpg"
   }
 ]
