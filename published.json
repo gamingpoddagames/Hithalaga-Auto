@@ -2350,5 +2350,14 @@
     "background_id": "commons:83123973",
     "background_sha256": "da93038f5e3c263f5e26204450251e6ffa3f0aef2d990741cae9c1dc7b584080",
     "background_source": "https://commons.wikimedia.org/wiki/File:Envelopes_(x11)_(AM_1968.62-4).jpg"
+  },
+  {
+    "hash": "e9b75c0cb5d917a86733cc9f512da78b17b084c00654fcc8bdf12e5cd33289e3",
+    "slot": "2026-12-22:story:15",
+    "id": "3195808717288473",
+    "type": "story",
+    "background_id": "commons:81847983",
+    "background_sha256": "381c27f799108511b41418949df8514e46dfdb51aa70b7d0eab7be85001e2b2c",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Charles-Fran%C3%A7ois_Daubigny,_Moonlit_Landscape,_1862,_NGA_110669.jpg"
   }
 ]
