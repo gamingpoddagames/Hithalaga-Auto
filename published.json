@@ -2276,5 +2276,14 @@
     "background_id": "commons:33543559",
     "background_sha256": "89972a5dc7551387ea538b59bc8d6d1dbc618c2d59d0097ad6d9e7228c1c2663",
     "background_source": "https://commons.wikimedia.org/wiki/File:A_Moonlit_Landscape.jpg"
+  },
+  {
+    "hash": "e810db000e8f5eeb4d15d02626cbc8b90173a917230083ad226d2f538d69295c",
+    "slot": "2026-12-21:v2:2",
+    "id": "122118870267557074",
+    "type": "photo",
+    "background_id": "commons:99883160",
+    "background_sha256": "d88dd4de4c91a64e5326ae65c6d05675c5be10651479e091f57bde45184e3c20",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Louis_Douzette_-_Moonlit_landscape_-_M.Ob.1269_MNW_-_National_Museum_in_Warsaw.jpg"
   }
 ]
