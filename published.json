@@ -2303,5 +2303,14 @@
     "background_id": "commons:9711293",
     "background_sha256": "34c414c2b7fcc04ba0e5d23e7f06815581f33a1a362177f16b36d50512a9f865",
     "background_source": "https://commons.wikimedia.org/wiki/File:Kuta_couple.jpg"
+  },
+  {
+    "hash": "7ca9e7ea3be553aef2067353958740bdfbfcdbd87258f36a553a11e30ed7d031",
+    "slot": "2026-12-21:v2:6",
+    "id": "122119019127557074",
+    "type": "photo",
+    "background_id": "commons:7399082",
+    "background_sha256": "5786f8ffdc6536edb73ed3dbbfb29a72e8d0ddeb0ad3fa15f3796805107ca891",
+    "background_source": "https://commons.wikimedia.org/wiki/File:New_River_Gorge_National_River.jpg"
   }
 ]
