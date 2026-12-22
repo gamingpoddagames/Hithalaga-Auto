@@ -2405,5 +2405,14 @@
     "background_id": "commons:176589847",
     "background_sha256": "f72c6847e851b03dd9dee91340fbfe7eec42b08ca9afc384bb75196eb939ab75",
     "background_source": "https://commons.wikimedia.org/wiki/File:Misty_morning_sunlight_shining_through_the_trees_in_the_forest_near_Viana_do_Castelo,_Portugal,_January_2024_(53524128465).jpg"
+  },
+  {
+    "hash": "b2aa2ce22690b3a0169b53565ccabac8379f648099c493e0e88fb9cf45662ec1",
+    "slot": "2026-12-22:v2:6",
+    "id": "122119348779557074",
+    "type": "photo",
+    "background_id": "commons:66164520",
+    "background_sha256": "d47dbaa73f57c5911fb328e804009cc22140c91088530e41b7c2f1929a68b7a3",
+    "background_source": "https://commons.wikimedia.org/wiki/File:John_Drew%27s_new_play,_Rosemary_LCCN2014636193.jpg"
   }
 ]
