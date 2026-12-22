@@ -2387,5 +2387,14 @@
     "background_id": "commons:43536315",
     "background_sha256": "ce617dc941623640ad3237e77b28793487a0b23ac8a2608d01f0d14ffa4d637b",
     "background_source": "https://commons.wikimedia.org/wiki/File:A_ritual,_Hindus_preparing_for_lotus_pooja.jpg"
+  },
+  {
+    "hash": "bee91bdfe91fd39d75823e765590f279ba9c8009de4eb1ce556c9e3a31770f8b",
+    "slot": "2026-12-22:story:4",
+    "id": "2275057119720534",
+    "type": "story",
+    "background_id": "commons:204293076",
+    "background_sha256": "6a0d9309b97a878d238ef1bcfbae91ba7e3912fb473357f65323c9d6652dbe17",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Ocean_waves_and_buoys_at_sunset,_Pattaya_Beach,_Thailand_(246).jpg"
   }
 ]
