@@ -2425,5 +2425,14 @@
     "background_id": "commons:6909449",
     "background_sha256": "3f0955d37ac71e980fe3bf9ba176c4a259c01af3dd2572309ff9c91b0b6ced4c",
     "background_source": "https://commons.wikimedia.org/wiki/File:A_landscape_in_Peradeniya,_Sri_Lanka.jpg"
+  },
+  {
+    "hash": "e79c97cf9b9190da25b12a411cbba1515f8e94c49180cc886412d080f3343d3f",
+    "slot": "2026-12-23:v2:10",
+    "id": "122119404705557074",
+    "type": "photo",
+    "background_id": "commons:100776340",
+    "background_sha256": "9389e3c902160dce73825ca899b08143a91758253988805ee1a3a77a885f0dc6",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Nikita,_Crimea,_Yellow_rose,_The_fall_of_romantic_simplicity.jpg"
   }
 ]
