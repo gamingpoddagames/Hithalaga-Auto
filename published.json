@@ -2452,5 +2452,15 @@
     "background_id": "commons:59236911",
     "background_sha256": "ac015c4b354e33c61557b31006b002d361932ebab3879b3e18e79a55109080ce",
     "background_source": "https://commons.wikimedia.org/wiki/File:Sri_Lanka,_Pituwala,_Sunrise_Restaurant_-_panoramio_(1).jpg"
+  },
+  {
+    "hash": "d3e63a72a5b60fd7bfcee13b02694ac8becebd2c6ea5c78788ee07608666be3e",
+    "slot": "2026-12-23:v2:1",
+    "id": "1211862321528116",
+    "type": "reel",
+    "music_id": "commons:202822308",
+    "background_id": "commons:42600393",
+    "background_sha256": "f412eb05bf4979063f3aa40f52132ef7d0db8e5fbdb02d2de28d5b4473ef03b9",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Henderson%27s_midsummer_catalogue_(16605764498).jpg"
   }
 ]
