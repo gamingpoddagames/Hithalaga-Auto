@@ -2471,5 +2471,14 @@
     "background_id": "commons:85928561",
     "background_sha256": "0568901dcd181892216cec6b8f7116c65a6b4152920b9a4fa75c0924735668e0",
     "background_source": "https://commons.wikimedia.org/wiki/File:Waves_at_La_Corniche.jpg"
+  },
+  {
+    "hash": "435f27cb6056a15691f2c25268017960143657c2229d9f46c5189675f96c5cd2",
+    "slot": "2026-12-23:story:4",
+    "id": "1917472132743569",
+    "type": "story",
+    "background_id": "commons:85771329",
+    "background_sha256": "f7a367373c91e5ff3ba05cb142292517e839d672655bd0776e8915b30c783178",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Best_of_mates.jpg"
   }
 ]
