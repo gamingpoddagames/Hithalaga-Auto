@@ -2526,5 +2526,15 @@
     "background_id": "commons:73438217",
     "background_sha256": "faf18d9a530748e482161d0bcefd648e47bd6efaeaa02d5128a3cddd62359ee7",
     "background_source": "https://commons.wikimedia.org/wiki/File:Misty_Lake_(127466595).jpeg"
+  },
+  {
+    "hash": "1248855330569e7e0d9d2d3078a5d4464600720b9fecce582df0212a84d8211a",
+    "slot": "2026-12-24:v2:10",
+    "id": "122119788669557074",
+    "type": "photo",
+    "highlight_day": "2026-12-24",
+    "background_id": "commons:69474028",
+    "background_sha256": "1ed3fd22cc3b7791af485f96a76742d944b6f10c9cf75a8a58e85cbc5cf9fa31",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Sunrise_(1228690384).jpg"
   }
 ]
