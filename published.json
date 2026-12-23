@@ -2499,5 +2499,14 @@
     "background_id": "commons:33327433",
     "background_sha256": "f36490b417bca2f8f60b5d918067924f98f84ea16d0394f7ac90a18b1ad9d03a",
     "background_source": "https://commons.wikimedia.org/wiki/File:AMH-6071-NA_Map_of_the_Mature_River.jpg"
+  },
+  {
+    "hash": "facbf5705090eed02807470d4678eef1b23098b7bbcfe1a415b5588cdfc2cc62",
+    "slot": "2026-12-23:v2:6",
+    "id": "122119727415557074",
+    "type": "photo",
+    "background_id": "commons:23468351",
+    "background_sha256": "ebd16dbb2ef45be8e418656a853a8e8a82e84d747388b857dead3d08c4ef541b",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Sri_Lanka_-_040_-_Tuk_tuk_ready_for_the_rain_(1631070417).jpg"
   }
 ]
