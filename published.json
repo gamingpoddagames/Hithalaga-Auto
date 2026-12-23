@@ -2536,5 +2536,14 @@
     "background_id": "commons:69474028",
     "background_sha256": "1ed3fd22cc3b7791af485f96a76742d944b6f10c9cf75a8a58e85cbc5cf9fa31",
     "background_source": "https://commons.wikimedia.org/wiki/File:Sunrise_(1228690384).jpg"
+  },
+  {
+    "hash": "ef57f14d768cdb08b7dbed6d2d0c1e899f10a6bac12e10495cad5656848e05ac",
+    "slot": "2026-12-24:story:15",
+    "id": "1869452747636399",
+    "type": "story",
+    "background_id": "commons:61649822",
+    "background_sha256": "0013480237042f7889098386a905b1d84f36210bd76c2bc03f325beef3a28ab9",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Trees_in_front_of_a_misty_lake_(Unsplash).jpg"
   }
 ]
