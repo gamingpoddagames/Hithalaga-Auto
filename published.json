@@ -2517,5 +2517,14 @@
     "background_id": "commons:65803632",
     "background_sha256": "708a2b998a311c3f46815b014d4d45e3d1406ca1d09dbfd13544aea1863ff358",
     "background_source": "https://commons.wikimedia.org/wiki/File:Misty_Lake_Pukaki_and_Mt_Cook._(17717782294).jpg"
+  },
+  {
+    "hash": "55cf9ff5846e7b395b673ebea5f1ab7c822120da12094a0574c67a68f3113480",
+    "slot": "2026-12-23:v2:8",
+    "id": "122119752045557074",
+    "type": "photo",
+    "background_id": "commons:73438217",
+    "background_sha256": "faf18d9a530748e482161d0bcefd648e47bd6efaeaa02d5128a3cddd62359ee7",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Misty_Lake_(127466595).jpeg"
   }
 ]
