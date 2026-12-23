@@ -2462,5 +2462,14 @@
     "background_id": "commons:42600393",
     "background_sha256": "f412eb05bf4979063f3aa40f52132ef7d0db8e5fbdb02d2de28d5b4473ef03b9",
     "background_source": "https://commons.wikimedia.org/wiki/File:Henderson%27s_midsummer_catalogue_(16605764498).jpg"
+  },
+  {
+    "hash": "6aacb8b5f141251956f1cdc1f6255443e96f4c161de89688e157a3a49ff72878",
+    "slot": "2026-12-23:v2:2",
+    "id": "122119613091557074",
+    "type": "photo",
+    "background_id": "commons:85928561",
+    "background_sha256": "0568901dcd181892216cec6b8f7116c65a6b4152920b9a4fa75c0924735668e0",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Waves_at_La_Corniche.jpg"
   }
 ]
