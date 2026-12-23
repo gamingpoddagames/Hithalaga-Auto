@@ -2480,5 +2480,15 @@
     "background_id": "commons:85771329",
     "background_sha256": "f7a367373c91e5ff3ba05cb142292517e839d672655bd0776e8915b30c783178",
     "background_source": "https://commons.wikimedia.org/wiki/File:Best_of_mates.jpg"
+  },
+  {
+    "hash": "ca4f5dec05b8c5608adaae08c1e6e3935bd8a99d960144c50b5de09a6b7aeb99",
+    "slot": "2026-12-23:v2:3",
+    "id": "1543534134497144",
+    "type": "reel",
+    "music_id": "commons:202237577",
+    "background_id": "commons:168864166",
+    "background_sha256": "e70cccc1ba9bc99b310cf92d1d282527f2422740af988199b9ec6022ce036296",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Trail_through_the_forest_north_of_Martha_Lake_Airport_Park.jpg"
   }
 ]
