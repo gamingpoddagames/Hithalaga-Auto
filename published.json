@@ -2610,5 +2610,14 @@
     "background_id": "commons:60883726",
     "background_sha256": "4edda6437905757866cb6166fab7a37d0b56d4cbe2af434307b800d63e2465b2",
     "background_source": "https://commons.wikimedia.org/wiki/File:Rugged_Moonlit_Landscape_with_a_Woman_Seated_by_Gnarled_Tree_Roots,_and_an_Owl_MET_DP819685.jpg"
+  },
+  {
+    "hash": "5b47d33de25a2689682b4ba0a4b5f43ad871107d32a4c0e039ccb382bbf6a2d6",
+    "slot": "2026-12-24:story:9",
+    "id": "1981810596126270",
+    "type": "story",
+    "background_id": "commons:63097365",
+    "background_sha256": "a8a35eb2a06be1db2d40005697cb12035c8be5283cac6f65803d102dc6de020a",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Ocean_waves_rippling_(Unsplash).jpg"
   }
 ]
