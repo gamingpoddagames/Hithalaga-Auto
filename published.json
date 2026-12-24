@@ -2619,5 +2619,14 @@
     "background_id": "commons:63097365",
     "background_sha256": "a8a35eb2a06be1db2d40005697cb12035c8be5283cac6f65803d102dc6de020a",
     "background_source": "https://commons.wikimedia.org/wiki/File:Ocean_waves_rippling_(Unsplash).jpg"
+  },
+  {
+    "hash": "f245075d442332eed0a3234fd8ad2dcd8e6ff550e93518157c08061541c85bbc",
+    "slot": "2026-12-24:v2:8",
+    "id": "122120116503557074",
+    "type": "photo",
+    "background_id": "commons:190549482",
+    "background_sha256": "7c2b541d776feb9b30fd0c04a4ce61a2e25ce9c42f3ae875581faf85f86ced89",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Pacific_Ocean_sunset_by_the_Peter_Iredale_shipwreck.jpg"
   }
 ]
