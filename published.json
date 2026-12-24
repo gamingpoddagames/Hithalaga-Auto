@@ -2582,5 +2582,14 @@
     "background_id": "commons:138926759",
     "background_sha256": "3299cc50a9f5aec8ebd9d0aa8bdaa4374498d29b8f1205d38052486facc06027",
     "background_source": "https://commons.wikimedia.org/wiki/File:Unawatuna,_Sri_Lanka.jpg"
+  },
+  {
+    "hash": "8e9f1a39558c6cf062f63d2a1a736f189ad2f6a66ac7ee578e7784d742774261",
+    "slot": "2026-12-24:v2:4",
+    "id": "122120009595557074",
+    "type": "photo",
+    "background_id": "commons:188266086",
+    "background_sha256": "f8cfc400a7990e5ee20da66f67a81e663ab545614534ee2ea3dfa4f0c0e56260",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Waves_from_the_Pacific_Ocean_at_red_sunset.jpg"
   }
 ]
