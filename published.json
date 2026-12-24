@@ -2554,5 +2554,15 @@
     "background_id": "commons:69474036",
     "background_sha256": "64e9569bbc6f9a1133d908b17b39da5e23aae44a5be6eb62ac2ffe9e8dc09b21",
     "background_source": "https://commons.wikimedia.org/wiki/File:Sunrise_(1228624690).jpg"
+  },
+  {
+    "hash": "6a9c442a2fc0132e197809cca084869c6e4e81e4b548121340f7ef5db54529ee",
+    "slot": "2026-12-24:v2:1",
+    "id": "1165688539501013",
+    "type": "reel",
+    "music_id": "commons:202822319",
+    "background_id": "commons:974853",
+    "background_sha256": "afb5f7734fa7a187288c90674ac1e033eb666f1f3324cb97aa4b8cc1f89c7d5a",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Haeckel_Ceylon_Jungle_River.jpg"
   }
 ]
