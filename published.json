@@ -2573,5 +2573,14 @@
     "background_id": "commons:123759560",
     "background_sha256": "91b06ee014516b6afc298f28dd2466a82f96f24db67512b56f4f74469bdcaffb",
     "background_source": "https://commons.wikimedia.org/wiki/File:Misty_big_Lake_(42602580482).jpg"
+  },
+  {
+    "hash": "47f6edd750ec738150364247a49340776c1c404886eb47a71683a86da9188a5d",
+    "slot": "2026-12-24:story:4",
+    "id": "1193953573037584",
+    "type": "story",
+    "background_id": "commons:138926759",
+    "background_sha256": "3299cc50a9f5aec8ebd9d0aa8bdaa4374498d29b8f1205d38052486facc06027",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Unawatuna,_Sri_Lanka.jpg"
   }
 ]
