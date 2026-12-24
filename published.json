@@ -2638,5 +2638,15 @@
     "background_id": "commons:75309085",
     "background_sha256": "66831f06daf648c9a5b0dbff2087a83071c95986ec2b7d55c95da5cd4912ee3d",
     "background_source": "https://commons.wikimedia.org/wiki/File:Lake_Gregory.jpg"
+  },
+  {
+    "hash": "f75a6d33447b4b3b72c563c320f415769a3c23c5ee095b52792aac1adc0097d0",
+    "slot": "2026-12-25:v2:11",
+    "id": "1666507608564999",
+    "type": "reel",
+    "music_id": "commons:97381345",
+    "background_id": "commons:30149108",
+    "background_sha256": "ea7dba47d13ad2cdef96562e894dd3d14d12da60e683848ff856c8117e9d9665",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Rain_gage,_part_2_(9654502176).jpg"
   }
 ]
