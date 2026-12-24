@@ -2591,5 +2591,15 @@
     "background_id": "commons:188266086",
     "background_sha256": "f8cfc400a7990e5ee20da66f67a81e663ab545614534ee2ea3dfa4f0c0e56260",
     "background_source": "https://commons.wikimedia.org/wiki/File:Waves_from_the_Pacific_Ocean_at_red_sunset.jpg"
+  },
+  {
+    "hash": "41f8a6fee474d4a967f526e1ba51d7d0625b37716e123af912db3c17bcb3d017",
+    "slot": "2026-12-24:v2:5",
+    "id": "1143760401831729",
+    "type": "reel",
+    "music_id": "commons:204293218",
+    "background_id": "commons:61090490",
+    "background_sha256": "5a84a737583a61116ee6970243e19134eaa05f50771ca4f7c059fcd579fba9b3",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Japanese_young_couple_in_rainwear_(1914_by_Elstner_Hilton).jpg"
   }
 ]
