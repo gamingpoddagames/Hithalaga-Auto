@@ -2648,5 +2648,14 @@
     "background_id": "commons:30149108",
     "background_sha256": "ea7dba47d13ad2cdef96562e894dd3d14d12da60e683848ff856c8117e9d9665",
     "background_source": "https://commons.wikimedia.org/wiki/File:Rain_gage,_part_2_(9654502176).jpg"
+  },
+  {
+    "hash": "8467f6cf23d3de8315b83e60fa4582b93bb8c76d9b394e9e41446f7e43cbe98f",
+    "slot": "2026-12-25:story:15",
+    "id": "1151276371005390",
+    "type": "story",
+    "background_id": "commons:24912737",
+    "background_sha256": "233a5bf0b053d6058d84a2d2fa2de8b7b202fd8b390e058d13f22860bb9ed8fd",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Ocean_water_beaches_birds_waves_sand_sunset.jpg"
   }
 ]
