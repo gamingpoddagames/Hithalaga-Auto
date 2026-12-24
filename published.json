@@ -2628,5 +2628,15 @@
     "background_id": "commons:190549482",
     "background_sha256": "7c2b541d776feb9b30fd0c04a4ce61a2e25ce9c42f3ae875581faf85f86ced89",
     "background_source": "https://commons.wikimedia.org/wiki/File:Pacific_Ocean_sunset_by_the_Peter_Iredale_shipwreck.jpg"
+  },
+  {
+    "hash": "1a2f8d8d8728b37d563bd8571c1fffbabb036aed47850eae67fe4fd0956b88e8",
+    "slot": "2026-12-25:v2:10",
+    "id": "122120146617557074",
+    "type": "photo",
+    "highlight_day": "2026-12-25",
+    "background_id": "commons:75309085",
+    "background_sha256": "66831f06daf648c9a5b0dbff2087a83071c95986ec2b7d55c95da5cd4912ee3d",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Lake_Gregory.jpg"
   }
 ]
