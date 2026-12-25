@@ -2694,5 +2694,15 @@
     "background_id": "commons:185382954",
     "background_sha256": "32e6211b74a0359f14e0f0a597fe2404788957af56b0b5880330a6677f93e61b",
     "background_source": "https://commons.wikimedia.org/wiki/File:Joseph_Magnus_St%C3%A4ck,_Moonlit_landscape_(1842).jpg"
+  },
+  {
+    "hash": "4a08cd1edc23c6c757bc7a3a23e6c698e6da45801da507f19bac433d0155ae6c",
+    "slot": "2026-12-25:v2:3",
+    "id": "2420529935382209",
+    "type": "reel",
+    "music_id": "commons:202399000",
+    "background_id": "commons:73438219",
+    "background_sha256": "39389caf84269d75bae539acf7790c097f2774b923fa14ee348d5e0e4d575926",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Misty_Lake_(127466829).jpeg"
   }
 ]
