@@ -2741,5 +2741,14 @@
     "background_id": "commons:45236365",
     "background_sha256": "37d3c220ccb48f5463c933db88d1a3aa2cc8fda3d061c7a448886a12fb360729",
     "background_source": "https://commons.wikimedia.org/wiki/File:%E6%8A%98%E3%82%8A%E7%95%B3%E3%81%BF%E7%9B%B8%E5%90%88%E5%82%98_(20841826769).jpg"
+  },
+  {
+    "hash": "fcd50447a644f0a5d525e85c12af9c9e966a71423af5a46b53912160a9ff27ac",
+    "slot": "2026-12-25:v2:8",
+    "id": "122120472291557074",
+    "type": "photo",
+    "background_id": "commons:91872617",
+    "background_sha256": "d65b5545d427bd1762641b60b8b14867cfd6f05fa698e536bebf39a7bf211c7a",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Sebastian_Pether_(1790-1844)_-_Moonlit_Landscape_with_a_Gothic_Ruin_-_1449048_-_National_Trust.jpg"
   }
 ]
