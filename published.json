@@ -2722,5 +2722,14 @@
     "background_id": "commons:164222835",
     "background_sha256": "ab9c8eeb467abe6183a63f20fb4d5d9f9c102a1c161ecd088c5858be64b72ded",
     "background_source": "https://commons.wikimedia.org/wiki/File:John_William_Buxton_Knight_(1842-1843-1908)_-_Moonlit_Landscape_-_LDUCS,_PC5444_-_UCL_Art_Museum.jpg"
+  },
+  {
+    "hash": "ea553b28c1dc1c9ae15fa5fde07486546a12cb6bc9c1a459470fbc037efb2a0c",
+    "slot": "2026-12-25:story:9",
+    "id": "2244122169504432",
+    "type": "story",
+    "background_id": "commons:151947428",
+    "background_sha256": "18f44d54e23818feef5c02bde80403cf9d97ab789ef9ef03d191b98498977573",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Paysage_-19th_Century_Watercolor,_Moonlit_Night_Village_Landscape_by_Henri_Duhem,_c.1925.jpg"
   }
 ]
