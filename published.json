@@ -2750,5 +2750,15 @@
     "background_id": "commons:91872617",
     "background_sha256": "d65b5545d427bd1762641b60b8b14867cfd6f05fa698e536bebf39a7bf211c7a",
     "background_source": "https://commons.wikimedia.org/wiki/File:Sebastian_Pether_(1790-1844)_-_Moonlit_Landscape_with_a_Gothic_Ruin_-_1449048_-_National_Trust.jpg"
+  },
+  {
+    "hash": "f8667fdf4b3f7ec3810471e4e41add18edf3e773fa7e0c4d2a79701d8a436d84",
+    "slot": "2026-12-26:v2:10",
+    "id": "122120501871557074",
+    "type": "photo",
+    "highlight_day": "2026-12-26",
+    "background_id": "commons:58633048",
+    "background_sha256": "8c6caf64bde6a4c7ab91a5c3b931e7a34ab63408025029e48573f39d4347d547",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Bull_Shoals_Lake_Misty_Morning_-_panoramio.jpg"
   }
 ]
