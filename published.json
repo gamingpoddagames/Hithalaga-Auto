@@ -2657,5 +2657,14 @@
     "background_id": "commons:24912737",
     "background_sha256": "233a5bf0b053d6058d84a2d2fa2de8b7b202fd8b390e058d13f22860bb9ed8fd",
     "background_source": "https://commons.wikimedia.org/wiki/File:Ocean_water_beaches_birds_waves_sand_sunset.jpg"
+  },
+  {
+    "hash": "2596c24b50c7910b6098ca9f7bd034a3123325adbdc4d413749095c6b7f36764",
+    "slot": "2026-12-25:v2:0",
+    "id": "122120290053557074",
+    "type": "photo",
+    "background_id": "commons:95984578",
+    "background_sha256": "68896c96d857e15c8f98fa8b37179146c381df0c9bb163e3c2845a6f0cad1b8a",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Mottisfont_-_Happy_Gorgeous_Green_Thursday_(16516167947).jpg"
   }
 ]
