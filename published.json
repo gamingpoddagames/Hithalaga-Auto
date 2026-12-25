@@ -2770,5 +2770,14 @@
     "background_id": "commons:75339232",
     "background_sha256": "f771206a035dd6056f5dd08e678a2cbf854b0879e82a166071e7898fa5379fb9",
     "background_source": "https://commons.wikimedia.org/wiki/File:Slaughtered_Pig_in_a_Moonlit_Landscape_by_Cornelis_Symonsz._van_der_Schalcke_Mauritshuis_800.jpg"
+  },
+  {
+    "hash": "a570e0f412533fc49a8f6521598913a71b8aee277104741c70d22baa4b533ff0",
+    "slot": "2026-12-26:story:15",
+    "id": "1571946754764262",
+    "type": "story",
+    "background_id": "commons:75460880",
+    "background_sha256": "18da954d569b37efc5f4c222026827b1f97049d40d24e514b311e8294609ac0e",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Amazing_O_Porto_I_(225521889).jpeg"
   }
 ]
