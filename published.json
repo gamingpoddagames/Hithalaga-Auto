@@ -2760,5 +2760,15 @@
     "background_id": "commons:58633048",
     "background_sha256": "8c6caf64bde6a4c7ab91a5c3b931e7a34ab63408025029e48573f39d4347d547",
     "background_source": "https://commons.wikimedia.org/wiki/File:Bull_Shoals_Lake_Misty_Morning_-_panoramio.jpg"
+  },
+  {
+    "hash": "0f6e4af69690604b3b07369472289444225f5b65198a980cd903f1c3c3bbcbdf",
+    "slot": "2026-12-26:v2:11",
+    "id": "1057405950747794",
+    "type": "reel",
+    "music_id": "commons:153323579",
+    "background_id": "commons:75339232",
+    "background_sha256": "f771206a035dd6056f5dd08e678a2cbf854b0879e82a166071e7898fa5379fb9",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Slaughtered_Pig_in_a_Moonlit_Landscape_by_Cornelis_Symonsz._van_der_Schalcke_Mauritshuis_800.jpg"
   }
 ]
