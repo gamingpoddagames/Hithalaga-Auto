@@ -2685,5 +2685,14 @@
     "background_id": "commons:42171621",
     "background_sha256": "1826e809dd88dba3f4b633c6f838f4201821360c053b54c5824b8d488d9ab478",
     "background_source": "https://commons.wikimedia.org/wiki/File:View_from_the_Windcliff,_Monmouthshire.jpeg"
+  },
+  {
+    "hash": "72e9b52027c1966cde6966290e1e41e542cb794dfea2466aff36b83b30479591",
+    "slot": "2026-12-25:story:4",
+    "id": "2173189950113263",
+    "type": "story",
+    "background_id": "commons:185382954",
+    "background_sha256": "32e6211b74a0359f14e0f0a597fe2404788957af56b0b5880330a6677f93e61b",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Joseph_Magnus_St%C3%A4ck,_Moonlit_landscape_(1842).jpg"
   }
 ]
