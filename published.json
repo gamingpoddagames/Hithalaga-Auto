@@ -2666,5 +2666,15 @@
     "background_id": "commons:95984578",
     "background_sha256": "68896c96d857e15c8f98fa8b37179146c381df0c9bb163e3c2845a6f0cad1b8a",
     "background_source": "https://commons.wikimedia.org/wiki/File:Mottisfont_-_Happy_Gorgeous_Green_Thursday_(16516167947).jpg"
+  },
+  {
+    "hash": "2aba77839ff0dcd38ca5890ba67850754e0906e5edabf23ac535745bf98bb883",
+    "slot": "2026-12-25:v2:1",
+    "id": "2449830529094158",
+    "type": "reel",
+    "music_id": "commons:202237574",
+    "background_id": "commons:33327437",
+    "background_sha256": "638a68a03658a463916d99cafc7db52a2ef83fbf55c49cf0ec8d61d042aae44e",
+    "background_source": "https://commons.wikimedia.org/wiki/File:AMH-6072-NA_Map_of_the_Mature_River.jpg"
   }
 ]
