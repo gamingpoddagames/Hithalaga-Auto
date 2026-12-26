@@ -2788,5 +2788,14 @@
     "background_id": "commons:92082074",
     "background_sha256": "e016fb7c799eb0c90029258aa8875e55af0df5c64f707bbe0885ba54fc25d9ee",
     "background_source": "https://commons.wikimedia.org/wiki/File:DSC_6369_-_Flickr_-_Jim_Sorbie.jpg"
+  },
+  {
+    "hash": "8583b2d60601f8a6929705eb34f8dcfb4bf671d83537d474dee21749d30ae44a",
+    "slot": "2026-12-26:v2:2",
+    "id": "122120680581557074",
+    "type": "photo",
+    "background_id": "commons:69474035",
+    "background_sha256": "754981a6810daa34f5038913c4158fea0d29c523bb7f66c4f78692afb5705ae6",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Sunrise_(1227811031).jpg"
   }
 ]
