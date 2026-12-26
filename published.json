@@ -2843,5 +2843,14 @@
     "background_id": "commons:105649975",
     "background_sha256": "43920ee9d90d02c9db49ec41da4a11bf528f6675e5a28c8c68e92148754d7044",
     "background_source": "https://commons.wikimedia.org/wiki/File:Sunset_sky_water.jpg"
+  },
+  {
+    "hash": "f283d8d7fe7a13f6c9f409ec2b30c7eb088881f75175234d64bf9c792cee8bda",
+    "slot": "2026-12-26:v2:8",
+    "id": "122120801499557074",
+    "type": "photo",
+    "background_id": "commons:168422207",
+    "background_sha256": "839a2f1abab9caab8d201096cdd58fdfca108b015137d518ac010d6c69caef5b",
+    "background_source": "https://commons.wikimedia.org/wiki/File:When_everything_is_blooming_Picture_postcard_by_artist_C_Levi,_publ_Roth_%26_Langley_1910_unused_(illusion_art_hidden_face_pareidolia_ambiguous_image)_No_known_copyright_(ebay).jpg"
   }
 ]
