@@ -2806,5 +2806,15 @@
     "background_id": "commons:105198165",
     "background_sha256": "8f2a12612f116e5d9c530a12c6931bb7066c38c51c14bb3094140dc208065c32",
     "background_source": "https://commons.wikimedia.org/wiki/File:John_Martin_-_Moonlit_Landscape_with_a_Ruined_Castle_-_B1975.4.1337_-_Yale_Center_for_British_Art.jpg"
+  },
+  {
+    "hash": "6e0d04852167c40613bac75942b4b4d64f3e389919c866d2a4919265dd011469",
+    "slot": "2026-12-26:v2:3",
+    "id": "1495244842802658",
+    "type": "reel",
+    "music_id": "commons:204293209",
+    "background_id": "commons:181536271",
+    "background_sha256": "3033e47ba9f7ef0b3d053c506a6d910d2061af51aa08f90019eccc7c6859828b",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Beautiful_blooming_wild_red_rose_(54910360667).jpg"
   }
 ]
