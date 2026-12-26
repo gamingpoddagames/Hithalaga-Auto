@@ -2834,5 +2834,14 @@
     "background_id": "commons:104539973",
     "background_sha256": "6dc132d3f189f71db0376098b5bc9a85e8f8482d988c3f83c09ca84d278ecbf7",
     "background_source": "https://commons.wikimedia.org/wiki/File:%D0%A8%D0%B8%D0%BF%D0%BE%D0%B2%D0%BD%D0%B8%D0%BA_%D0%B2_%D1%83%D1%82%D1%80%D0%B5%D0%BD%D0%BD%D0%B5%D0%B9_%D1%80%D0%BE%D1%81%D0%B5.jpg"
+  },
+  {
+    "hash": "5b0ade7ea1376a4d69a6edc76cfc051f62b000980354f2caaab9d5559404679c",
+    "slot": "2026-12-26:story:9",
+    "id": "1192233806845481",
+    "type": "story",
+    "background_id": "commons:105649975",
+    "background_sha256": "43920ee9d90d02c9db49ec41da4a11bf528f6675e5a28c8c68e92148754d7044",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Sunset_sky_water.jpg"
   }
 ]
