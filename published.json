@@ -2816,5 +2816,14 @@
     "background_id": "commons:181536271",
     "background_sha256": "3033e47ba9f7ef0b3d053c506a6d910d2061af51aa08f90019eccc7c6859828b",
     "background_source": "https://commons.wikimedia.org/wiki/File:Beautiful_blooming_wild_red_rose_(54910360667).jpg"
+  },
+  {
+    "hash": "1c5278d9f8e2aeb81fba91f9f8e993113553eabf7f953d581404686554076dd9",
+    "slot": "2026-12-26:v2:4",
+    "id": "122120703735557074",
+    "type": "photo",
+    "background_id": "commons:60938569",
+    "background_sha256": "65bc1a8491ed2355ae9d242f613acb8b2cb357b66761dc2ca3a6c2630d1709a7",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Moonlit_Landscape_MET_DT3285.jpg"
   }
 ]
