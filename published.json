@@ -2797,5 +2797,14 @@
     "background_id": "commons:69474035",
     "background_sha256": "754981a6810daa34f5038913c4158fea0d29c523bb7f66c4f78692afb5705ae6",
     "background_source": "https://commons.wikimedia.org/wiki/File:Sunrise_(1227811031).jpg"
+  },
+  {
+    "hash": "e633a64020c8e98d7adb532357b0d01ff038e516cbf20740a5b507c84402f29c",
+    "slot": "2026-12-26:story:4",
+    "id": "1945563233485766",
+    "type": "story",
+    "background_id": "commons:105198165",
+    "background_sha256": "8f2a12612f116e5d9c530a12c6931bb7066c38c51c14bb3094140dc208065c32",
+    "background_source": "https://commons.wikimedia.org/wiki/File:John_Martin_-_Moonlit_Landscape_with_a_Ruined_Castle_-_B1975.4.1337_-_Yale_Center_for_British_Art.jpg"
   }
 ]
