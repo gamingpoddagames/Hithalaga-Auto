@@ -2955,5 +2955,14 @@
     "background_id": "commons:112205944",
     "background_sha256": "54fa7c462bf3ff509b43643300be7bbb281efab93cda66cd37651911d47f47d0",
     "background_source": "https://commons.wikimedia.org/wiki/File:A_Moonlit_Landscape_with_Fishermen_by_a_follower_of_Aelbert_Cuyp_Amsterdam,_Christie%27s_2007-11-14.jpg"
+  },
+  {
+    "hash": "9c34993c19ffaa5c7098daf0e4d3f43355bb7bf1803779d3dd7eda2f3eaa12b4",
+    "slot": "2026-12-28:story:15",
+    "id": "2096467044348507",
+    "type": "story",
+    "background_id": "commons:185259601",
+    "background_sha256": "453fbd1750f196e0405b74d864f3d6155248bb6e85207b1ce96738212452b8fa",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Moonlit_river_landscape_by_Jacob_Abels.jpg"
   }
 ]
