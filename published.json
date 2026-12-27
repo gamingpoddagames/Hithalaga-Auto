@@ -2890,5 +2890,14 @@
     "background_id": "commons:124385475",
     "background_sha256": "e393e522a6d7fab4aab3c5883e668b008bc734a8f5b28134eaf92e622878fdca",
     "background_source": "https://commons.wikimedia.org/wiki/File:Aert_van_der_neer_a_moonlit_landscape_with_an_inn_beside_a_river_d6301554073330).jpg"
+  },
+  {
+    "hash": "f6b577e0762ae99f1a750c3b67ba36489572046e72f033de17a3d7d437c7c0e0",
+    "slot": "2026-12-27:story:4",
+    "id": "1198114206198983",
+    "type": "story",
+    "background_id": "commons:168422206",
+    "background_sha256": "9d58c7a03fad13a265b1effb37f23be4d5249d379e3fd7fca9853064c269e86b",
+    "background_source": "https://commons.wikimedia.org/wiki/File:When_everything_is_blooming_Picture_postcard_by_artist_C_Levi,_publ_Roth_%26_Langley_1910_unused_(illusion_art_hidden_face_pareidolia_ambiguous_image)_No_known_copyright_(ebay)_address_side.jpg"
   }
 ]
