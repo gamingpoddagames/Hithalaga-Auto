@@ -2899,5 +2899,15 @@
     "background_id": "commons:168422206",
     "background_sha256": "9d58c7a03fad13a265b1effb37f23be4d5249d379e3fd7fca9853064c269e86b",
     "background_source": "https://commons.wikimedia.org/wiki/File:When_everything_is_blooming_Picture_postcard_by_artist_C_Levi,_publ_Roth_%26_Langley_1910_unused_(illusion_art_hidden_face_pareidolia_ambiguous_image)_No_known_copyright_(ebay)_address_side.jpg"
+  },
+  {
+    "hash": "a45f687573761b67025afe6df1079170ddff60d08aa63883bbd68b1e4ea4ca3f",
+    "slot": "2026-12-27:v2:3",
+    "id": "1900347491115925",
+    "type": "reel",
+    "music_id": "commons:132016615",
+    "background_id": "commons:73438214",
+    "background_sha256": "1152bc6985b58c49a5b9d0844668bab5085c32b652bcce18e345acba20930fd1",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Misty_Lake_(127466789).jpeg"
   }
 ]
