@@ -2861,5 +2861,15 @@
     "background_id": "commons:3379315",
     "background_sha256": "df998a6689ab9d173bcd134222ead0750da8bbdd667f22aae011c5b6bba96fb6",
     "background_source": "https://commons.wikimedia.org/wiki/File:Bierstadt_Albert_Moonlit_Landscape.jpg"
+  },
+  {
+    "hash": "e1ae858f571ee8c09aed9372085ea188ea35ed05f8f8180955bafa47a671d776",
+    "slot": "2026-12-27:v2:0",
+    "id": "122120995671557074",
+    "type": "photo",
+    "highlight_day": "2026-12-27",
+    "background_id": "commons:187553001",
+    "background_sha256": "944c79de24156250d9b2f116227a2a72721869f6adaafe7ad312c6b9cbbe54c3",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Silent_misty_morning_on_the_lake.jpg"
   }
 ]
