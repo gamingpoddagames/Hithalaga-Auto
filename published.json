@@ -2918,5 +2918,14 @@
     "background_id": "commons:23200901",
     "background_sha256": "ee99e346c61d847ac565aa9c7fb2f69a5a35d6e495ff138a13c2501ebc20adec",
     "background_source": "https://commons.wikimedia.org/wiki/File:Dew_Covered_Rose_On_A_Sunny_Morning_(207558773).jpg"
+  },
+  {
+    "hash": "f0aac88e09387fc2ad058e629a1515761d1812285f676221e4cf512ab99d9674",
+    "slot": "2026-12-27:v2:6",
+    "id": "122121109479557074",
+    "type": "photo",
+    "background_id": "commons:30640337",
+    "background_sha256": "1af5a5774fd7ac635da7e683c6b4784cdb9508aec95e65d98bc41cc24e2b5ca0",
+    "background_source": "https://commons.wikimedia.org/wiki/File:%271_Lotus_flower_in_a_pond%27.jpg"
   }
 ]
