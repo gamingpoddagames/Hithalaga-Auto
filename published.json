@@ -2871,5 +2871,15 @@
     "background_id": "commons:187553001",
     "background_sha256": "944c79de24156250d9b2f116227a2a72721869f6adaafe7ad312c6b9cbbe54c3",
     "background_source": "https://commons.wikimedia.org/wiki/File:Silent_misty_morning_on_the_lake.jpg"
+  },
+  {
+    "hash": "4096a16ac0f5b1295c72bd117233cedd9f20bb13eddfc3d337dfc127883167ad",
+    "slot": "2026-12-27:v2:1",
+    "id": "1222929680071749",
+    "type": "reel",
+    "music_id": "commons:155133711",
+    "background_id": "commons:83680884",
+    "background_sha256": "95282ffb7fc5b2e7c1b768b61997fb2d2dea3c0d102d14672ec1a9df5d1d449b",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Haputale,_Sri_Lanka,_Tea_plantations.jpg"
   }
 ]
