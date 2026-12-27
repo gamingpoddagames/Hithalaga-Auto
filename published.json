@@ -2909,5 +2909,14 @@
     "background_id": "commons:73438214",
     "background_sha256": "1152bc6985b58c49a5b9d0844668bab5085c32b652bcce18e345acba20930fd1",
     "background_source": "https://commons.wikimedia.org/wiki/File:Misty_Lake_(127466789).jpeg"
+  },
+  {
+    "hash": "127badc69b06e8a8f5dca335af3049ab4c0d4ea4aa67d6a7ba860d49715b33aa",
+    "slot": "2026-12-27:v2:4",
+    "id": "122121057381557074",
+    "type": "photo",
+    "background_id": "commons:23200901",
+    "background_sha256": "ee99e346c61d847ac565aa9c7fb2f69a5a35d6e495ff138a13c2501ebc20adec",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Dew_Covered_Rose_On_A_Sunny_Morning_(207558773).jpg"
   }
 ]
