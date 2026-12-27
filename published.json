@@ -2881,5 +2881,14 @@
     "background_id": "commons:83680884",
     "background_sha256": "95282ffb7fc5b2e7c1b768b61997fb2d2dea3c0d102d14672ec1a9df5d1d449b",
     "background_source": "https://commons.wikimedia.org/wiki/File:Haputale,_Sri_Lanka,_Tea_plantations.jpg"
+  },
+  {
+    "hash": "87c4fd2222169bfd99c0854af487e216c42ef4966013637b6c55106309b8cc98",
+    "slot": "2026-12-27:v2:2",
+    "id": "122121039921557074",
+    "type": "photo",
+    "background_id": "commons:124385475",
+    "background_sha256": "e393e522a6d7fab4aab3c5883e668b008bc734a8f5b28134eaf92e622878fdca",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Aert_van_der_neer_a_moonlit_landscape_with_an_inn_beside_a_river_d6301554073330).jpg"
   }
 ]
