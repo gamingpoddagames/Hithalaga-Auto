@@ -2982,5 +2982,14 @@
     "background_id": "commons:165047213",
     "background_sha256": "5c815b7aec4ebb8874a171da34724e1ff8eb7305ba46b813bc0404aba5f9d0be",
     "background_source": "https://commons.wikimedia.org/wiki/File:Anuradhapura_Juli_2019.jpg"
+  },
+  {
+    "hash": "ca8aa720a4bcbe61c84ee037907460f09154baf0965219d6a171b39d14f1ecdf",
+    "slot": "2026-12-28:story:4",
+    "id": "1150620951136978",
+    "type": "story",
+    "background_id": "commons:205555373",
+    "background_sha256": "5435e516b6c57c20ebf48f24d7c04a2d84bd6c67ff01366d06e286e18911fd20",
+    "background_source": "https://commons.wikimedia.org/wiki/File:A_stunning_view_of_rocky_cliffs_at_sunset_with_the_ocean_waves.jpg"
   }
 ]
