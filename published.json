@@ -3010,5 +3010,14 @@
     "background_id": "commons:73805359",
     "background_sha256": "e9e42cd9e135143eece45ae13626df7c0c642c1359c90bfdbdd062e14bca4363",
     "background_source": "https://commons.wikimedia.org/wiki/File:Lotus_(145063843).jpeg"
+  },
+  {
+    "hash": "1c8c7217baab510494f19851aa08f99cc58173d52c06d0c23bd79fb96a6c2fd2",
+    "slot": "2026-12-29:story:9",
+    "id": "3040195449672397",
+    "type": "story",
+    "background_id": "commons:71295898",
+    "background_sha256": "1bb5cf498664adb4721ac4c3f780a392d34726fd0bf6373b482dd5a0e2b3bee2",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Roses_In_Dalat_(257067009).jpeg"
   }
 ]
