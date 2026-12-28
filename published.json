@@ -3000,5 +3000,15 @@
     "background_id": "commons:89310427",
     "background_sha256": "47d31eb92237672d06ddf5ca5d58c54c629c7a917f4a61363000be3ab1d727ab",
     "background_source": "https://commons.wikimedia.org/wiki/File:Nymphaea_stellata_by_Phi_Phi_Hoang_01.jpg"
+  },
+  {
+    "hash": "23f6435fe39ade7cd3a23d18d3ebff7b6af7084061911be8c4b3d10347c4fbba",
+    "slot": "2026-12-29:v2:6",
+    "id": "122121496851557074",
+    "type": "photo",
+    "highlight_day": "2026-12-29",
+    "background_id": "commons:73805359",
+    "background_sha256": "e9e42cd9e135143eece45ae13626df7c0c642c1359c90bfdbdd062e14bca4363",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Lotus_(145063843).jpeg"
   }
 ]
