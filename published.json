@@ -2991,5 +2991,14 @@
     "background_id": "commons:205555373",
     "background_sha256": "5435e516b6c57c20ebf48f24d7c04a2d84bd6c67ff01366d06e286e18911fd20",
     "background_source": "https://commons.wikimedia.org/wiki/File:A_stunning_view_of_rocky_cliffs_at_sunset_with_the_ocean_waves.jpg"
+  },
+  {
+    "hash": "ad2a7a69571bad4c723c49e66ad6202f194c594c8f23e63a6e004c018072276b",
+    "slot": "2026-12-28:v2:4",
+    "id": "122121433101557074",
+    "type": "photo",
+    "background_id": "commons:89310427",
+    "background_sha256": "47d31eb92237672d06ddf5ca5d58c54c629c7a917f4a61363000be3ab1d727ab",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Nymphaea_stellata_by_Phi_Phi_Hoang_01.jpg"
   }
 ]
