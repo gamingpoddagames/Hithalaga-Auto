@@ -3055,5 +3055,14 @@
     "background_id": "commons:52016400",
     "background_sha256": "f2f4c7e58cd5339ea4cdfdf162663961a7f5d045324c54dc2e13666eba7bdb25",
     "background_source": "https://commons.wikimedia.org/wiki/File:Sri_Lanka-386_(29990417831).jpg"
+  },
+  {
+    "hash": "d0a31b3c416412359c3689760f8549e9ea434eed0a9f0ef0a5d115bb78917c1f",
+    "slot": "2026-12-29:v2:2",
+    "id": "122121753855557074",
+    "type": "photo",
+    "background_id": "commons:71410668",
+    "background_sha256": "a26d931763c61050e3b968b2f3fc53b5802a5c1012dc96f39c1f840a1319592d",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Flor_Artificial_(218235221).jpeg"
   }
 ]
