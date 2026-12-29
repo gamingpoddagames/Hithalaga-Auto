@@ -3046,5 +3046,14 @@
     "background_id": "commons:67035649",
     "background_sha256": "5ca5001f78422b38e2c5e115394a0f42bb0112baaa698d2f38bb103e4491bdf8",
     "background_source": "https://commons.wikimedia.org/wiki/File:Ceylon,_Sacred_Temple_of_Buddha%27s_Tooth,_Kandy_(NBY_440986).jpg"
+  },
+  {
+    "hash": "e16524a7ada8adc4ef5f32050969bbb2e0f619b87f8a56322943ac6b6b2716aa",
+    "slot": "2026-12-29:v2:0",
+    "id": "122121704865557074",
+    "type": "photo",
+    "background_id": "commons:52016400",
+    "background_sha256": "f2f4c7e58cd5339ea4cdfdf162663961a7f5d045324c54dc2e13666eba7bdb25",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Sri_Lanka-386_(29990417831).jpg"
   }
 ]
