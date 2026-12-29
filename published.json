@@ -3037,5 +3037,14 @@
     "background_id": "commons:89310428",
     "background_sha256": "e2283bb6ed8996b367d5935bf07030e97add3a3c22267551fe301170ad7c807c",
     "background_source": "https://commons.wikimedia.org/wiki/File:Nymphaea_stellata_by_Phi_Phi_Hoang_02.jpg"
+  },
+  {
+    "hash": "2c22b825a7bb0391dec28fac9557b946d1c66c3396e605cdfb6bd8336cb5761c",
+    "slot": "2026-12-29:story:15",
+    "id": "1936165574484818",
+    "type": "story",
+    "background_id": "commons:67035649",
+    "background_sha256": "5ca5001f78422b38e2c5e115394a0f42bb0112baaa698d2f38bb103e4491bdf8",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Ceylon,_Sacred_Temple_of_Buddha%27s_Tooth,_Kandy_(NBY_440986).jpg"
   }
 ]
