@@ -3073,5 +3073,14 @@
     "background_id": "commons:110563800",
     "background_sha256": "e0a7a450b4a7aaaf049f3738869febe4ef00d87911e56d4cf7b6fc4b254f8faf",
     "background_source": "https://commons.wikimedia.org/wiki/File:Moonlit_Landscape_MET_LC-TR_168_1ab_2020_sr1-006.jpg"
+  },
+  {
+    "hash": "8f8c6dfa883d3dc90da3d8da5e7a42c369a23e09c85e4dafc81debd1fda67b56",
+    "slot": "2026-12-29:v2:4",
+    "id": "122121786351557074",
+    "type": "photo",
+    "background_id": "commons:96526660",
+    "background_sha256": "f90c9f1f8f0b6c8a6c8e481eebbe616a102ec07ae7b0b9421afcd5dc41d39de5",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Edward_Noel_Barraud_-_Moonlit_Landscape_-_Sarjeant_Gallery.jpg"
   }
 ]
