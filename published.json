@@ -3140,5 +3140,14 @@
     "background_id": "commons:40712380",
     "background_sha256": "8f6219c426dd73a37517d96659fd8ff80ebe36e97c1491115544dd97502be259",
     "background_source": "https://commons.wikimedia.org/wiki/File:Mystic_sunrise_at_Lake_%C5%A0obec.jpg"
+  },
+  {
+    "hash": "eafb87e3c3cb5d9daadc9c06c31851fb89c21404390e3e5dea2756d85bb4b6cd",
+    "slot": "2026-12-30:v2:2",
+    "id": "122122027827557074",
+    "type": "photo",
+    "background_id": "commons:167251965",
+    "background_sha256": "5e7418264e94ad6874689390e617043f8364a26e96e47504a1e115a8d439eba8",
+    "background_source": "https://commons.wikimedia.org/wiki/File:John_Moore_of_Ipswich_(1821-1902)_-_Moonlit_Landscape_-_R.1931-28.92_-_Colchester_and_Ipswich_Museums_Service.jpg"
   }
 ]
