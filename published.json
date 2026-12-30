@@ -3187,5 +3187,14 @@
     "background_id": "commons:155000159",
     "background_sha256": "e7c6e780d0f0c9dc420b0e1a4595b47b06d2a6f67ba2dbd7f6b379406d27ba54",
     "background_source": "https://commons.wikimedia.org/wiki/File:Helen_%22Nellie%22_McCluer_letter,_Stillwater,_Minnesota_-_DPLA_-_8e162350adad277998cc77e47a7cea15_(page_5).jpg"
+  },
+  {
+    "hash": "45a614564bcfe1acccc7300d2dc5c62f1a623e5debe2589853e24f6175f6e102",
+    "slot": "2026-12-30:v2:6",
+    "id": "122122111155557074",
+    "type": "photo",
+    "background_id": "commons:73438221",
+    "background_sha256": "7faf2317f50117056176b780b0a94c973491656235bc9716c03773598ff713cd",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Misty_Lake_(127466885).jpeg"
   }
 ]
