@@ -3244,5 +3244,14 @@
     "background_id": "commons:124357087",
     "background_sha256": "39b58ac091e01ea427f973713ae774ef57c420566dfb1e930b4f464284a5c45b",
     "background_source": "https://commons.wikimedia.org/wiki/File:Misty_Morning_on_Seventh_Lake_(48342286461).jpg"
+  },
+  {
+    "hash": "2de50fede84d6306c3f5212cc735a76e75717100ed9709cdf68617743f7adee9",
+    "slot": "2026-12-31:story:15",
+    "id": "1235251988829774",
+    "type": "story",
+    "background_id": "commons:141974624",
+    "background_sha256": "bf2206cac682830777bac4bfff897ee16ba1e799403f71c97ef41f87e7ae5e80",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Man_taking_shelter_from_rain_in_Colombo.jpg"
   }
 ]
