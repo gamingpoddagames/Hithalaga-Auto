@@ -3234,5 +3234,15 @@
     "background_id": "commons:73438216",
     "background_sha256": "4d0a67c14020eb77934570e4c5e318ea708ab0727a0be08ad9302893c5a97a92",
     "background_source": "https://commons.wikimedia.org/wiki/File:Misty_Lake_(127466739).jpeg"
+  },
+  {
+    "hash": "e04bd5390efabe5f3f466330fc93610425857dba5f3d81f6221d6ad4d0b47e51",
+    "slot": "2026-12-31:v2:11",
+    "id": "1161368886703303",
+    "type": "reel",
+    "music_id": "commons:202237571",
+    "background_id": "commons:124357087",
+    "background_sha256": "39b58ac091e01ea427f973713ae774ef57c420566dfb1e930b4f464284a5c45b",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Misty_Morning_on_Seventh_Lake_(48342286461).jpg"
   }
 ]
