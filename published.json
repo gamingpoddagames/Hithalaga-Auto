@@ -3196,5 +3196,14 @@
     "background_id": "commons:73438221",
     "background_sha256": "7faf2317f50117056176b780b0a94c973491656235bc9716c03773598ff713cd",
     "background_source": "https://commons.wikimedia.org/wiki/File:Misty_Lake_(127466885).jpeg"
+  },
+  {
+    "hash": "1a895122475d3a22f1b934a25a61dce5188994cac665d05d79019fe3ee6be0fd",
+    "slot": "2026-12-30:story:9",
+    "id": "1863902761420654",
+    "type": "story",
+    "background_id": "commons:61898374",
+    "background_sha256": "ad4d9bbd864a9e56b52298fe5bb73adb3e974084a7772bb0b648b648e8ae85f9",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Leigh-on-Sea_beach_sunset_(Unsplash).jpg"
   }
 ]
