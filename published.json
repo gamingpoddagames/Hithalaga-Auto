@@ -3121,5 +3121,14 @@
     "background_id": "commons:795502",
     "background_sha256": "de22744e49c0778cd0a5fd481782019f67ac1387e5da7599bb30d2da30e207f7",
     "background_source": "https://commons.wikimedia.org/wiki/File:Moonlit_Landscape.jpg"
+  },
+  {
+    "hash": "bc17ca96312a135f7de816268ce71317eb0d5a408c5abbadd7ca98312642193b",
+    "slot": "2026-12-30:v2:0",
+    "id": "122121977583557074",
+    "type": "photo",
+    "background_id": "commons:121432843",
+    "background_sha256": "664a5b02e7093bed79a9765a5e8cc8381efe127f3b544286f02fbb2d6550a02d",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Sunset_in_Tangalle,_Sri_Lanka_(40325600962).jpg"
   }
 ]
