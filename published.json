@@ -3205,5 +3205,14 @@
     "background_id": "commons:61898374",
     "background_sha256": "ad4d9bbd864a9e56b52298fe5bb73adb3e974084a7772bb0b648b648e8ae85f9",
     "background_source": "https://commons.wikimedia.org/wiki/File:Leigh-on-Sea_beach_sunset_(Unsplash).jpg"
+  },
+  {
+    "hash": "8abe1a0a0db18e67ffc4f88568850219edfddb2d65c645ed1bda004fd9e9ba1b",
+    "slot": "2026-12-30:v2:8",
+    "id": "122122130151557074",
+    "type": "photo",
+    "background_id": "commons:164734369",
+    "background_sha256": "ff8fd52a7420e990145db6df5e5bb46342e9468b0ecd24528da18ba9684ecba0",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Thomas_Christopher_Hofland_(1777-1843)_-_Moonlit_Landscape_-_YORAG_,_1011_-_York_Art_Gallery.jpg"
   }
 ]
