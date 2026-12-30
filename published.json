@@ -3130,5 +3130,15 @@
     "background_id": "commons:121432843",
     "background_sha256": "664a5b02e7093bed79a9765a5e8cc8381efe127f3b544286f02fbb2d6550a02d",
     "background_source": "https://commons.wikimedia.org/wiki/File:Sunset_in_Tangalle,_Sri_Lanka_(40325600962).jpg"
+  },
+  {
+    "hash": "6a5a396a23ce38cfa7ab55ae24e6cebd355d6a2ddd5d15da308bf6e2cb4bb73c",
+    "slot": "2026-12-30:v2:1",
+    "id": "1039072225939728",
+    "type": "reel",
+    "music_id": "commons:204293198",
+    "background_id": "commons:40712380",
+    "background_sha256": "8f6219c426dd73a37517d96659fd8ff80ebe36e97c1491115544dd97502be259",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Mystic_sunrise_at_Lake_%C5%A0obec.jpg"
   }
 ]
