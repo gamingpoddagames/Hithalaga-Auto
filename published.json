@@ -3214,5 +3214,16 @@
     "background_id": "commons:164734369",
     "background_sha256": "ff8fd52a7420e990145db6df5e5bb46342e9468b0ecd24528da18ba9684ecba0",
     "background_source": "https://commons.wikimedia.org/wiki/File:Thomas_Christopher_Hofland_(1777-1843)_-_Moonlit_Landscape_-_YORAG_,_1011_-_York_Art_Gallery.jpg"
+  },
+  {
+    "hash": "d2a8bb8805f8c42318a45e96dec8d75713f22a9f4c872f5dae85d31ede2b4bb7",
+    "slot": "2026-12-31:v2:9",
+    "id": "1723426022794175",
+    "type": "reel",
+    "music_id": "commons:202399010",
+    "highlight_day": "2026-12-31",
+    "background_id": "commons:201912292",
+    "background_sha256": "4c4907c59314444a9a4061956df0fd608c231110070c44afd854110e6cb448d1",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Misty_forested_slopes_above_Earthquake_Lake_in_rain,_Montana.jpg"
   }
 ]
