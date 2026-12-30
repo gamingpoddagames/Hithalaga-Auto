@@ -3149,5 +3149,14 @@
     "background_id": "commons:167251965",
     "background_sha256": "5e7418264e94ad6874689390e617043f8364a26e96e47504a1e115a8d439eba8",
     "background_source": "https://commons.wikimedia.org/wiki/File:John_Moore_of_Ipswich_(1821-1902)_-_Moonlit_Landscape_-_R.1931-28.92_-_Colchester_and_Ipswich_Museums_Service.jpg"
+  },
+  {
+    "hash": "81f6e37b8170f0378ca538c42314e7daf3574a74eccb01dae1e526dfa52da065",
+    "slot": "2026-12-30:story:4",
+    "id": "1956708658656330",
+    "type": "story",
+    "background_id": "commons:62116351",
+    "background_sha256": "5a4fe4b1c28a82a7b491aa6c7ec17a1e938118ef6f48410ea1afe4046d3c8976",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Sunset_coast_(Unsplash).jpg"
   }
 ]
