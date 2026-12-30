@@ -3225,5 +3225,14 @@
     "background_id": "commons:201912292",
     "background_sha256": "4c4907c59314444a9a4061956df0fd608c231110070c44afd854110e6cb448d1",
     "background_source": "https://commons.wikimedia.org/wiki/File:Misty_forested_slopes_above_Earthquake_Lake_in_rain,_Montana.jpg"
+  },
+  {
+    "hash": "23a6c5ecad9947d52fc9dce24fdadfa1b2df591fe527dc00f75582bcf10a7c97",
+    "slot": "2026-12-31:v2:10",
+    "id": "122122160547557074",
+    "type": "photo",
+    "background_id": "commons:73438216",
+    "background_sha256": "4d0a67c14020eb77934570e4c5e318ea708ab0727a0be08ad9302893c5a97a92",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Misty_Lake_(127466739).jpeg"
   }
 ]
