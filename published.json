@@ -3318,5 +3318,14 @@
     "background_id": "commons:81302489",
     "background_sha256": "37ed988d395f73980d7cc5a68c87194a379238e6b42681a216dafb96e37409a1",
     "background_source": "https://commons.wikimedia.org/wiki/File:Aert_van_der_Neer,_Moonlit_Landscape_with_Bridge,_probably_1648-1650,_NGA_71369.jpg"
+  },
+  {
+    "hash": "a911f2932bcb12bdec8d218ae84a05bc20c6bcdc8df7a7581c3a99514d4f4c02",
+    "slot": "2026-12-31:story:9",
+    "id": "1741251351052513",
+    "type": "story",
+    "background_id": "commons:120705",
+    "background_sha256": "f67865727e58fce095478e39ef3e692cdc303e9eaf6a370880ea0d44a8fd4091",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Van_der_Neer_-_Moonlit_Landscape_with_Bridge.jpg"
   }
 ]
