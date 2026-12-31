@@ -3327,5 +3327,14 @@
     "background_id": "commons:120705",
     "background_sha256": "f67865727e58fce095478e39ef3e692cdc303e9eaf6a370880ea0d44a8fd4091",
     "background_source": "https://commons.wikimedia.org/wiki/File:Van_der_Neer_-_Moonlit_Landscape_with_Bridge.jpg"
+  },
+  {
+    "hash": "f78345dd56a5a446a2eb474101a466785b8b2c4ef306f32db459cc331cc26889",
+    "slot": "2026-12-31:v2:8",
+    "id": "122122426917557074",
+    "type": "photo",
+    "background_id": "commons:73670161",
+    "background_sha256": "067980e41fe94ba7d6b54aec00a72973e09b8827c2c5cbed3474acb3d32f33f9",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Sunset_Waves_At_Turtle_Bay_(175599379).jpeg"
   }
 ]
