@@ -3356,5 +3356,14 @@
     "background_id": "commons:147969688",
     "background_sha256": "393172ed6c9a6a75ac8e462326c0875a9211dd3c28c737ec6ac46797317f4617",
     "background_source": "https://commons.wikimedia.org/wiki/File:Sunset_in_Batz-sur-Mer.jpg"
+  },
+  {
+    "hash": "3e88bbbc5fe848465cd8ad70a4ba1826de6ef45a92df8f6e27a13d5d6241517b",
+    "slot": "2027-01-01:story:15",
+    "id": "1838696730686782",
+    "type": "story",
+    "background_id": "commons:90105333",
+    "background_sha256": "0523b8f4bae895adf8513965fd906ef1fe08b1699b8f230eb2e3091674958a0e",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Painting,_handscroll,_shunga_(BM_2015,3044.1_2).jpg"
   }
 ]
