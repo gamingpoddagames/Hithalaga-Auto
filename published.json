@@ -3262,5 +3262,15 @@
     "background_id": "commons:79689653",
     "background_sha256": "0bde132d5fca5c222c4530d1136871fadc34b13c42234b530d89b68269f6a31f",
     "background_source": "https://commons.wikimedia.org/wiki/File:Aert_van_der_Neer_-_Moonlit_Landscape_with_a_Windmill_-_2001.35_-_Detroit_Institute_of_Arts.jpg"
+  },
+  {
+    "hash": "cf329052478d1a49753adec4f6fe818756e3984f2ada06d7a2d125f05aaa2c68",
+    "slot": "2026-12-31:v2:1",
+    "id": "1740737317664974",
+    "type": "reel",
+    "music_id": "commons:202399011",
+    "background_id": "commons:24489850",
+    "background_sha256": "764317de94024823844c9c08fa2d8d8f1fc8ddcfabef85661d2cc49b7ae86cd6",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Nymans_Garden_(National_Trust)_(7123761927).jpg"
   }
 ]
