@@ -3272,5 +3272,14 @@
     "background_id": "commons:24489850",
     "background_sha256": "764317de94024823844c9c08fa2d8d8f1fc8ddcfabef85661d2cc49b7ae86cd6",
     "background_source": "https://commons.wikimedia.org/wiki/File:Nymans_Garden_(National_Trust)_(7123761927).jpg"
+  },
+  {
+    "hash": "37542fd8127f5d6ff1d83f824a37a3ab1dca037b7a84a488e2cbe93192261af7",
+    "slot": "2026-12-31:v2:2",
+    "id": "122122327317557074",
+    "type": "photo",
+    "background_id": "commons:18724148",
+    "background_sha256": "7ba5f5aec438f698a6e2b4502336626e37ce5db7b3df08afd6c88f975b4f1423",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Town_of_Skeen_(JW_Edy_plate_36).jpg"
   }
 ]
