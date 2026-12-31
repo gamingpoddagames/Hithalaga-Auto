@@ -3346,5 +3346,15 @@
     "background_id": "commons:83684799",
     "background_sha256": "a90157507a406dc75683b35f35418d4ca8bd6feaa7bda4900e3d84fe1980e0e2",
     "background_source": "https://commons.wikimedia.org/wiki/File:Sri_Lanka,_mountain_slopes.jpg"
+  },
+  {
+    "hash": "4d301265e13449649c9e31cf2b6b4d92bff46631cac527ded4124908ef17fc61",
+    "slot": "2027-01-01:v2:11",
+    "id": "1755197892925220",
+    "type": "reel",
+    "music_id": "commons:202822312",
+    "background_id": "commons:147969688",
+    "background_sha256": "393172ed6c9a6a75ac8e462326c0875a9211dd3c28c737ec6ac46797317f4617",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Sunset_in_Batz-sur-Mer.jpg"
   }
 ]
