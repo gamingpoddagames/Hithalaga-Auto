@@ -3281,5 +3281,14 @@
     "background_id": "commons:18724148",
     "background_sha256": "7ba5f5aec438f698a6e2b4502336626e37ce5db7b3df08afd6c88f975b4f1423",
     "background_source": "https://commons.wikimedia.org/wiki/File:Town_of_Skeen_(JW_Edy_plate_36).jpg"
+  },
+  {
+    "hash": "9cad82790df0a0e38268ddf351ff1baa946f1b5c7a5b7f20c45509b94c971bb6",
+    "slot": "2026-12-31:story:4",
+    "id": "4646423922342515",
+    "type": "story",
+    "background_id": "commons:133461459",
+    "background_sha256": "521aef700001b9fa3e133ba0a624e620d93b2c46411a6fc891f479999536419c",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Frances_(Appleton)_Longfellow_to_Nathan_Appleton,_27_June_1842_(6c3ab994-edd8-490b-90c3-654babeab97b).jpg"
   }
 ]
