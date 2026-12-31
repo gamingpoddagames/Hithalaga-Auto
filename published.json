@@ -3290,5 +3290,15 @@
     "background_id": "commons:133461459",
     "background_sha256": "521aef700001b9fa3e133ba0a624e620d93b2c46411a6fc891f479999536419c",
     "background_source": "https://commons.wikimedia.org/wiki/File:Frances_(Appleton)_Longfellow_to_Nathan_Appleton,_27_June_1842_(6c3ab994-edd8-490b-90c3-654babeab97b).jpg"
+  },
+  {
+    "hash": "4fdeb9b4159a9ec12e4b31133553f8e9cdc24d40c7c31f5673de82f512d3954d",
+    "slot": "2026-12-31:v2:3",
+    "id": "1193614186488747",
+    "type": "reel",
+    "music_id": "commons:202399006",
+    "background_id": "commons:98506895",
+    "background_sha256": "6883bd836f86fb4a4d2def2124295e970daa2f752320c8bbed1674e32c27e723",
+    "background_source": "https://commons.wikimedia.org/wiki/File:L%27amour...._-_Flickr_-_Fan.D_%5E_Dav.C_Photgraphy.jpg"
   }
 ]
