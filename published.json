@@ -3365,5 +3365,14 @@
     "background_id": "commons:90105333",
     "background_sha256": "0523b8f4bae895adf8513965fd906ef1fe08b1699b8f230eb2e3091674958a0e",
     "background_source": "https://commons.wikimedia.org/wiki/File:Painting,_handscroll,_shunga_(BM_2015,3044.1_2).jpg"
+  },
+  {
+    "hash": "34cbae52623975d9899faba5aa440785539f62ed7e6c64d07b8a9418649f3f7b",
+    "slot": "2027-01-01:v2:0",
+    "id": "122122589565557074",
+    "type": "photo",
+    "background_id": "commons:93062874",
+    "background_sha256": "fbde105af11d302c056bda25a507d208f4af361804b58428bc365a7473f019d7",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Tulip_%27Light_%5E_Dreamy%27_-_Flickr_-_TrotterFechan.jpg"
   }
 ]
