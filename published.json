@@ -3420,5 +3420,14 @@
     "background_id": "commons:100776352",
     "background_sha256": "75e0211f9bedce83abcf377eafb56c85b903124e470a39db02a043dcda8bea95",
     "background_source": "https://commons.wikimedia.org/wiki/File:Nikita,_Crimea,_White_rose,_The_fall_of_romantic_simplicity.jpg"
+  },
+  {
+    "hash": "b5002fe06565f80bc2818dc20ee01faa2798a4ec8f16c87d2dff2d0a5bf78f3e",
+    "slot": "2027-01-01:story:9",
+    "id": "1736298634865653",
+    "type": "story",
+    "background_id": "commons:90105389",
+    "background_sha256": "14140c6bb558a9b1042e4cf7c227d4a95f09dd912195ed578e20c609a0e39a41",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Painting,_handscroll,_shunga_(BM_2015,3044.1_4).jpg"
   }
 ]
