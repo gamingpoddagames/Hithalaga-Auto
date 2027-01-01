@@ -3401,5 +3401,15 @@
     "background_id": "commons:120626442",
     "background_sha256": "472c2954725233c69e05d648596bd7d15f65e4574be392b0e6e5c52c0e63c406",
     "background_source": "https://commons.wikimedia.org/wiki/File:NASA%E2%80%99s_Webb_Reveals_Cosmic_Cliffs,_Glittering_Landscape_of_Star_Birth.jpg"
+  },
+  {
+    "hash": "8e289cadc84656fdea523af3cd92213a28e28ad09df43d2fffbe925c755c89f5",
+    "slot": "2027-01-01:v2:5",
+    "id": "1747402690426788",
+    "type": "reel",
+    "music_id": "commons:202822311",
+    "background_id": "commons:24232841",
+    "background_sha256": "0be4a5fc874e48843036adf90704a09573c7bc7c7560221d91be12d610d56eb0",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Flowers_in_the_rain_(7790444434).jpg"
   }
 ]
