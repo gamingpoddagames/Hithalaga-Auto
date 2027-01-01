@@ -3374,5 +3374,14 @@
     "background_id": "commons:93062874",
     "background_sha256": "fbde105af11d302c056bda25a507d208f4af361804b58428bc365a7473f019d7",
     "background_source": "https://commons.wikimedia.org/wiki/File:Tulip_%27Light_%5E_Dreamy%27_-_Flickr_-_TrotterFechan.jpg"
+  },
+  {
+    "hash": "5405562c1840f8297517564cbf8935e7adb182a18d7a0016f61ae1d5fbb7617b",
+    "slot": "2027-01-01:v2:2",
+    "id": "122122628277557074",
+    "type": "photo",
+    "background_id": "commons:73367258",
+    "background_sha256": "753ffa9aa70e5c7b808e038a4f45c3160f70953bd9735057b5838b0840d7d914",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Choppy_Sunset_(85868763).jpeg"
   }
 ]
