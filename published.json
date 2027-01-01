@@ -3383,5 +3383,14 @@
     "background_id": "commons:73367258",
     "background_sha256": "753ffa9aa70e5c7b808e038a4f45c3160f70953bd9735057b5838b0840d7d914",
     "background_source": "https://commons.wikimedia.org/wiki/File:Choppy_Sunset_(85868763).jpeg"
+  },
+  {
+    "hash": "89850b05c21dd7ad4c3a9a2708230c6fdc11cce97fedab56922791d87cd1e68c",
+    "slot": "2027-01-01:story:4",
+    "id": "30678676938386393",
+    "type": "story",
+    "background_id": "commons:133518790",
+    "background_sha256": "fb9fbfcd87f94124f07082bafd2b6013bd78351c618ee15fa529e06d949bd5b7",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Frances_(Appleton)_Longfellow_to_Nathan_Appleton,_27_June_1842_(cc48da3d-5230-44c9-abd3-c464492bd3c2).jpg"
   }
 ]
