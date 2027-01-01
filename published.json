@@ -3411,5 +3411,14 @@
     "background_id": "commons:24232841",
     "background_sha256": "0be4a5fc874e48843036adf90704a09573c7bc7c7560221d91be12d610d56eb0",
     "background_source": "https://commons.wikimedia.org/wiki/File:Flowers_in_the_rain_(7790444434).jpg"
+  },
+  {
+    "hash": "4aaaaa92171e629d54031fbf24e39b47c18e43879449ec64eb752056f1a60471",
+    "slot": "2027-01-01:v2:6",
+    "id": "122122702413557074",
+    "type": "photo",
+    "background_id": "commons:100776352",
+    "background_sha256": "75e0211f9bedce83abcf377eafb56c85b903124e470a39db02a043dcda8bea95",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Nikita,_Crimea,_White_rose,_The_fall_of_romantic_simplicity.jpg"
   }
 ]
