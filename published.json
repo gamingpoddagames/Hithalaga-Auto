@@ -3429,5 +3429,14 @@
     "background_id": "commons:90105389",
     "background_sha256": "14140c6bb558a9b1042e4cf7c227d4a95f09dd912195ed578e20c609a0e39a41",
     "background_source": "https://commons.wikimedia.org/wiki/File:Painting,_handscroll,_shunga_(BM_2015,3044.1_4).jpg"
+  },
+  {
+    "hash": "94e0ab982d63c496398bebf11c29a0f657b9f009dc87df5e122ca3e7dc6a0ac6",
+    "slot": "2027-01-01:v2:8",
+    "id": "122122718919557074",
+    "type": "photo",
+    "background_id": "commons:59559923",
+    "background_sha256": "66c0c11f857871b5e3d203ebe40b35b2205c40249ec227a398e86c3b7699ba06",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Sinharaja_Rain_Forest,_Sri_Lanka_-_panoramio_(1).jpg"
   }
 ]
