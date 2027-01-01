@@ -3438,5 +3438,15 @@
     "background_id": "commons:59559923",
     "background_sha256": "66c0c11f857871b5e3d203ebe40b35b2205c40249ec227a398e86c3b7699ba06",
     "background_source": "https://commons.wikimedia.org/wiki/File:Sinharaja_Rain_Forest,_Sri_Lanka_-_panoramio_(1).jpg"
+  },
+  {
+    "hash": "083d74a1fb18ef253ef05e3acb69b683f36ca84dee361e410433ee75650690e9",
+    "slot": "2027-01-02:v2:10",
+    "id": "122122746099557074",
+    "type": "photo",
+    "highlight_day": "2027-01-02",
+    "background_id": "commons:71319972",
+    "background_sha256": "e1260ae1faa1c50688ea060c5475ad48c6f8cd75ad66468bf43d2f204f57ae6f",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Sri_Lanka_(252662299).jpeg"
   }
 ]
