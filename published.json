@@ -3467,5 +3467,14 @@
     "background_id": "commons:60885696",
     "background_sha256": "44aede2d7bb5592fe3b4e7e9cd9a8ded7fda6a20c4c5d2bb5ae4e0ba34b407da",
     "background_source": "https://commons.wikimedia.org/wiki/File:Portrait_medal_of_Cecilia_Gonzaga_(obverse);_Innocence_and_a_Unicorn_in_a_Moonlit_Landscape_(reverse)_MET_SF-1975-1-1307rev.jpg"
+  },
+  {
+    "hash": "dff91ce0ca73ff4f23cf23fb244d3846cc98dba905e6c6e3d186010d9e197467",
+    "slot": "2027-01-02:v2:0",
+    "id": "122122844175557074",
+    "type": "photo",
+    "background_id": "commons:142988994",
+    "background_sha256": "d7bcce7c44db4f0656bb1b515db2b32fe6c16c5667a6339fc96f6b2d2430e0b8",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Pacific_Sunset_Costa_Rica_0339.jpg"
   }
 ]
