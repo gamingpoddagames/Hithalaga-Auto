@@ -3476,5 +3476,15 @@
     "background_id": "commons:142988994",
     "background_sha256": "d7bcce7c44db4f0656bb1b515db2b32fe6c16c5667a6339fc96f6b2d2430e0b8",
     "background_source": "https://commons.wikimedia.org/wiki/File:Pacific_Sunset_Costa_Rica_0339.jpg"
+  },
+  {
+    "hash": "21485f52bd66bb4638128b78f7fdefe7f3f039307552143a173a78e32e34fa22",
+    "slot": "2027-01-02:v2:1",
+    "id": "2346612989513343",
+    "type": "reel",
+    "music_id": "commons:204293218",
+    "background_id": "commons:60885621",
+    "background_sha256": "fa8d3f20554f7817d0b92a5f086449b93c536b3eaacb308f26fc5ca0929580e7",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Portrait_medal_of_Cecilia_Gonzaga_(obverse);_Innocence_and_a_Unicorn_in_a_Moonlit_Landscape_(reverse)_MET_DP-1241-015.jpg"
   }
 ]
