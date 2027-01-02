@@ -3495,5 +3495,14 @@
     "background_id": "commons:21991137",
     "background_sha256": "fb7e0ee85bd44eaa2f24ace05feb1fab614e32236c3c817632e260f34711a806",
     "background_source": "https://commons.wikimedia.org/wiki/File:Aert_van_der_Neer_-_Moonlit_Landscape_with_a_View_of_the_New_Amstel_River_and_Castle_Kostverloren_-_Google_Art_Project.jpg"
+  },
+  {
+    "hash": "e93362c00609eeab7e882f2d901717a750471c82af7e5bc58048375e00a83b08",
+    "slot": "2027-01-02:story:4",
+    "id": "1213268707892025",
+    "type": "story",
+    "background_id": "commons:90105300",
+    "background_sha256": "84694eb15e8fd5934683d93eb2ce624a102862f442417730b6fd8a264048227b",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Painting,_handscroll,_shunga_(BM_2015,3044.1).jpg"
   }
 ]
