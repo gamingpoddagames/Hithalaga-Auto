@@ -3486,5 +3486,14 @@
     "background_id": "commons:60885621",
     "background_sha256": "fa8d3f20554f7817d0b92a5f086449b93c536b3eaacb308f26fc5ca0929580e7",
     "background_source": "https://commons.wikimedia.org/wiki/File:Portrait_medal_of_Cecilia_Gonzaga_(obverse);_Innocence_and_a_Unicorn_in_a_Moonlit_Landscape_(reverse)_MET_DP-1241-015.jpg"
+  },
+  {
+    "hash": "4f30b04ab51d1e09d2e508aef369fb0f0bd339a3b8f061ef86ac82031df83c72",
+    "slot": "2027-01-02:v2:2",
+    "id": "122122882455557074",
+    "type": "photo",
+    "background_id": "commons:21991137",
+    "background_sha256": "fb7e0ee85bd44eaa2f24ace05feb1fab614e32236c3c817632e260f34711a806",
+    "background_source": "https://commons.wikimedia.org/wiki/File:Aert_van_der_Neer_-_Moonlit_Landscape_with_a_View_of_the_New_Amstel_River_and_Castle_Kostverloren_-_Google_Art_Project.jpg"
   }
 ]
